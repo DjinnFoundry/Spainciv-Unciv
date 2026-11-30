@@ -67,11 +67,12 @@
     "startBias": [
       "Plains"
     ],
-    "uniqueName": "Land of Sheep",
+    "uniqueName": "Land of Coal and Wellbeing",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Sheep] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Coal] tiles [in all cities]",
+      "[+1 Happiness] [in all cities]"
     ],
-    "startIntroPart1": "Aragón: 1,358,812 people in 731 municipalities (INE, Padrón 2025). You start in Zaragoza. On this map you have 92 land tiles, and your land and coast hold 2 of the map's 6 sheep tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Aragón: 1,358,812 people in 731 municipalities (INE, Padrón 2025). You start in Zaragoza. On this map you have 92 land tiles, and your land and coast hold 2 of the map's 13 coal tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Industrialization. Your residents are also more satisfied with their life than Spain's: 75.1% of those aged 16 and over rate it 7 to 10, against 71.6% for Spain, and the gap with the rest of Spain exceeds the survey's margin (± 3.0 points; INE Living Conditions Survey 2025). Your cities get +1 happiness, a game convention.",
     "outerColor": [
       252,
       221,
@@ -195,11 +196,12 @@
     "startBias": [
       "Coast"
     ],
-    "uniqueName": "Land of Wine",
+    "uniqueName": "Land of Wine and Wellbeing",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Wine] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Wine] tiles [in all cities]",
+      "[+1 Happiness] [in all cities]"
     ],
-    "startIntroPart1": "Illes Balears: 1,237,480 people in 67 municipalities (INE, Padrón 2025). You start in Palma. On this map you have 9 land tiles, and your land and coast hold 5 of the map's 127 wine tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Illes Balears: 1,237,480 people in 67 municipalities (INE, Padrón 2025). You start in Palma. On this map you have 9 land tiles, and your land and coast hold 6 of the map's 129 wine tiles: your cities get one more food, production and gold from each one they work. Your residents are also more satisfied with their life than Spain's: 79.6% of those aged 16 and over rate it 7 to 10, against 71.6% for Spain, and the gap with the rest of Spain exceeds the survey's margin (± 3.8 points; INE Living Conditions Survey 2025). Your cities get +1 happiness, a game convention.",
     "outerColor": [
       102,
       0,
@@ -263,7 +265,7 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Wine] tiles [in all cities]"
     ],
-    "startIntroPart1": "Canarias: 2,249,976 people in 88 municipalities (INE, Padrón 2025). You start in Las Palmas de Gran Canaria. On this map you have 13 land tiles, and your land and coast hold 4 of the map's 127 wine tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Canarias: 2,249,976 people in 88 municipalities (INE, Padrón 2025). You start in Las Palmas de Gran Canaria. On this map you have 13 land tiles, and your land and coast hold 4 of the map's 129 wine tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       0,
       82,
@@ -327,7 +329,7 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Horses] tiles [in all cities]"
     ],
-    "startIntroPart1": "Cantabria: 593,964 people in 102 municipalities (INE, Padrón 2025). You start in Santander. On this map you have 10 land tiles, and your land and coast hold 5 of the map's 19 horse tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry.",
+    "startIntroPart1": "Cantabria: 593,964 people in 102 municipalities (INE, Padrón 2025). You start in Santander. On this map you have 10 land tiles, and your land and coast hold 4 of the map's 18 horse tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry.",
     "outerColor": [
       255,
       255,
@@ -456,7 +458,7 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Wine] tiles [in all cities]"
     ],
-    "startIntroPart1": "Castilla-La Mancha: 2,119,234 people in 919 municipalities (INE, Padrón 2025). You start 1 tile from Toledo. On this map you have 147 land tiles, and your land and coast hold 26 of the map's 127 wine tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Castilla-La Mancha: 2,119,234 people in 919 municipalities (INE, Padrón 2025). You start 1 tile from Toledo. On this map you have 147 land tiles, and your land and coast hold 26 of the map's 129 wine tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       255,
       255,
@@ -520,7 +522,7 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Marble] tiles [in all cities]"
     ],
-    "startIntroPart1": "Cataluña (Catalunya): 8,146,265 people in 947 municipalities (INE, Padrón 2025). You start in Barcelona. On this map you have 64 land tiles, and your land and coast hold 2 of the map's 15 marble tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Cataluña (Catalunya): 8,146,265 people in 947 municipalities (INE, Padrón 2025). You start in Barcelona. On this map you have 64 land tiles, and your land and coast hold 2 of the map's 14 marble tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       218,
       18,
@@ -584,7 +586,7 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Marble] tiles [in all cities]"
     ],
-    "startIntroPart1": "Comunitat Valenciana: 5,415,843 people in 542 municipalities (INE, Padrón 2025). You start in València. On this map you have 39 land tiles, and your land and coast hold 3 of the map's 15 marble tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Comunitat Valenciana: 5,415,843 people in 542 municipalities (INE, Padrón 2025). You start in València. On this map you have 39 land tiles, and your land and coast hold 3 of the map's 14 marble tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       252,
       221,
@@ -770,11 +772,11 @@
     "name": "Madrid",
     "leaderName": "President of the Community",
     "startBias": [],
-    "uniqueName": "Land of Cattle",
+    "uniqueName": "Land of Silver",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Cattle] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Silver] tiles [in all cities]"
     ],
-    "startIntroPart1": "Madrid: 7,137,031 people in 179 municipalities (INE, Padrón 2025). You start in Madrid. On this map you have 14 land tiles, and your land and coast hold 1 of the map's 5 cattle tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Madrid: 7,137,031 people in 179 municipalities (INE, Padrón 2025). You start in Madrid. On this map you have 14 land tiles, and your land and coast hold 1 of the map's 15 silver tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       196,
       16,
@@ -838,7 +840,7 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Salt] tiles [in all cities]"
     ],
-    "startIntroPart1": "Murcia: 1,589,138 people in 45 municipalities (INE, Padrón 2025). You start in Murcia. On this map you have 21 land tiles, and your land and coast hold 3 of the map's 26 salt tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Murcia: 1,589,138 people in 45 municipalities (INE, Padrón 2025). You start in Murcia. On this map you have 21 land tiles, and your land and coast hold 3 of the map's 27 salt tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       155,
       0,
@@ -898,11 +900,12 @@
     "startBias": [
       "Grassland"
     ],
-    "uniqueName": "Land of Horses",
+    "uniqueName": "Land of Horses and Wellbeing",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Horses] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Horses] tiles [in all cities]",
+      "[+1 Happiness] [in all cities]"
     ],
-    "startIntroPart1": "Navarra: 683,500 people in 272 municipalities (INE, Padrón 2025). You start in Pamplona/Iruña. On this map you have 21 land tiles, and your land and coast hold 2 of the map's 19 horse tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry.",
+    "startIntroPart1": "Navarra: 683,500 people in 272 municipalities (INE, Padrón 2025). You start in Pamplona/Iruña. On this map you have 21 land tiles, and your land and coast hold 4 of the map's 18 horse tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry. Your residents are also more satisfied with their life than Spain's: 80.0% of those aged 16 and over rate it 7 to 10, against 71.6% for Spain, and the gap with the rest of Spain exceeds the survey's margin (± 4.0 points; INE Living Conditions Survey 2025). Your cities get +1 happiness, a game convention.",
     "outerColor": [
       200,
       0,
@@ -962,11 +965,12 @@
     "startBias": [
       "Forest"
     ],
-    "uniqueName": "Land of Horses",
+    "uniqueName": "Land of Horses and Wellbeing",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Horses] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Horses] tiles [in all cities]",
+      "[+1 Happiness] [in all cities]"
     ],
-    "startIntroPart1": "Euskadi (País Vasco): 2,242,342 people in 252 municipalities (INE, Padrón 2025). You start in Vitoria-Gasteiz. On this map you have 12 land tiles, and your land and coast hold 3 of the map's 19 horse tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry.",
+    "startIntroPart1": "Euskadi (País Vasco): 2,242,342 people in 252 municipalities (INE, Padrón 2025). You start in Vitoria-Gasteiz. On this map you have 12 land tiles, and your land and coast hold 2 of the map's 18 horse tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry. Your residents are also more satisfied with their life than Spain's: 76.0% of those aged 16 and over rate it 7 to 10, against 71.6% for Spain, and the gap with the rest of Spain exceeds the survey's margin (± 2.7 points; INE Living Conditions Survey 2025). Your cities get +1 happiness, a game convention.",
     "outerColor": [
       218,
       41,
@@ -1030,7 +1034,7 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Wine] tiles [in all cities]"
     ],
-    "startIntroPart1": "La Rioja: 327,286 people in 174 municipalities (INE, Padrón 2025). You start 2 tiles from Logroño. On this map you have 9 land tiles, and your land and coast hold 2 of the map's 127 wine tiles: your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "La Rioja: 327,286 people in 174 municipalities (INE, Padrón 2025). You start 2 tiles from Logroño. On this map you have 9 land tiles, and your land and coast hold 2 of the map's 129 wine tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       0,
       122,
