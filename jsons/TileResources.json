@@ -16,5 +16,83 @@
     "uniques": [
       "Doesn't generate naturally"
     ]
+  },
+  {
+    "name": "Fire aftermath due",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Replanting due",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Replanting kind",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Fiesta rung",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Fiesta rung since",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Fiesta ruling due",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
   }
 ]

@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Tower of Hercules",
+    "cost": 185,
+    "culture": 1,
+    "greatPersonPoints": {
+      "Great Merchant": 1
+    },
+    "isWonder": true,
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+1] Movement <for [{Military} {Water}] units>",
+      "[+1] Sight <for [{Military} {Water}] units>",
+      "Gain a free [Lighthouse] [in this city]"
+    ],
+    "requiredTech": "Optics",
+    "civilopediaText": [
+      {
+        "text": "It stands in A Coruña, in Galicia. Date in Wikidata: 1st century.",
+        "link": "https://www.wikidata.org/wiki/Q245151"
+      },
+      {
+        "text": "Era, technology, cost and effects are a game convention: those of the Great Lighthouse, a Civilization V wonder of the same era.",
+        "link": "Wonder/The Great Lighthouse"
+      },
+      {
+        "text": "Galicia builds it 20% faster: it stands on its land."
+      }
+    ]
+  },
+  {
+    "name": "Aqueduct of Segovia",
+    "greatPersonPoints": {
+      "Great Artist": 1
+    },
+    "food": 6,
+    "culture": 1,
+    "isWonder": true,
+    "requiredTech": "Mathematics",
+    "uniques": [
+      "Gain a free [Aqueduct] [in this city]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "It stands in Segovia, in Castilla y León. Date in Wikidata: 2nd century.",
+        "link": "https://www.wikidata.org/wiki/Q244947"
+      },
+      {
+        "text": "Era, technology, cost and effects are a game convention: those of the Hanging Gardens, a Civilization V wonder of the same era.",
+        "link": "Wonder/Hanging Gardens"
+      },
+      {
+        "text": "Castilla y León builds it 20% faster: it stands on its land."
+      },
+      {
+        "text": "It gives an Aqueduct for free; its model, the Hanging Gardens, give a Garden."
+      }
+    ]
+  },
+  {
+    "name": "Mosque-Cathedral of Cordoba",
+    "culture": 1,
+    "faith": 3,
+    "greatPersonPoints": {
+      "Great Engineer": 1
+    },
+    "isWonder": true,
+    "uniques": [
+      "Gain a free [Mosque] [in this city]",
+      "Only available <when religion is enabled>",
+      "All newly-trained [Missionary] units [in this city] receive the [Devout] promotion",
+      "All newly-trained [Great Prophet] units [in this city] receive the [Devout] promotion"
+    ],
+    "requiredTech": "Theology",
+    "civilopediaText": [
+      {
+        "text": "It stands in Córdoba, in Andalucía. Date in Wikidata: 786.",
+        "link": "https://www.wikidata.org/wiki/Q33200"
+      },
+      {
+        "text": "Era, technology, cost and effects are a game convention: those of the Great Mosque of Djenne, a Civilization V wonder of the same era.",
+        "link": "Wonder/Great Mosque of Djenne"
+      },
+      {
+        "text": "Andalucía builds it 20% faster: it stands on its land."
+      },
+      {
+        "text": "Like its model, it can only be built in a game with religion."
+      }
+    ]
+  },
+  {
+    "name": "Cathedral of Santiago de Compostela",
+    "faith": 4,
+    "happiness": 10,
+    "greatPersonPoints": {
+      "Great Merchant": 1
+    },
+    "isWonder": true,
+    "requiredTech": "Physics",
+    "civilopediaText": [
+      {
+        "text": "It stands in Santiago de Compostela, in Galicia. Date in Wikidata: 9th century.",
+        "link": "https://www.wikidata.org/wiki/Q205136"
+      },
+      {
+        "text": "Era, technology, cost and effects are a game convention: those of Notre Dame, a Civilization V wonder of the same era.",
+        "link": "Wonder/Notre Dame"
+      },
+      {
+        "text": "Galicia builds it 20% faster: it stands on its land."
+      }
+    ]
+  },
+  {
+    "name": "Monastery of El Escorial",
+    "culture": 1,
+    "isWonder": true,
+    "greatPersonPoints": {
+      "Great Artist": 1
+    },
+    "uniques": [
+      "[-10]% Unhappiness from [Population] [in all non-occupied cities]"
+    ],
+    "requiredTech": "Banking",
+    "civilopediaText": [
+      {
+        "text": "It stands in San Lorenzo de El Escorial, in Madrid. Date in Wikidata: 1563.",
+        "link": "https://www.wikidata.org/wiki/Q28471"
+      },
+      {
+        "text": "Era, technology, cost and effects are a game convention: those of the Forbidden Palace, a Civilization V wonder of the same era.",
+        "link": "Wonder/Forbidden Palace"
+      },
+      {
+        "text": "Madrid builds it 20% faster: it stands on its land."
+      }
+    ]
+  },
+  {
+    "name": "Sagrada Família",
+    "culture": 5,
+    "isWonder": true,
+    "greatPersonPoints": {
+      "Great Artist": 2
+    },
+    "uniques": [
+      "[-10]% Culture cost of adopting new Policies"
+    ],
+    "requiredTech": "Plastics",
+    "civilopediaText": [
+      {
+        "text": "It stands in Barcelona, in Cataluña (Catalunya). Date in Wikidata: 1882.",
+        "link": "https://www.wikidata.org/wiki/Q48435"
+      },
+      {
+        "text": "Era, technology, cost and effects are a game convention: those of Cristo Redentor, a Civilization V wonder of the same era.",
+        "link": "Wonder/Cristo Redentor"
+      },
+      {
+        "text": "Cataluña (Catalunya) builds it 20% faster: it stands on its land."
+      }
+    ]
+  },
+  {
+    "name": "Guggenheim Museum Bilbao",
+    "isWonder": true,
+    "greatPersonPoints": {
+      "Great Artist": 2
+    },
+    "percentStatBonus": {
+      "culture": 50
+    },
+    "uniques": [
+      "Free Social Policy",
+      "Must be next to [Coast]"
+    ],
+    "requiredTech": "Ecology",
+    "civilopediaText": [
+      {
+        "text": "It stands in Bilbao, in Euskadi (País Vasco). Date in Wikidata: 1997.",
+        "link": "https://www.wikidata.org/wiki/Q179199"
+      },
+      {
+        "text": "Era, technology, cost and effects are a game convention: those of the Sydney Opera House, a Civilization V wonder of the same era.",
+        "link": "Wonder/Sydney Opera House"
+      },
+      {
+        "text": "Euskadi (País Vasco) builds it 20% faster: it stands on its land."
+      }
+    ]
+  }
+]

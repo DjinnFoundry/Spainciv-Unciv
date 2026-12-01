@@ -9,7 +9,8 @@
         "uniques": [
           "Gain [-60] [Gold] <(modified by game speed)>",
           "Only available <when above [60] [Gold]> <before the [Medieval era]> <(modified by game speed)>",
-          "[+100]% weight to this choice for AI decisions"
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fire aftermath due] to [[turns] + 1] <hidden from users>"
         ]
       },
       {
@@ -17,7 +18,8 @@
         "uniques": [
           "Gain [-150] [Gold] <(modified by game speed)>",
           "Only available <when above [150] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)>",
-          "[+100]% weight to this choice for AI decisions"
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fire aftermath due] to [[turns] + 1] <hidden from users>"
         ]
       },
       {
@@ -25,13 +27,354 @@
         "uniques": [
           "Gain [-400] [Gold] <(modified by game speed)>",
           "Only available <when above [400] [Gold]> <starting from the [Industrial era]> <(modified by game speed)>",
-          "[+100]% weight to this choice for AI decisions"
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fire aftermath due] to [[turns] + 1] <hidden from users>"
         ]
       },
       {
         "text": "Let it burn out",
         "uniques": [
-          "[-25]% [Production] [in all cities] <for [5] turns>"
+          "[-25]% [Production] [in all cities] <for [5] turns>",
+          "Set [Fire aftermath due] to [[turns] + 1] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "After the fire",
+    "presentation": "Alert",
+    "text": "The fire is out and the burnt land needs a decision. In the 7 seasons that both EFFIS and the Ministry's forest statistics cover, EFFIS mapped about 104,896 ha burnt a season (fires of about 30 ha or more on any land, farmland included) and the autonomous communities reported about 10,988 ha of protective or productive planting a year: 10 for every 100 burnt. That compares totals; it is not what was planted on burnt land. Of that planting, 62% was for timber.",
+    "choices": [
+      {
+        "text": "Replant for timber",
+        "uniques": [
+          "Gain [-30] [Gold] <(modified by game speed)>",
+          "Only available <when above [30] [Gold]> <before the [Medieval era]> <(modified by game speed)>",
+          "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
+          "[+60]% weight to this choice for AI decisions",
+          "Set [Replanting due] to [[turns] + 20] <hidden from users>",
+          "Set [Replanting kind] to [1] <hidden from users>",
+          "Set [Fire aftermath due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The forest will be ready in 20 turns."
+          }
+        ]
+      },
+      {
+        "text": "Replant for timber",
+        "uniques": [
+          "Gain [-75] [Gold] <(modified by game speed)>",
+          "Only available <when above [75] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)>",
+          "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
+          "[+60]% weight to this choice for AI decisions",
+          "Set [Replanting due] to [[turns] + 20] <hidden from users>",
+          "Set [Replanting kind] to [1] <hidden from users>",
+          "Set [Fire aftermath due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The forest will be ready in 20 turns."
+          }
+        ]
+      },
+      {
+        "text": "Replant for timber",
+        "uniques": [
+          "Gain [-200] [Gold] <(modified by game speed)>",
+          "Only available <when above [200] [Gold]> <starting from the [Industrial era]> <(modified by game speed)>",
+          "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
+          "[+60]% weight to this choice for AI decisions",
+          "Set [Replanting due] to [[turns] + 20] <hidden from users>",
+          "Set [Replanting kind] to [1] <hidden from users>",
+          "Set [Fire aftermath due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The forest will be ready in 20 turns."
+          }
+        ]
+      },
+      {
+        "text": "Replant to protect the soil",
+        "uniques": [
+          "Gain [-30] [Gold] <(modified by game speed)>",
+          "Only available <when above [30] [Gold]> <before the [Medieval era]> <(modified by game speed)>",
+          "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
+          "Set [Replanting due] to [[turns] + 20] <hidden from users>",
+          "Set [Replanting kind] to [2] <hidden from users>",
+          "Set [Fire aftermath due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The forest will be ready in 20 turns."
+          }
+        ]
+      },
+      {
+        "text": "Replant to protect the soil",
+        "uniques": [
+          "Gain [-75] [Gold] <(modified by game speed)>",
+          "Only available <when above [75] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)>",
+          "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
+          "Set [Replanting due] to [[turns] + 20] <hidden from users>",
+          "Set [Replanting kind] to [2] <hidden from users>",
+          "Set [Fire aftermath due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The forest will be ready in 20 turns."
+          }
+        ]
+      },
+      {
+        "text": "Replant to protect the soil",
+        "uniques": [
+          "Gain [-200] [Gold] <(modified by game speed)>",
+          "Only available <when above [200] [Gold]> <starting from the [Industrial era]> <(modified by game speed)>",
+          "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
+          "Set [Replanting due] to [[turns] + 20] <hidden from users>",
+          "Set [Replanting kind] to [2] <hidden from users>",
+          "Set [Fire aftermath due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The forest will be ready in 20 turns."
+          }
+        ]
+      },
+      {
+        "text": "Let it regrow on its own",
+        "uniques": [
+          "[+2126]% weight to this choice for AI decisions",
+          "Set [Fire aftermath due] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "The replanted forest",
+    "presentation": "Alert",
+    "text": "The forest you planted 20 turns ago has grown.",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Cut the timber",
+        "uniques": [
+          "Gain [60] [Gold] <(modified by game speed)>",
+          "Only available <when number of [Replanting kind] is equal to [1]> <before the [Medieval era]> <hidden from users>",
+          "Set [Replanting due] to [0] <hidden from users>",
+          "Set [Replanting kind] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Cut the timber",
+        "uniques": [
+          "Gain [150] [Gold] <(modified by game speed)>",
+          "Only available <when number of [Replanting kind] is equal to [1]> <starting from the [Medieval era]> <before the [Industrial era]> <hidden from users>",
+          "Set [Replanting due] to [0] <hidden from users>",
+          "Set [Replanting kind] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Cut the timber",
+        "uniques": [
+          "Gain [400] [Gold] <(modified by game speed)>",
+          "Only available <when number of [Replanting kind] is equal to [1]> <starting from the [Industrial era]> <hidden from users>",
+          "Set [Replanting due] to [0] <hidden from users>",
+          "Set [Replanting kind] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Enjoy the forest",
+        "uniques": [
+          "[+1 Happiness] [in all cities] <for [20] turns>",
+          "Set [Replanting due] to [0] <hidden from users>",
+          "Set [Replanting kind] to [0] <hidden from users>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "A fiesta of tourist interest",
+    "presentation": "Alert",
+    "text": "One of your cities wants its fiesta declared of tourist interest. In Spain 15 autonomous communities have declared 1,162 fiestas of tourist interest, in 929 of the 8,132 municipalities; Balearic Islands, Basque Country, Ceuta and Melilla have declared none.",
+    "choices": [
+      {
+        "text": "Apply for the regional declaration",
+        "uniques": [
+          "Gain [-30] [Gold] <(modified by game speed)>",
+          "Only available <when above [30] [Gold]> <before the [Medieval era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta rung] to [1] <hidden from users>",
+          "Set [Fiesta rung since] to [[turns]] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your capital will gain 1 culture a turn."
+          }
+        ]
+      },
+      {
+        "text": "Apply for the regional declaration",
+        "uniques": [
+          "Gain [-75] [Gold] <(modified by game speed)>",
+          "Only available <when above [75] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta rung] to [1] <hidden from users>",
+          "Set [Fiesta rung since] to [[turns]] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your capital will gain 1 culture a turn."
+          }
+        ]
+      },
+      {
+        "text": "Apply for the regional declaration",
+        "uniques": [
+          "Gain [-200] [Gold] <(modified by game speed)>",
+          "Only available <when above [200] [Gold]> <starting from the [Industrial era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta rung] to [1] <hidden from users>",
+          "Set [Fiesta rung since] to [[turns]] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your capital will gain 1 culture a turn."
+          }
+        ]
+      },
+      {
+        "text": "Keep it a local fiesta",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "National tourist interest application",
+    "presentation": "Alert",
+    "text": "Your fiesta has held its regional declaration for 5 turns or more. The order on fiestas of tourist interest asks for five years with it before applying for the national one (article 2), 20 reports in national media and at least 10% of the fiesta's budget spent on promotion (article 4). Of the 1,162 regional fiestas, 120 also hold a State declaration.",
+    "choices": [
+      {
+        "text": "Submit the application",
+        "uniques": [
+          "Gain [-3] [Gold] <(modified by game speed)>",
+          "Only available <when above [3] [Gold]> <before the [Medieval era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta ruling due] to [[turns] + 1] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Submit the application",
+        "uniques": [
+          "Gain [-8] [Gold] <(modified by game speed)>",
+          "Only available <when above [8] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta ruling due] to [[turns] + 1] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Submit the application",
+        "uniques": [
+          "Gain [-20] [Gold] <(modified by game speed)>",
+          "Only available <when above [20] [Gold]> <starting from the [Industrial era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta ruling due] to [[turns] + 1] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Wait",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "International tourist interest application",
+    "presentation": "Alert",
+    "text": "Your fiesta has held its national declaration for 5 turns or more. The order asks for five years with it before applying for the international one (article 5) and 10 reports in media of other countries (article 7). Of the 254 fiestas with a State declaration, 90 are international; the 8 whose lists give the year of both declarations took 6 to 25 years to move up.",
+    "choices": [
+      {
+        "text": "Submit the application",
+        "uniques": [
+          "Gain [-21] [Gold] <(modified by game speed)>",
+          "Only available <when above [21] [Gold]> <before the [Medieval era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta ruling due] to [[turns] + 1] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Submit the application",
+        "uniques": [
+          "Gain [-52] [Gold] <(modified by game speed)>",
+          "Only available <when above [52] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta ruling due] to [[turns] + 1] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Submit the application",
+        "uniques": [
+          "Gain [-140] [Gold] <(modified by game speed)>",
+          "Only available <when above [140] [Gold]> <starting from the [Industrial era]> <(modified by game speed)>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Fiesta ruling due] to [[turns] + 1] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Wait",
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "name": "Ministry ruling",
+    "presentation": "Alert",
+    "text": "The Ministry rules on your application within the three months the order sets (article 12).",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "Declared a Fiesta of National Tourist Interest",
+        "uniques": [
+          "Only available <when number of [Fiesta rung] is equal to [1]> <with [10]% chance> <hidden from users>",
+          "Set [Fiesta rung] to [2] <hidden from users>",
+          "Set [Fiesta rung since] to [[turns]] <hidden from users>",
+          "Set [Fiesta ruling due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your capital will gain 2 culture a turn."
+          }
+        ]
+      },
+      {
+        "text": "Declared a Fiesta of International Tourist Interest",
+        "uniques": [
+          "Only available <when number of [Fiesta rung] is equal to [2]> <with [35]% chance> <hidden from users>",
+          "Set [Fiesta rung] to [3] <hidden from users>",
+          "Set [Fiesta rung since] to [[turns]] <hidden from users>",
+          "Set [Fiesta ruling due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your capital will gain 4 culture a turn."
+          }
+        ]
+      },
+      {
+        "text": "Application refused",
+        "uniques": [
+          "Set [Fiesta ruling due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You can apply again at a later check."
+          }
         ]
       }
     ]

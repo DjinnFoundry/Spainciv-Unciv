@@ -11,8 +11,9 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
 
 - 83 × 53 casillas de 25 km (1994 de tierra, 958 de ellas españolas).
 - Reglas: Civ V - Gods & Kings, las de serie, más las 17 comunidades autónomas como civilizaciones, Ceuta y
-  Melilla como ciudades-estado, un recurso propio, el cerdo ibérico, y el suceso de la temporada de incendios. Probado
-  en Unciv 5.0.1.
+  Melilla como ciudades-estado, un recurso propio, el cerdo ibérico, 7 maravillas españolas, el suceso de la
+  temporada de incendios y dos cadenas de sucesos: después del incendio y la escalera de las fiestas. Probado en Unciv
+  5.0.1.
 - Cada comunidad empieza en su capital, con su bandera, sus municipios más poblados (Padrón 2025) como
   nombres de ciudad y una ventaja sobre el recurso que más tiene. Elige la tuya en la bandera de tu jugador.
 - Castilla y León, la comunidad con mayor proporción de vecinos de 85 años o más entre los de 65 o más (Censo anual
@@ -69,6 +70,27 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
 | Trigo | 15 | las comarcas agrarias con al menos 4 veces la densidad de trigo de España (Censo Agrario 2020, INE): 15 comarcas |
 | Piedra | 20 | las canteras de roca ornamental: granito, caliza, pizarra, arenisca y cuarcita (IGME, 2019) |
 
+### Maravillas
+
+Una ciudad puede construir 7 monumentos de España como maravillas nuevas; la tabla añade la Alhambra. Dato (Wikidata, CC0): el nombre, la
+fecha y el sitio de cada uno. Convención: la era sale de la fecha (Edad Clásica desde el año 500 a. C., Edad Media desde el año 500, Edad del Renacimiento desde el año 1450, Edad Industrial desde el año 1750, Edad Moderna desde el año 1870, Edad Atómica desde el año 1945, Edad Informática desde el año 2000; antes, Edad Antigua); coste, tecnología y efectos son
+los de una maravilla de Civilization V de esa era y del mismo tipo (coste a velocidad estándar); la comunidad donde está
+el monumento lo construye un 20 % más rápido. La Mezquita-catedral, como la Gran Mezquita de Djenné, solo
+se puede construir en una partida con religión. La Alhambra ya viene en Unciv con ese nombre: el mod no la
+cambia y solo le da a Andalucía su 20 %. El AVE se queda fuera: una línea de alta velocidad entre varias
+ciudades no es el edificio de una ciudad.
+
+| Maravilla | Dónde | Fecha en Wikidata | La construye un 20 % más rápido | Modelo en Civ V | Era | Coste |
+|---|---|---|---|---|---|---|
+| Torre de Hércules | A Coruña | siglo I | Galicia | El Gran Faro | Edad Clásica | 185 |
+| Acueducto de Segovia | Segovia | siglo II | Castilla y León | Jardines Colgantes | Edad Clásica | 250 |
+| Mezquita-catedral de Córdoba | Córdoba | 786 | Andalucía | Gran Mezquita de Djenné | Edad Media | 300 |
+| Catedral de Santiago de Compostela | Santiago de Compostela | siglo IX | Galicia | Notre Dame | Edad Media | 400 |
+| Monasterio de El Escorial | San Lorenzo de El Escorial | 1563 | Madrid | Palacio Prohibido | Edad del Renacimiento | 500 |
+| Basílica de la Sagrada Familia | Barcelona | 1882 | Cataluña (Catalunya) | Cristo Redentor | Edad Moderna | 1250 |
+| Museo Guggenheim Bilbao | Bilbao | 1997 | Euskadi (País Vasco) | Ópera de Sídney | Edad Atómica | 1250 |
+| Alhambra | Granada | 1239 | Andalucía | Es la de Unciv | Edad Media | 400 |
+
 ### Temporada de incendios
 
 Cada 5 turnos, cada civilización mayor puede sufrir un gran incendio en su territorio. Puede enviar
@@ -85,6 +107,62 @@ casillas entre 100.000; toda España, uno por temporada, frente a unos 30,4 en e
 | Colina, también con bosque | 187 | 0,061 | 201 |
 | El resto de la tierra | 703 | 0,020 | 67 |
 
+### Después del incendio
+
+Al turno siguiente de cada incendio puedes repoblar para madera o para proteger el suelo (oro: 30,
+75 o 200 según la era, por la velocidad de la partida; una repoblación pendiente a
+la vez) o dejar que se regenere solo. 20 turnos después, la madera vale 2 veces lo
+que cuesta repoblar, y el bosque protector da +1 de felicidad en cada ciudad durante
+20 turnos. Dato: de 2016 a 2022 el EFFIS cartografió 734.275 ha
+quemadas (incendios de unas 30 ha o más en cualquier suelo, y más pequeños desde 2020) y las comunidades declararon
+76.918 ha de repoblación protectora y productora (Ministerio para la Transición Ecológica, Estadística
+anual de proyectos y actuaciones forestales, tablas resumen con fecha de actualización 2025-07-10),
+10 por cada 100 quemadas, una comparación de totales y no lo repoblado en lo quemado; el
+61,6 % fue para madera. La forestación de tierras agrícolas (12.866 ha) no cuenta.
+Convención: cuando puede pagar y no tiene una repoblación pendiente, la IA elige cada opción en esa proporción
+(regenerar 89,5 %, madera 6,4 %, suelo 4,0 %); el precio,
+los plazos y los premios son del juego.
+
+| Año | Quemado (ha) | Repoblado (ha) | Madera (ha) | Protectora (ha) |
+|---|---|---|---|---|
+| 2016 | 52.730 | 6669 | 4210 | 2459 |
+| 2017 | 131.050 | 10.237 | 8060 | 2176 |
+| 2018 | 12.789 | 9321 | 5558 | 3762 |
+| 2019 | 66.408 | 10.618 | 7305 | 3313 |
+| 2020 | 64.286 | 17.097 | 7801 | 9296 |
+| 2021 | 91.307 | 12.975 | 8289 | 4685 |
+| 2022 | 315.705 | 10.002 | 6163 | 3839 |
+
+Sin ninguna cifra: 2016, Aragón, Illes Balears, Castilla-La Mancha, Comunitat Valenciana y Región de Murcia; 2018, Canarias; 2019, Canarias; 2020, Asturias; 2022, Andalucía e Illes Balears. Con repoblación pero sin total: 2020, Canarias.
+
+### La escalera de las fiestas
+
+Cada 5 turnos, una civilización mayor sin fiesta declarada puede pedir la declaración autonómica
+(11 % con 1 ciudad, 38 % con 4, 70 % con 10; la parte de los municipios con una
+declaración hoy, usada en cada comprobación, no una tasa anual). Con 5 turnos de autonómica
+puede pedir la nacional (Orden ICT/851/2019, artículos 2 y 4) y con 5 de nacional la internacional
+(artículos 5 y 7); el Ministerio resuelve al turno siguiente (artículo 12) con un 10 % y un
+35 % de éxito. Cada peldaño da cultura en la capital. Dato: las listas de las comunidades
+autónomas y de la Secretaría de Estado de Turismo; Illes Balears, País Vasco, Ceuta y Melilla no han declarado ninguna fiesta. Convención: una
+ciudad cuenta como un municipio, un turno es un año, el éxito sale de cuántas fiestas hay hoy en cada peldaño (no es
+una tasa de aprobación, que nadie publica) y el oro y la cultura son del juego: una solicitud al Ministerio cuesta su
+probabilidad de éxito por la cultura que añade por el precio de la autonómica.
+
+| Declaración | Oro (antes de la Edad Media / hasta la Era Industrial / desde ella) | Cultura por turno | Éxito |
+|---|---|---|---|
+| Autonómica | 30 / 75 / 200 | 1 | — |
+| Nacional | 3 / 8 / 20 | 2 | 10 % |
+| Internacional | 21 / 52 / 140 | 4 | 35 % |
+
+| Dato | Cuántas | De dónde |
+|---|---|---|
+| Fiestas de interés turístico autonómico | 1162 | Listas de las comunidades autónomas |
+| de ellas, también con declaración del Estado | 120 | Cruce con las listas del Estado |
+| Municipios con alguna declaración autonómica | 929 | Listas de las comunidades |
+| Municipios de España | 8132 | IGN (SIANE) |
+| Fiestas de Interés Turístico Nacional | 164 | Secretaría de Estado de Turismo |
+| Fiestas de Interés Turístico Internacional | 90 | Secretaría de Estado de Turismo |
+
 Cómo instalarlo y qué es dato real y qué es convención del juego: https://spainciv.djinnfoundry.com/jugar.html
 
 ## English
@@ -94,8 +172,8 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
 
 - 83 × 53 tiles 25 km across (1994 land tiles, 958 of them Spanish).
 - Ruleset: Civ V - Gods & Kings, the default, plus Spain's 17 autonomous communities as civilizations, Ceuta
-  and Melilla as city-states, one resource of its own, the Iberian pig («Cerdo ibérico»), and the fire season event.
-  Tested in Unciv 5.0.1.
+  and Melilla as city-states, one resource of its own, the Iberian pig («Cerdo ibérico»), 7 Spanish wonders,
+  the fire season event and two chains of events: after the fire, and the fiestas ladder. Tested in Unciv 5.0.1.
 - Each community starts in its capital, with its flag, its most populous municipalities (2025 Padrón) as city
   names and an advantage on the resource it holds most of. Pick yours on your player's flag.
 - Castilla y León, the community with the largest share of residents aged 85 and over among those 65 and over (INE
@@ -151,6 +229,27 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
 | Wheat | 15 | the agricultural comarcas with at least 4 times Spain's density of wheat fields (Censo Agrario 2020, INE): 15 comarcas |
 | Stone | 20 | ornamental-rock quarries: granite, limestone, slate, sandstone and quartzite (IGME, 2019) |
 
+### Wonders
+
+A city can build 7 Spanish monuments as new wonders; the table adds the Alhambra. Data (Wikidata, CC0): each one's name, date and place.
+Convention: the era comes from the date (Classical era from 500 BC, Medieval era from 500, Renaissance era from 1450, Industrial era from 1750, Modern era from 1870, Atomic era from 1945, Information era from 2000; before that, Ancient era); cost, technology and effects are those of a Civilization V
+wonder of that era and of the same kind (cost at Standard speed); the community where the monument stands builds it
+20% faster. The Mosque-Cathedral, like the Great Mosque of Djenne, can only be built in a game with
+religion. The Alhambra already ships with Unciv under that name: the mod leaves it as it is and only gives
+Andalucía its 20%. The AVE is left out: a high-speed line between several cities is not one city's
+building.
+
+| Wonder | Where | Date in Wikidata | Builds it 20% faster | Model in Civ V | Era | Cost |
+|---|---|---|---|---|---|---|
+| Tower of Hercules | A Coruña | 1st century | Galicia | The Great Lighthouse | Classical era | 185 |
+| Aqueduct of Segovia | Segovia | 2nd century | Castilla y León | Hanging Gardens | Classical era | 250 |
+| Mosque-Cathedral of Cordoba | Córdoba | 786 | Andalucía | Great Mosque of Djenne | Medieval era | 300 |
+| Cathedral of Santiago de Compostela | Santiago de Compostela | 9th century | Galicia | Notre Dame | Medieval era | 400 |
+| Monastery of El Escorial | San Lorenzo de El Escorial | 1563 | Madrid | Forbidden Palace | Renaissance era | 500 |
+| Sagrada Família | Barcelona | 1882 | Cataluña (Catalunya) | Cristo Redentor | Modern era | 1250 |
+| Guggenheim Museum Bilbao | Bilbao | 1997 | Euskadi (País Vasco) | Sydney Opera House | Atomic era | 1250 |
+| Alhambra | Granada | 1239 | Andalucía | Unciv's own | Medieval era | 400 |
+
 ### Fire season
 
 Every 5 turns, each major civilization may get a great fire on its land. It can send fire brigades (gold:
@@ -167,6 +266,61 @@ turns, and the price and the penalty are the game's.
 | Mountain | 68 | 0.069 | 228 |
 | Hill, wooded or not | 187 | 0.061 | 201 |
 | Any other land | 703 | 0.020 | 67 |
+
+### After the fire
+
+The turn after each fire you can replant for timber or to protect the soil (gold: 30,
+75 or 200 by era, times the game speed; one planting pending at a time) or let the
+land regrow on its own. 20 turns later the timber is worth 2 times what planting
+costs, and the protective forest gives +1 happiness in every city for 20 turns.
+Data: from 2016 to 2022 EFFIS mapped 734,275 ha burnt (fires of about 30 ha or
+more on any land, and smaller ones from 2020) and the communities reported 76,918 ha of protective and
+productive planting (Spanish Ministry for the Ecological Transition, annual statistics of forestry projects, summary
+tables updated 2025-07-10), 10 for every 100 burnt, a comparison of totals and not
+planting on burnt land; 61.6% was for timber. The afforestation of farmland (12,866 ha)
+does not count. Convention: when it can pay and has no planting pending, the AI picks each option in that proportion
+(regrow 89.5%, timber 6.4%, soil 4.0%); the price,
+the delays and the rewards are the game's.
+
+| Year | Burnt (ha) | Planted (ha) | Timber (ha) | Protective (ha) |
+|---|---|---|---|---|
+| 2016 | 52,730 | 6,669 | 4,210 | 2,459 |
+| 2017 | 131,050 | 10,237 | 8,060 | 2,176 |
+| 2018 | 12,789 | 9,321 | 5,558 | 3,762 |
+| 2019 | 66,408 | 10,618 | 7,305 | 3,313 |
+| 2020 | 64,286 | 17,097 | 7,801 | 9,296 |
+| 2021 | 91,307 | 12,975 | 8,289 | 4,685 |
+| 2022 | 315,705 | 10,002 | 6,163 | 3,839 |
+
+Without any figure: 2016, Aragon, Balearic Islands, Castilla–La Mancha, Valencian Community and Region of Murcia; 2018, Canary Islands; 2019, Canary Islands; 2020, Asturias; 2022, Andalusia and Balearic Islands. With planting but no total: 2020, Canary Islands.
+
+### The fiestas ladder
+
+Every 5 turns, a major civilization with no declared fiesta can apply for the regional declaration
+(11% with 1 city, 38% with 4, 70% with 10; today's share of municipalities with a
+declaration, used at each check, not a yearly rate). After 5 turns as regional it
+can apply for the national one (Orden ICT/851/2019, articles 2 and 4) and after 5 as national for the
+international one (articles 5 and 7); the Ministry rules the next turn (article 12), granting 10%
+and 35% of the time. Each step gives culture in the capital. Data: the lists of the
+autonomous communities and of the Secretaría de Estado de Turismo; Balearic Islands, Basque Country, Ceuta and Melilla have declared no fiestas.
+Convention: a city counts as a municipality, a turn is a year, the success comes from how many fiestas sit on each
+step today (not an approval rate, which nobody publishes), and the gold and culture are the game's: an application to
+the Ministry costs its chance of success times the culture it adds times the regional declaration's price.
+
+| Declaration | Gold (before the Medieval era / up to the Industrial era / from it on) | Culture a turn | Success |
+|---|---|---|---|
+| Regional | 30 / 75 / 200 | 1 | — |
+| National | 3 / 8 / 20 | 2 | 10% |
+| International | 21 / 52 / 140 | 4 | 35% |
+
+| Data | How many | Source |
+|---|---|---|
+| Fiestas of regional tourist interest | 1,162 | Lists of the autonomous communities |
+| of them, also with a State declaration | 120 | Matched against the State's lists |
+| Municipalities with a regional declaration | 929 | Lists of the communities |
+| Municipalities of Spain | 8,132 | IGN (SIANE) |
+| Fiestas of National Tourist Interest | 164 | Secretaría de Estado de Turismo |
+| Fiestas of International Tourist Interest | 90 | Secretaría de Estado de Turismo |
 
 How to install it, and what is real data and what is game convention: https://spainciv.djinnfoundry.com/play.html
 

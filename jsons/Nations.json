@@ -5,7 +5,9 @@
     "startBias": [],
     "uniqueName": "Land of Fish",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Fish] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Fish] tiles [in all cities]",
+      "[+20]% Production when constructing [Mosque-Cathedral of Cordoba] wonders [in all cities]",
+      "[+20]% Production when constructing [Alhambra] wonders [in all cities]"
     ],
     "startIntroPart1": "Andalucía: 8,666,412 people in 785 municipalities (INE, Padrón 2025). You start in Sevilla. On this map you have 165 land tiles, and your land and coast hold 4 of the map's 5 fish tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
@@ -392,7 +394,8 @@
     "uniqueName": "Land of Sheep and Long Life",
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Sheep] tiles [in all cities]",
-      "[+10]% growth [in all cities]"
+      "[+10]% growth [in all cities]",
+      "[+20]% Production when constructing [Aqueduct of Segovia] wonders [in all cities]"
     ],
     "startIntroPart1": "Castilla y León: 2,398,500 people in 2,248 municipalities (INE, Padrón 2025). You start in Valladolid. On this map you have 183 land tiles, and your land and coast hold 1 of the map's 6 sheep tiles: your cities get one more food, production and gold from each one they work. You also have the largest share of the oldest old: 19.2% of your residents aged 65 and over are 85 or older (Spain: 15.6%; INE Annual Population Census 2026, provisional). Your cities grow 10% faster, a game convention.",
     "outerColor": [
@@ -520,7 +523,8 @@
     ],
     "uniqueName": "Land of Marble",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Marble] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Marble] tiles [in all cities]",
+      "[+20]% Production when constructing [Sagrada Família] wonders [in all cities]"
     ],
     "startIntroPart1": "Cataluña (Catalunya): 8,146,265 people in 947 municipalities (INE, Padrón 2025). You start in Barcelona. On this map you have 64 land tiles, and your land and coast hold 2 of the map's 14 marble tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
@@ -712,7 +716,9 @@
     ],
     "uniqueName": "Land of Fish",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Fish] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Fish] tiles [in all cities]",
+      "[+20]% Production when constructing [Tower of Hercules] wonders [in all cities]",
+      "[+20]% Production when constructing [Cathedral of Santiago de Compostela] wonders [in all cities]"
     ],
     "startIntroPart1": "Galicia: 2,713,169 people in 313 municipalities (INE, Padrón 2025). You start in Santiago de Compostela. On this map you have 57 land tiles, and your land and coast hold 1 of the map's 5 fish tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
@@ -774,7 +780,8 @@
     "startBias": [],
     "uniqueName": "Land of Silver",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Silver] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Silver] tiles [in all cities]",
+      "[+20]% Production when constructing [Monastery of El Escorial] wonders [in all cities]"
     ],
     "startIntroPart1": "Madrid: 7,137,031 people in 179 municipalities (INE, Padrón 2025). You start in Madrid. On this map you have 14 land tiles, and your land and coast hold 1 of the map's 15 silver tiles: your cities get one more food, production and gold from each one they work.",
     "outerColor": [
@@ -968,7 +975,8 @@
     "uniqueName": "Land of Horses and Wellbeing",
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Horses] tiles [in all cities]",
-      "[+1 Happiness] [in all cities]"
+      "[+1 Happiness] [in all cities]",
+      "[+20]% Production when constructing [Guggenheim Museum Bilbao] wonders [in all cities]"
     ],
     "startIntroPart1": "Euskadi (País Vasco): 2,242,342 people in 252 municipalities (INE, Padrón 2025). You start in Vitoria-Gasteiz. On this map you have 12 land tiles, and your land and coast hold 2 of the map's 18 horse tiles: your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry. Your residents are also more satisfied with their life than Spain's: 76.0% of those aged 16 and over rate it 7 to 10, against 71.6% for Spain, and the gap with the rest of Spain exceeds the survey's margin (± 2.7 points; INE Living Conditions Survey 2025). Your cities get +1 happiness, a game convention.",
     "outerColor": [
