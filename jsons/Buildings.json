@@ -130,7 +130,7 @@
     "quote": "Palace, monastery, basilica and royal pantheon in a single granite building.",
     "civilopediaText": [
       {
-        "text": "It stands in San Lorenzo de El Escorial, in Madrid. Date in Wikidata: 1563.",
+        "text": "{It stands in San Lorenzo de El Escorial, in Madrid. Date in Wikidata:} 1563.",
         "link": "https://www.wikidata.org/wiki/Q28471"
       },
       {
@@ -156,7 +156,7 @@
     "quote": "Gaudí spent his last years on it, and the work went on without him.",
     "civilopediaText": [
       {
-        "text": "It stands in Barcelona, in Cataluña (Catalunya). Date in Wikidata: 1882.",
+        "text": "{It stands in Barcelona, in Cataluña (Catalunya). Date in Wikidata:} 1882.",
         "link": "https://www.wikidata.org/wiki/Q48435"
       },
       {
@@ -185,7 +185,7 @@
     "quote": "Titanium panels that change colour with the Bilbao sky, beside the estuary.",
     "civilopediaText": [
       {
-        "text": "It stands in Bilbao, in Euskadi (País Vasco). Date in Wikidata: 1997.",
+        "text": "{It stands in Bilbao, in Euskadi (País Vasco). Date in Wikidata:} 1997.",
         "link": "https://www.wikidata.org/wiki/Q179199"
       },
       {
@@ -214,14 +214,14 @@
         "text": "Together they held about 2,700,000 tonnes."
       },
       {
-        "text": "From 1953 hopper wagon trains linked one silo to another: that is why this one needs Railroads.",
+        "text": "{Hopper wagon trains linked one silo to another from} 1953{: that is why this one needs Railroads.}",
         "link": "https://es.wikipedia.org/wiki/Red_Nacional_de_Silos_y_Graneros"
       },
       {
         "text": "Technology, cost and effect are a game convention: as the network did with wheat, the city keeps part of its food when it grows."
       },
       {
-        "text": "Figures: FEGA, «Silos y parcelas», 2026-02-18.",
+        "text": "{Figures: FEGA, “Silos y parcelas”,} 2026-02-18.",
         "link": "https://www.fega.gob.es/es/el-fega/silos-parcelas"
       }
     ]
@@ -249,7 +249,7 @@
         "text": "A city with improved olives in its territory can build it. It gives olive oil to trade and more production on its olive tiles: a game convention."
       },
       {
-        "text": "Source: SIMO, Ministry of Agriculture, Fisheries and Food; 2024/25 campaign."
+        "text": "{Source: SIMO, Ministry of Agriculture, Fisheries and Food;} 2024{/25 campaign.}"
       }
     ]
   }
