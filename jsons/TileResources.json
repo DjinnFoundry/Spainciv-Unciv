@@ -18,6 +18,31 @@
     ]
   },
   {
+    "name": "Olives",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland",
+      "Hill"
+    ],
+    "food": 1,
+    "improvement": "Plantation",
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Doesn't generate naturally"
+    ]
+  },
+  {
+    "name": "Olive Oil",
+    "resourceType": "Luxury",
+    "gold": 2,
+    "uniques": [
+      "Doesn't generate naturally"
+    ]
+  },
+  {
     "name": "Fire aftermath due",
     "resourceType": "Bonus",
     "terrainsCanBeFoundOn": [],
@@ -84,6 +109,58 @@
   },
   {
     "name": "Fiesta ruling due",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Drought due",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Drought over",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Drought protected",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Desalination reserve",
     "resourceType": "Bonus",
     "terrainsCanBeFoundOn": [],
     "uniques": [

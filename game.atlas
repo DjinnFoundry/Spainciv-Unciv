@@ -10,303 +10,331 @@ ResourceIcons/Cerdo ibérico
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Andalucía
+ResourceIcons/Olives
   rotate: false
   xy: 103, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Andalucía
+ResourceIcons/Olive Oil
   rotate: false
   xy: 205, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Aragón
+NationPortraits/Andalucía
   rotate: false
   xy: 307, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Aragón
+NationIcons/Andalucía
   rotate: false
   xy: 409, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Asturias
+NationPortraits/Aragón
   rotate: false
   xy: 511, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Asturias
+NationIcons/Aragón
   rotate: false
   xy: 613, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Illes Balears
+NationPortraits/Asturias
   rotate: false
   xy: 715, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Illes Balears
+NationIcons/Asturias
   rotate: false
   xy: 817, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Canarias
+NationPortraits/Illes Balears
   rotate: false
   xy: 919, 1
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Canarias
+NationIcons/Illes Balears
   rotate: false
   xy: 1, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Cantabria
+NationPortraits/Canarias
   rotate: false
   xy: 103, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Cantabria
+NationIcons/Canarias
   rotate: false
   xy: 205, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Castilla y León
+NationPortraits/Cantabria
   rotate: false
   xy: 307, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Castilla y León
+NationIcons/Cantabria
   rotate: false
   xy: 409, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Castilla-La Mancha
+NationPortraits/Castilla y León
   rotate: false
   xy: 511, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Castilla-La Mancha
+NationIcons/Castilla y León
   rotate: false
   xy: 613, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Cataluña (Catalunya)
+NationPortraits/Castilla-La Mancha
   rotate: false
   xy: 715, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Cataluña (Catalunya)
+NationIcons/Castilla-La Mancha
   rotate: false
   xy: 817, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Comunitat Valenciana
+NationPortraits/Cataluña (Catalunya)
   rotate: false
   xy: 919, 103
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Comunitat Valenciana
+NationIcons/Cataluña (Catalunya)
   rotate: false
   xy: 1, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Extremadura
+NationPortraits/Comunitat Valenciana
   rotate: false
   xy: 103, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Extremadura
+NationIcons/Comunitat Valenciana
   rotate: false
   xy: 205, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Galicia
+NationPortraits/Extremadura
   rotate: false
   xy: 307, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Galicia
+NationIcons/Extremadura
   rotate: false
   xy: 409, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Madrid
+NationPortraits/Galicia
   rotate: false
   xy: 511, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Madrid
+NationIcons/Galicia
   rotate: false
   xy: 613, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Murcia
+NationPortraits/Madrid
   rotate: false
   xy: 715, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Murcia
+NationIcons/Madrid
   rotate: false
   xy: 817, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Navarra
+NationPortraits/Murcia
   rotate: false
   xy: 919, 205
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Navarra
+NationIcons/Murcia
   rotate: false
   xy: 1, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Euskadi (País Vasco)
+NationPortraits/Navarra
   rotate: false
   xy: 103, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Euskadi (País Vasco)
+NationIcons/Navarra
   rotate: false
   xy: 205, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/La Rioja
+NationPortraits/Euskadi (País Vasco)
   rotate: false
   xy: 307, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/La Rioja
+NationIcons/Euskadi (País Vasco)
   rotate: false
   xy: 409, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Ceuta
+NationPortraits/La Rioja
   rotate: false
   xy: 511, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationPortraits/Melilla
+NationIcons/La Rioja
   rotate: false
   xy: 613, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Tower of Hercules
+NationPortraits/Ceuta
   rotate: false
   xy: 715, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Aqueduct of Segovia
+NationPortraits/Melilla
   rotate: false
   xy: 817, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Mosque-Cathedral of Cordoba
+BuildingIcons/Tower of Hercules
   rotate: false
   xy: 919, 307
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Cathedral of Santiago de Compostela
+BuildingIcons/Aqueduct of Segovia
   rotate: false
   xy: 1, 409
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Monastery of El Escorial
+BuildingIcons/Mosque-Cathedral of Cordoba
   rotate: false
   xy: 103, 409
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Sagrada Família
+BuildingIcons/Cathedral of Santiago de Compostela
   rotate: false
   xy: 205, 409
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Guggenheim Museum Bilbao
+BuildingIcons/Monastery of El Escorial
   rotate: false
   xy: 307, 409
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Sagrada Família
+  rotate: false
+  xy: 409, 409
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Guggenheim Museum Bilbao
+  rotate: false
+  xy: 511, 409
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Grain silo
+  rotate: false
+  xy: 613, 409
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Olive Mill
+  rotate: false
+  xy: 715, 409
   size: 100, 100
   orig: 100, 100
   offset: 0, 0

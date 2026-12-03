@@ -522,5 +522,175 @@
         ]
       }
     ]
+  },
+  {
+    "name": "Drought warning",
+    "presentation": "Alert",
+    "text": "The reservoirs are falling and the farmers watch the sky: a drought is coming. In Spain, on average, each scarcity unit goes into alert or emergency one year in three.",
+    "choices": [
+      {
+        "text": "Raise a dam",
+        "uniques": [
+          "Gain [-60] [Gold] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [60] [Gold]> <before the [Medieval era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>",
+          "Set [Drought protected] to [1] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 60 gold, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "When the drought comes, the stored water will be enough."
+          }
+        ]
+      },
+      {
+        "text": "Raise a dam",
+        "uniques": [
+          "Gain [-150] [Gold] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [150] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>",
+          "Set [Drought protected] to [1] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 150 gold, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "When the drought comes, the stored water will be enough."
+          }
+        ]
+      },
+      {
+        "text": "Raise a dam",
+        "uniques": [
+          "Gain [-400] [Gold] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [400] [Gold]> <starting from the [Industrial era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>",
+          "Set [Drought protected] to [1] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 400 gold, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "When the drought comes, the stored water will be enough."
+          }
+        ]
+      },
+      {
+        "text": "Commission a desalination plant",
+        "uniques": [
+          "Gain [-800] [Gold] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [800] [Gold]> <starting from the [Industrial era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Desalination reserve] is equal to [0]> <when number of [[Coastal] Cities] is more than [0]> <hidden from users>",
+          "[+100]% weight to this choice for AI decisions",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>",
+          "Set [Drought protected] to [1] <hidden from users>",
+          "Set [Desalination reserve] to [1] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 800 gold, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "It covers this drought and the next one. Available from the Industrial era, with a city on the coast."
+          }
+        ]
+      },
+      {
+        "text": "Wait for rain",
+        "uniques": [
+          "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "It costs nothing. In 5 turns the drought comes and your cities will have less food."
+          }
+        ]
+      },
+      {
+        "text": "Rely on the desalination plant",
+        "uniques": [
+          "Only available <when number of [Desalination reserve] is equal to [1]> <hidden from users>",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The desalination plant you commissioned covers this drought."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Drought",
+    "presentation": "Alert",
+    "text": "Another winter has gone by with hardly any rain, and the drought is here.",
+    "uniques": [
+      "Only the first available choice is offered"
+    ],
+    "choices": [
+      {
+        "text": "The desalination plant holds",
+        "uniques": [
+          "Only available <when number of [Drought protected] is equal to [1]> <when number of [Desalination reserve] is equal to [1]> <hidden from users>",
+          "Set [Drought protected] to [0] <hidden from users>",
+          "Set [Drought due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your cities eat as usual. The plant also covers the next drought."
+          }
+        ]
+      },
+      {
+        "text": "The stored water holds",
+        "uniques": [
+          "Only available <when number of [Drought protected] is equal to [1]> <hidden from users>",
+          "Set [Drought protected] to [0] <hidden from users>",
+          "Set [Drought due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your cities eat as usual."
+          }
+        ]
+      },
+      {
+        "text": "The desalination plant holds",
+        "uniques": [
+          "Only available <when number of [Desalination reserve] is equal to [1]> <hidden from users>",
+          "Set [Desalination reserve] to [0] <hidden from users>",
+          "Set [Drought due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Your cities eat as usual. It was the last drought the plant covered."
+          }
+        ]
+      },
+      {
+        "text": "Ration the water",
+        "uniques": [
+          "[-25]% [Food] [in all cities] <for [5] turns> <hidden from users>",
+          "Set [Drought over] to [[turns] + 5] <hidden from users>",
+          "Set [Drought due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "All your cities get -25% food. It lasts 5 turns."
+          }
+        ]
+      }
+    ]
   }
 ]

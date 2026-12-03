@@ -11,9 +11,10 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
 
 - 83 × 53 casillas de 25 km (1994 de tierra, 958 de ellas españolas).
 - Reglas: Civ V - Gods & Kings, las de serie, más las 17 comunidades autónomas como civilizaciones, Ceuta y
-  Melilla como ciudades-estado, un recurso propio, el cerdo ibérico, 7 maravillas españolas, el suceso de la
-  temporada de incendios y dos cadenas de sucesos: después del incendio y la escalera de las fiestas. Probado en Unciv
-  5.0.1.
+  Melilla como ciudades-estado, tres recursos propios (el cerdo ibérico, las aceitunas y el aceite de oliva), una
+  almazara que convierte aceitunas en aceite, 7 maravillas españolas, el suceso de la temporada de
+  incendios, dos cadenas de sucesos (después del incendio y la escalera de las fiestas) y caminos en las cañadas reales.
+  Probado en Unciv 5.0.1.
 - Cada comunidad empieza en su capital, con su bandera, sus municipios más poblados (Padrón 2025) como
   nombres de ciudad y una ventaja sobre el recurso que más tiene. Elige la tuya en la bandera de tu jugador.
 - Castilla y León, la comunidad con mayor proporción de vecinos de 85 años o más entre los de 65 o más (Censo anual
@@ -22,11 +23,16 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
   España, con una diferencia mayor que el margen de la encuesta (Encuesta de Condiciones de Vida del INE,
   2025; España, 71,6 %), tienen +1 de felicidad en cada ciudad, otra convención del
   juego: Navarra (80,0 %), Illes Balears (79,6 %), País Vasco (76,0 %) y Aragón (75,1 %).
+- Las aceitunas salen en 21 casillas de las 22 comarcas agrarias con al menos 4 veces
+  la densidad de olivar de España (Censo Agrario 2020, INE). Una ciudad con aceitunas mejoradas en su territorio puede construir una almazara
+  (Calendario): da una unidad de aceite de oliva, un lujo que no está en el mapa, y una de producción más en cada
+  casilla de aceitunas. Las reglas de la almazara son convención del juego; su Civilopedia da el aceite que produjeron las
+  almazaras de España en la campaña 2024/25 (SIMO, Ministerio de Agricultura).
 - Al elegir el mapa «España» en una partida nueva, Unciv activa este mod por sí solo.
 
 | Civilización | Empieza en | Ventaja | Tendencia de inicio |
 |---|---|---|---|
-| Andalucía | Sevilla | Peces: 4 de las 5 casillas de peces del mapa (+1 comida, producción y oro) | ninguna |
+| Andalucía | Sevilla | Aceitunas: 19 de las 21 casillas de aceitunas del mapa (+1 comida, producción y oro) | ninguna |
 | Aragón | Zaragoza | Carbón: 2 de las 13 casillas de carbón del mapa (+1 comida, producción y oro; se ve con Industrialización); bienestar: el 75,1 % puntúa su vida de 7 a 10 (España, 71,6 %): +1 de felicidad en cada ciudad | Sabana |
 | Asturias | Oviedo | Carbón: 1 de las 13 casillas de carbón del mapa (+1 comida, producción y oro; se ve con Industrialización) | Montaña |
 | Illes Balears | Palma | Vino: 6 de las 129 casillas de vino del mapa (+1 comida, producción y oro); bienestar: el 79,6 % puntúa su vida de 7 a 10 (España, 71,6 %): +1 de felicidad en cada ciudad | Costa |
@@ -68,7 +74,9 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
 | Ovejas | 6 | las IGP de cordero (Cordero Manchego, Lechazo de Castilla y León, Ternasco de Aragón y otras) |
 | Peces | 5 | las IGP y DOP de pescado y marisco (Mejillón de Galicia, Caballa de Andalucía, Mojama de Barbate y otras) |
 | Trigo | 15 | las comarcas agrarias con al menos 4 veces la densidad de trigo de España (Censo Agrario 2020, INE): 15 comarcas |
+| Aceitunas | 21 | las comarcas agrarias con al menos 4 veces la densidad de olivar de España (Censo Agrario 2020, INE): 22 comarcas (recurso propio del mod) |
 | Piedra | 20 | las canteras de roca ornamental: granito, caliza, pizarra, arenisca y cuarcita (IGME, 2019) |
+| Ciervos | 5 | las provincias donde se cazan al menos 2 veces los ciervos, corzos y gamos por km² de España (Anuario de Estadística Forestal 2024, MITECO): 6 provincias. Cada una lleva la casilla libre de bosque o tundra con más tierra en cuadrículas donde el atlas de mamíferos de 2007 registra corzo o ciervo, y 5 la tienen. La caza cuenta lo abatido, no cuántos animales viven allí, y el 2 es una convención del mapa |
 
 ### Maravillas
 
@@ -90,6 +98,14 @@ ciudades no es el edificio de una ciudad.
 | Basílica de la Sagrada Familia | Barcelona | 1882 | Cataluña (Catalunya) | Cristo Redentor | Edad Moderna | 1250 |
 | Museo Guggenheim Bilbao | Bilbao | 1997 | Euskadi (País Vasco) | Ópera de Sídney | Edad Atómica | 1250 |
 | Alhambra | Granada | 1239 | Andalucía | Es la de Unciv | Edad Media | 400 |
+
+### Silo del trigo
+
+Una ciudad con Granero puede construir un Silo del trigo, que pide Vías Férreas. Dato (FEGA): el Estado levantó
+más de 900 silos y graneros para guardar el trigo, con sitio para unas 2.700.000 toneladas. Convención: el
+efecto (la ciudad guarda el 15 % de la comida al crecer), la tecnología (desde 1953 los trenes de vagones
+tolva unían unos silos con otros) y el coste (500 a velocidad estándar). El mapa no pone silos en las
+casillas: caerían en cientos de ellas y cada uno impediría una granja.
 
 ### Temporada de incendios
 
@@ -163,6 +179,35 @@ alto es el peldaño.
 | Fiestas de Interés Turístico Nacional | 164 | Secretaría de Estado de Turismo |
 | Fiestas de Interés Turístico Internacional | 90 | Secretaría de Estado de Turismo |
 
+### Sequía
+
+En cualquier turno, una civilización mayor puede recibir el aviso de sequía, que llega 5 turnos
+después: recrecer un embalse (el precio de las brigadas), encargar una desaladora (desde la Era Industrial y con una
+ciudad en la costa, 800 de oro, cubre esta sequía y la siguiente) o esperar (si llega sin nada
+preparado, −25 % de comida durante 5 turnos). Dato: los informes de sequía y
+escasez del Ministerio para la Transición Ecológica, 7 años hidrológicos (octubre de 2019 a
+septiembre de 2026); de media sobre los hexágonos del mapa, una unidad pasa por alerta o emergencia un 35,9 %
+de sus años. Convención: la probabilidad de aviso de cada turno es esa proporción, pero un turno no es un año; con la espera y
+el castigo, una civilización en la media de España recibe una sequía cada 8 a 13
+turnos. Cada terreno lleva la media de las casillas españolas de ese terreno y las casillas sin unidad estatal la de
+España; una sequía a la vez.
+
+| Terreno | Casillas españolas | Años con alerta (por mil) |
+|---|---|---|
+| Pradera | 98 | 268 |
+| Montaña | 68 | 346 |
+| Llanura | 786 | 385 |
+| Tundra | 6 | 214 |
+
+### Cañadas reales
+
+Empiezan con camino las casillas con 5 km o más de los quince itinerarios de la Red Nacional de Vías
+Pecuarias: las once cañadas reales y cuatro grupos de cordeles, cabañeras y camins ramaders. Son 342
+casillas. Cubren el 36 % de la tierra española, y casi todas forman una sola red. Dato: por dónde van
+(MITECO, Red General de Vías Pecuarias de 2024, con los itinerarios del Real Decreto 925/2026). Convención: un pasto con
+camino da +1 de comida. Los caminos no cuestan oro hasta que descubres la Rueda; desde entonces cuestan la mitad de lo
+normal, y un obrero puede quitar los que no quieras pagar. El mapa sin el mod no trae estos caminos.
+
 Cómo instalarlo y qué es dato real y qué es convención del juego: https://spainciv.djinnfoundry.com/jugar.html
 
 ## English
@@ -172,8 +217,9 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
 
 - 83 × 53 tiles 25 km across (1994 land tiles, 958 of them Spanish).
 - Ruleset: Civ V - Gods & Kings, the default, plus Spain's 17 autonomous communities as civilizations, Ceuta
-  and Melilla as city-states, one resource of its own, the Iberian pig («Cerdo ibérico»), 7 Spanish wonders,
-  the fire season event and two chains of events: after the fire, and the fiestas ladder. Tested in Unciv 5.0.1.
+  and Melilla as city-states, three resources of its own (the Iberian pig, «Cerdo ibérico», olives and olive oil),
+  an olive mill that turns olives into oil, 7 Spanish wonders, the fire season event, two chains of events
+  (after the fire, and the fiestas ladder) and roads on the royal drove roads. Tested in Unciv 5.0.1.
 - Each community starts in its capital, with its flag, its most populous municipalities (2025 Padrón) as city
   names and an advantage on the resource it holds most of. Pick yours on your player's flag.
 - Castilla y León, the community with the largest share of residents aged 85 and over among those 65 and over (INE
@@ -181,11 +227,16 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
 - The communities whose residents aged 16 and over rate their life 7 to 10 more often than those of the rest of
   Spain, by a gap larger than the survey's margin (INE Living Conditions Survey, 2025; Spain:
   71.6%), get +1 happiness in every city, another game convention: Navarre (80.0%), Balearic Islands (79.6%), Basque Country (76.0%) and Aragon (75.1%).
+- Olives stand on 21 tiles of the 22 agricultural comarcas with at least 4 times
+  Spain's density of olive groves (Censo Agrario 2020, INE). A city with improved olives in its territory can build an olive mill (Calendar):
+  it gives one olive oil, a luxury that is not on the map, and one more production on each olive tile. The mill's rules
+  are a game convention; its Civilopedia gives what Spain's mills made in the 2024/25 campaign (SIMO, Ministry
+  of Agriculture).
 - When you pick the map «España» for a new game, Unciv turns this mod on by itself.
 
 | Civilization | Starts in | Advantage | Start bias |
 |---|---|---|---|
-| Andalucía | Sevilla | Fish: 4 of the map's 5 fish tiles (+1 food, production and gold) | none |
+| Andalucía | Sevilla | Olives: 19 of the map's 21 olive tiles (+1 food, production and gold) | none |
 | Aragón | Zaragoza | Coal: 2 of the map's 13 coal tiles (+1 food, production and gold; revealed by Industrialization); wellbeing: 75.1% rate their life 7 to 10 (Spain: 71.6%): +1 happiness in every city | Plains |
 | Asturias | Oviedo | Coal: 1 of the map's 13 coal tiles (+1 food, production and gold; revealed by Industrialization) | Mountain |
 | Illes Balears | Palma | Wine: 6 of the map's 129 wine tiles (+1 food, production and gold); wellbeing: 79.6% rate their life 7 to 10 (Spain: 71.6%): +1 happiness in every city | Coast |
@@ -227,7 +278,9 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
 | Sheep | 6 | the lamb PGIs (Cordero Manchego, Lechazo de Castilla y León, Ternasco de Aragón and others) |
 | Fish | 5 | the fish and shellfish PGIs and PDOs (Mejillón de Galicia, Caballa de Andalucía, Mojama de Barbate and others) |
 | Wheat | 15 | the agricultural comarcas with at least 4 times Spain's density of wheat fields (Censo Agrario 2020, INE): 15 comarcas |
+| Olives | 21 | the agricultural comarcas with at least 4 times Spain's density of olive groves (Censo Agrario 2020, INE): 22 comarcas (the mod's own resource) |
 | Stone | 20 | ornamental-rock quarries: granite, limestone, slate, sandstone and quartzite (IGME, 2019) |
+| Deer | 5 | the provinces where at least 2 times Spain's red, roe and fallow deer per km² are hunted (Anuario de Estadística Forestal 2024, MITECO): 6 provinces. Each gets the free forest or tundra tile with the most land in squares where the 2007 mammal atlas records roe or red deer, and 5 have one. Hunting counts what was shot, not how many animals live there, and the 2 is the map's convention |
 
 ### Wonders
 
@@ -249,6 +302,14 @@ building.
 | Sagrada Família | Barcelona | 1882 | Cataluña (Catalunya) | Cristo Redentor | Modern era | 1250 |
 | Guggenheim Museum Bilbao | Bilbao | 1997 | Euskadi (País Vasco) | Sydney Opera House | Atomic era | 1250 |
 | Alhambra | Granada | 1239 | Andalucía | Unciv's own | Medieval era | 400 |
+
+### Grain silo
+
+A city with a Granary can build a Grain silo, which needs Railroads. Data (FEGA): the State built
+over 900 silos and granaries to store its wheat, with room for about 2,700,000 tonnes. Convention: the effect
+(the city keeps 15% of its food when it grows), the technology (from 1953 hopper wagon trains linked one
+silo to another) and the cost (500 at Standard speed). The map puts no silos on its tiles: they would fall
+on hundreds of them and each would bar a farm.
 
 ### Fire season
 
@@ -321,6 +382,34 @@ costs more the higher the step.
 | Municipalities of Spain | 8,132 | IGN (SIANE) |
 | Fiestas of National Tourist Interest | 164 | Secretaría de Estado de Turismo |
 | Fiestas of International Tourist Interest | 90 | Secretaría de Estado de Turismo |
+
+### Drought
+
+Any turn, a major civilization can get the drought warning, and the drought arrives 5 turns later:
+raise a dam (the fire crews' price), commission a desalination plant (from the Industrial era and with a city on the
+coast, 800 gold, covers this drought and the next) or wait (if it comes with nothing prepared,
+−25% food for 5 turns). Data: the drought and scarcity reports of the Ministry
+for the Ecological Transition, 7 hydrological years (October 2019 to September 2026); averaged over
+the map's hexes, a unit is in alert or emergency in 35.9% of its years. Convention: the chance of a
+warning each turn is that share, but a turn is not a year; with the wait and the penalty, a civilization at Spain's
+mean gets a drought every 8 to 13 turns. Each terrain takes the mean of Spain's
+tiles of that terrain and tiles with no national unit Spain's mean; one drought at a time.
+
+| Terrain | Spanish tiles | Years in alert (per mille) |
+|---|---|---|
+| Grassland | 98 | 268 |
+| Mountain | 68 | 346 |
+| Plains | 786 | 385 |
+| Tundra | 6 | 214 |
+
+### Royal drove roads
+
+The tiles with 5 km or more of the fifteen itineraries of the Red Nacional de Vías Pecuarias start with
+a road: the eleven cañadas reales and four groups of cordeles, cabañeras and camins ramaders. They are 342
+tiles. They cover 36% of Spain's land, and nearly all of them make one network. Data: where they run
+(MITECO, Red General de Vías Pecuarias, 2024, with the itineraries of Royal Decree 925/2026). Convention: a Pasture with
+a road gives +1 Food. Roads cost no gold until you discover The Wheel; from then on they cost half the usual, and a
+Worker can remove the ones you do not want to pay for. The map without the mod carries none of these roads.
 
 How to install it, and what is real data and what is game convention: https://spainciv.djinnfoundry.com/play.html
 

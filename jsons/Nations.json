@@ -3,13 +3,13 @@
     "name": "Andalucía",
     "leaderName": "President of the Junta",
     "startBias": [],
-    "uniqueName": "Land of Fish",
+    "uniqueName": "Land of Olives",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Fish] tiles [in all cities]",
+      "[+1 Food, +1 Production, +1 Gold] from [Olives] tiles [in all cities]",
       "[+20]% Production when constructing [Mosque-Cathedral of Cordoba] wonders [in all cities]",
       "[+20]% Production when constructing [Alhambra] wonders [in all cities]"
     ],
-    "startIntroPart1": "Almost nine million people are waiting to see what you make of Andalucía. You start in Sevilla. Your land and coast hold almost all of the map's fish tiles, and your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Almost nine million people are waiting to see what you make of Andalucía. You start in Sevilla. Your land and coast hold almost all of the map's olive tiles, and your cities get one more food, production and gold from each one they work.",
     "outerColor": [
       0,
       122,
