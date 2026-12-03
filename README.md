@@ -109,9 +109,9 @@ casillas entre 100.000; toda España, uno por temporada, frente a unos 30,4 en e
 
 ### Después del incendio
 
-Al turno siguiente de cada incendio puedes repoblar para madera o para proteger el suelo (oro: 30,
+Al turno siguiente de cada incendio puedes repoblar para madera o para sujetar el suelo (oro: 30,
 75 o 200 según la era, por la velocidad de la partida; una repoblación pendiente a
-la vez) o dejar que se regenere solo. 20 turnos después, la madera vale 2 veces lo
+la vez) o dejar que el monte se recupere solo. 20 turnos después, la madera vale 2 veces lo
 que cuesta repoblar, y el bosque protector da +1 de felicidad en cada ciudad durante
 20 turnos. Dato: de 2016 a 2022 el EFFIS cartografió 734.275 ha
 quemadas (incendios de unas 30 ha o más en cualquier suelo, y más pequeños desde 2020) y las comunidades declararon
@@ -120,7 +120,7 @@ anual de proyectos y actuaciones forestales, tablas resumen con fecha de actuali
 10 por cada 100 quemadas, una comparación de totales y no lo repoblado en lo quemado; el
 61,6 % fue para madera. La forestación de tierras agrícolas (12.866 ha) no cuenta.
 Convención: cuando puede pagar y no tiene una repoblación pendiente, la IA elige cada opción en esa proporción
-(regenerar 89,5 %, madera 6,4 %, suelo 4,0 %); el precio,
+(recuperarse solo 89,5 %, madera 6,4 %, suelo 4,0 %); el precio,
 los plazos y los premios son del juego.
 
 | Año | Quemado (ha) | Repoblado (ha) | Madera (ha) | Protectora (ha) |
@@ -145,14 +145,14 @@ puede pedir la nacional (Orden ICT/851/2019, artículos 2 y 4) y con 5 de nacion
 35 % de éxito. Cada peldaño da cultura en la capital. Dato: las listas de las comunidades
 autónomas y de la Secretaría de Estado de Turismo; Illes Balears, País Vasco, Ceuta y Melilla no han declarado ninguna fiesta. Convención: una
 ciudad cuenta como un municipio, un turno es un año, el éxito sale de cuántas fiestas hay hoy en cada peldaño (no es
-una tasa de aprobación, que nadie publica) y el oro y la cultura son del juego: una solicitud al Ministerio cuesta su
-probabilidad de éxito por la cultura que añade por el precio de la autonómica.
+una tasa de aprobación, que nadie publica) y el oro y la cultura son del juego: cada solicitud cuesta más cuanto más
+alto es el peldaño.
 
 | Declaración | Oro (antes de la Edad Media / hasta la Era Industrial / desde ella) | Cultura por turno | Éxito |
 |---|---|---|---|
 | Autonómica | 30 / 75 / 200 | 1 | — |
-| Nacional | 3 / 8 / 20 | 2 | 10 % |
-| Internacional | 21 / 52 / 140 | 4 | 35 % |
+| Nacional | 75 / 188 / 500 | 2 | 10 % |
+| Internacional | 200 / 500 / 1333 | 4 | 35 % |
 
 | Dato | Cuántas | De dónde |
 |---|---|---|
@@ -269,9 +269,9 @@ turns, and the price and the penalty are the game's.
 
 ### After the fire
 
-The turn after each fire you can replant for timber or to protect the soil (gold: 30,
+The turn after each fire you can replant for timber or to hold the soil (gold: 30,
 75 or 200 by era, times the game speed; one planting pending at a time) or let the
-land regrow on its own. 20 turns later the timber is worth 2 times what planting
+land recover on its own. 20 turns later the timber is worth 2 times what planting
 costs, and the protective forest gives +1 happiness in every city for 20 turns.
 Data: from 2016 to 2022 EFFIS mapped 734,275 ha burnt (fires of about 30 ha or
 more on any land, and smaller ones from 2020) and the communities reported 76,918 ha of protective and
@@ -279,7 +279,7 @@ productive planting (Spanish Ministry for the Ecological Transition, annual stat
 tables updated 2025-07-10), 10 for every 100 burnt, a comparison of totals and not
 planting on burnt land; 61.6% was for timber. The afforestation of farmland (12,866 ha)
 does not count. Convention: when it can pay and has no planting pending, the AI picks each option in that proportion
-(regrow 89.5%, timber 6.4%, soil 4.0%); the price,
+(recover 89.5%, timber 6.4%, soil 4.0%); the price,
 the delays and the rewards are the game's.
 
 | Year | Burnt (ha) | Planted (ha) | Timber (ha) | Protective (ha) |
@@ -304,14 +304,14 @@ international one (articles 5 and 7); the Ministry rules the next turn (article 
 and 35% of the time. Each step gives culture in the capital. Data: the lists of the
 autonomous communities and of the Secretaría de Estado de Turismo; Balearic Islands, Basque Country, Ceuta and Melilla have declared no fiestas.
 Convention: a city counts as a municipality, a turn is a year, the success comes from how many fiestas sit on each
-step today (not an approval rate, which nobody publishes), and the gold and culture are the game's: an application to
-the Ministry costs its chance of success times the culture it adds times the regional declaration's price.
+step today (not an approval rate, which nobody publishes), and the gold and culture are the game's: each application
+costs more the higher the step.
 
 | Declaration | Gold (before the Medieval era / up to the Industrial era / from it on) | Culture a turn | Success |
 |---|---|---|---|
 | Regional | 30 / 75 / 200 | 1 | — |
-| National | 3 / 8 / 20 | 2 | 10% |
-| International | 21 / 52 / 140 | 4 | 35% |
+| National | 75 / 188 / 500 | 2 | 10% |
+| International | 200 / 500 / 1,333 | 4 | 35% |
 
 | Data | How many | Source |
 |---|---|---|

@@ -14,6 +14,7 @@
       "Gain a free [Lighthouse] [in this city]"
     ],
     "requiredTech": "Optics",
+    "quote": "The Romans raised it to guide ships on the Atlantic, and it still shines every night.",
     "civilopediaText": [
       {
         "text": "It stands in A Coruña, in Galicia. Date in Wikidata: 1st century.",
@@ -40,6 +41,7 @@
     "uniques": [
       "Gain a free [Aqueduct] [in this city]"
     ],
+    "quote": "Granite blocks with no mortar, standing for almost two thousand years.",
     "civilopediaText": [
       {
         "text": "It stands in Segovia, in Castilla y León. Date in Wikidata: 2nd century.",
@@ -72,6 +74,7 @@
       "All newly-trained [Great Prophet] units [in this city] receive the [Devout] promotion"
     ],
     "requiredTech": "Theology",
+    "quote": "A forest of columns under arches of red and white voussoirs.",
     "civilopediaText": [
       {
         "text": "It stands in Córdoba, in Andalucía. Date in Wikidata: 786.",
@@ -98,6 +101,7 @@
     },
     "isWonder": true,
     "requiredTech": "Physics",
+    "quote": "At the end of the Way, the botafumeiro swings across the transept above the pilgrims.",
     "civilopediaText": [
       {
         "text": "It stands in Santiago de Compostela, in Galicia. Date in Wikidata: 9th century.",
@@ -123,6 +127,7 @@
       "[-10]% Unhappiness from [Population] [in all non-occupied cities]"
     ],
     "requiredTech": "Banking",
+    "quote": "Palace, monastery, basilica and royal pantheon in a single granite building.",
     "civilopediaText": [
       {
         "text": "It stands in San Lorenzo de El Escorial, in Madrid. Date in Wikidata: 1563.",
@@ -148,6 +153,7 @@
       "[-10]% Culture cost of adopting new Policies"
     ],
     "requiredTech": "Plastics",
+    "quote": "Gaudí spent his last years on it, and the work went on without him.",
     "civilopediaText": [
       {
         "text": "It stands in Barcelona, in Cataluña (Catalunya). Date in Wikidata: 1882.",
@@ -176,6 +182,7 @@
       "Must be next to [Coast]"
     ],
     "requiredTech": "Ecology",
+    "quote": "Titanium panels that change colour with the Bilbao sky, beside the estuary.",
     "civilopediaText": [
       {
         "text": "It stands in Bilbao, in Euskadi (País Vasco). Date in Wikidata: 1997.",

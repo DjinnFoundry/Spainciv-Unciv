@@ -141,13 +141,13 @@
   ],
   "civilopediaText": [
     {
-      "text": "Fire season: every 5 turns a great fire can break out on your land, more likely the more land you own, and more in hills and mountains, from the fires EFFIS mapped in Spain."
+      "text": "Fire season: every 5 turns a great fire can break out on your land, more likely the more land you own, and about 3 times as likely per tile in hills and mountains as on flat land. It comes from the 311 fires of 500 ha or more that EFFIS mapped in Spain in 10 seasons."
     },
     {
-      "text": "After the fire: the turn after a great fire you can replant for timber or to protect the soil, or let the land regrow on its own; a planting grows in 20 turns. When it can choose freely, the AI picks each option in the proportion of the data: the area planted against the area burnt, and the share planted for timber."
+      "text": "After the fire: the turn after a great fire you can replant for timber or to hold the soil, or let the land recover on its own; a planting grows in 20 turns. In the 7 seasons that both EFFIS and the Ministry's forest statistics cover, EFFIS mapped about 104,896 ha burnt a season (fires of about 30 ha or more on any land) and the autonomous communities reported about 10,988 ha of protective or productive planting a year, 62% of it for timber; that compares totals, not what was planted on burnt land. When it can choose freely, the AI picks each option in that proportion."
     },
     {
-      "text": "Fiestas of tourist interest: every 5 turns one of your cities can apply for the regional declaration, more likely the more cities you have. After 5 turns as regional you can apply for the national one, and after 5 as national for the international one; the Ministry rules the next turn. Each declaration gives culture in the capital."
+      "text": "Fiestas of tourist interest: every 5 turns one of your cities can apply for the regional declaration, more likely the more cities you have. After 5 turns as regional you can apply for the national one, and after 5 as national for the international one; the Ministry rules the next turn. Each declaration gives culture in the capital. Each application is paid in gold once, also when it is refused: at Standard speed and before the Medieval era, 30 for the regional one, 75 for the national one and 200 for the international one, and more in later eras. It comes from the official lists: 1,162 regional fiestas in 929 of the 8,132 municipalities, declared by 15 communities (Balearic Islands, Basque Country, Ceuta and Melilla have declared none), 120 of them also with a State declaration; and 164 national and 90 international fiestas on the lists of the Secretaría de Estado de Turismo."
     }
   ]
 }
