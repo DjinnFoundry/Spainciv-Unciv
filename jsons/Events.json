@@ -72,7 +72,7 @@
   {
     "name": "After the fire",
     "presentation": "Alert",
-    "text": "The fire is out and a blackened hillside is left; people want to know what you will do with it. In Spain, for every ten hectares that burn, roughly one is replanted, though not always in the same place.",
+    "text": "The fire is out and a blackened hillside is left; people want to know what you will do with it. In Spain, for every nine hectares that burn, roughly one is replanted, though not always in the same place.",
     "choices": [
       {
         "text": "Replant for timber",
@@ -80,7 +80,7 @@
           "Gain [-30] [Gold] <(modified by game speed)> <hidden from users>",
           "Only available <when above [30] [Gold]> <before the [Medieval era]> <(modified by game speed)> <hidden from users>",
           "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
-          "[+60]% weight to this choice for AI decisions",
+          "[+43]% weight to this choice for AI decisions",
           "Set [Replanting due] to [[turns] + 20] <hidden from users>",
           "Set [Replanting kind] to [1] <hidden from users>",
           "Set [Fire aftermath due] to [0] <hidden from users>"
@@ -100,7 +100,7 @@
           "Gain [-75] [Gold] <(modified by game speed)> <hidden from users>",
           "Only available <when above [75] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)> <hidden from users>",
           "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
-          "[+60]% weight to this choice for AI decisions",
+          "[+43]% weight to this choice for AI decisions",
           "Set [Replanting due] to [[turns] + 20] <hidden from users>",
           "Set [Replanting kind] to [1] <hidden from users>",
           "Set [Fire aftermath due] to [0] <hidden from users>"
@@ -120,7 +120,7 @@
           "Gain [-200] [Gold] <(modified by game speed)> <hidden from users>",
           "Only available <when above [200] [Gold]> <starting from the [Industrial era]> <(modified by game speed)> <hidden from users>",
           "Only available <when number of [Replanting due] is equal to [0]> <hidden from users>",
-          "[+60]% weight to this choice for AI decisions",
+          "[+43]% weight to this choice for AI decisions",
           "Set [Replanting due] to [[turns] + 20] <hidden from users>",
           "Set [Replanting kind] to [1] <hidden from users>",
           "Set [Fire aftermath due] to [0] <hidden from users>"
@@ -194,7 +194,7 @@
       {
         "text": "Let the land recover on its own",
         "uniques": [
-          "[+2126]% weight to this choice for AI decisions",
+          "[+1767]% weight to this choice for AI decisions",
           "Set [Fire aftermath due] to [0] <hidden from users>"
         ],
         "civilopediaText": [
@@ -606,6 +606,69 @@
         ]
       },
       {
+        "text": "Carry the saint out to pray for rain",
+        "uniques": [
+          "Gain [-10] [Culture] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [10] [Culture]> <before the [Medieval era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>",
+          "Set [Drought rogation] to [1] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 10 culture, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "It comes out of the culture you are saving for your next policy."
+          },
+          {
+            "text": "Rain comes in time after roughly one in three processions."
+          }
+        ]
+      },
+      {
+        "text": "Carry the saint out to pray for rain",
+        "uniques": [
+          "Gain [-60] [Culture] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [60] [Culture]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>",
+          "Set [Drought rogation] to [1] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 60 culture, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "It comes out of the culture you are saving for your next policy."
+          },
+          {
+            "text": "Rain comes in time after roughly one in three processions."
+          }
+        ]
+      },
+      {
+        "text": "Carry the saint out to pray for rain",
+        "uniques": [
+          "Gain [-200] [Culture] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [200] [Culture]> <starting from the [Industrial era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
+          "Set [Drought due] to [[turns] + 5] <hidden from users>",
+          "Set [Drought rogation] to [1] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 200 culture, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "It comes out of the culture you are saving for your next policy."
+          },
+          {
+            "text": "Rain comes in time after roughly one in three processions."
+          }
+        ]
+      },
+      {
         "text": "Wait for rain",
         "uniques": [
           "Only available <when number of [Desalination reserve] is equal to [0]> <hidden from users>",
@@ -644,7 +707,8 @@
         "uniques": [
           "Only available <when number of [Drought protected] is equal to [1]> <when number of [Desalination reserve] is equal to [1]> <hidden from users>",
           "Set [Drought protected] to [0] <hidden from users>",
-          "Set [Drought due] to [0] <hidden from users>"
+          "Set [Drought due] to [0] <hidden from users>",
+          "Set [Drought rogation] to [0] <hidden from users>"
         ],
         "civilopediaText": [
           {
@@ -657,7 +721,8 @@
         "uniques": [
           "Only available <when number of [Drought protected] is equal to [1]> <hidden from users>",
           "Set [Drought protected] to [0] <hidden from users>",
-          "Set [Drought due] to [0] <hidden from users>"
+          "Set [Drought due] to [0] <hidden from users>",
+          "Set [Drought rogation] to [0] <hidden from users>"
         ],
         "civilopediaText": [
           {
@@ -670,7 +735,8 @@
         "uniques": [
           "Only available <when number of [Desalination reserve] is equal to [1]> <hidden from users>",
           "Set [Desalination reserve] to [0] <hidden from users>",
-          "Set [Drought due] to [0] <hidden from users>"
+          "Set [Drought due] to [0] <hidden from users>",
+          "Set [Drought rogation] to [0] <hidden from users>"
         ],
         "civilopediaText": [
           {
@@ -679,15 +745,149 @@
         ]
       },
       {
+        "text": "The rain came in time",
+        "uniques": [
+          "Only available <when number of [Drought rogation] is equal to [1]> <with [33]% chance> <hidden from users>",
+          "Set [Drought due] to [0] <hidden from users>",
+          "Set [Drought rogation] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The procession went out and the rain arrived before the drought. Your cities eat as usual."
+          }
+        ]
+      },
+      {
+        "text": "No rain came",
+        "uniques": [
+          "Only available <when number of [Drought rogation] is equal to [1]> <hidden from users>",
+          "[-25]% [Food] [in all cities] <for [5] turns> <hidden from users>",
+          "Set [Drought over] to [[turns] + 5] <hidden from users>",
+          "Set [Drought due] to [0] <hidden from users>",
+          "Set [Drought rogation] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The procession went out, but the sky stayed clear."
+          },
+          {
+            "text": "All your cities get -25% food. It lasts 5 turns."
+          }
+        ]
+      },
+      {
         "text": "Ration the water",
         "uniques": [
           "[-25]% [Food] [in all cities] <for [5] turns> <hidden from users>",
           "Set [Drought over] to [[turns] + 5] <hidden from users>",
-          "Set [Drought due] to [0] <hidden from users>"
+          "Set [Drought due] to [0] <hidden from users>",
+          "Set [Drought rogation] to [0] <hidden from users>"
         ],
         "civilopediaText": [
           {
             "text": "All your cities get -25% food. It lasts 5 turns."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "The grid needs servicing",
+    "presentation": "Alert",
+    "text": "The power company's engineers warn that the grid needs servicing before it fails. In Spain, faults in the grid itself leave it without power for over forty minutes a year on average.",
+    "choices": [
+      {
+        "text": "Schedule the outage",
+        "uniques": [
+          "Gain [-400] [Gold] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [400] [Gold]> <starting from the [Industrial era]> <(modified by game speed)> <hidden from users>",
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 400 gold, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "You cut the power for a while with notice and the grid is serviced: no blackout this time."
+          }
+        ]
+      },
+      {
+        "text": "Leave it for later",
+        "uniques": [
+          "Set [Blackout due] to [[turns] + 5] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "It costs nothing. In 5 turns the blackout comes and your cities will produce less."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Blackout",
+    "presentation": "Alert",
+    "text": "The grid nobody serviced has failed and the cities are in the dark.",
+    "choices": [
+      {
+        "text": "Send out the repair crews",
+        "uniques": [
+          "[-25]% [Production] [in all cities] <for [5] turns> <hidden from users>",
+          "Set [Blackout over] to [[turns] + 5] <hidden from users>",
+          "Set [Blackout due] to [0] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "All your cities get -25% production. It lasts 5 turns."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Raiders on the coast",
+    "presentation": "Alert",
+    "text": "At dawn there are sails nobody expected off the beach, and a galliot has already put men ashore. Wikidata records almost twenty corsair raids on Spain's coast.",
+    "choices": [
+      {
+        "text": "The beacon gave the alarm and everyone ran behind the walls",
+        "uniques": [
+          "Only available <when number of [Owned [Coastal watchtower] Tiles] is more than [[[Coastal] Cities] - 1]> <hidden from users>",
+          "[-25]% [Food] [in all coastal cities] <for [5] turns> <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "The corsairs burn what is in the fields: your coastal cities get -25% food for 5 turns."
+          }
+        ]
+      },
+      {
+        "text": "Pay the captives' ransom",
+        "uniques": [
+          "Gain [-150] [Gold] <(modified by game speed)> <hidden from users>",
+          "Only available <when above [150] [Gold]> <starting from the [Medieval era]> <before the [Industrial era]> <(modified by game speed)> <hidden from users>",
+          "Only available <when number of [Owned [Coastal watchtower] Tiles] is less than [[Coastal] Cities]> <hidden from users>",
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "civilopediaText": [
+          {
+            "text": "You pay 150 gold, once (at Standard speed; more in slower games, less in faster ones)."
+          },
+          {
+            "text": "The captives come home."
+          }
+        ]
+      },
+      {
+        "text": "Refuse to pay",
+        "uniques": [
+          "Only available <when number of [Owned [Coastal watchtower] Tiles] is less than [[Coastal] Cities]> <hidden from users>",
+          "[-1] population [in all coastal cities] <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Each coastal city loses 1 population."
           }
         ]
       }

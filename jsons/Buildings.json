@@ -252,5 +252,41 @@
         "text": "{Source: SIMO, Ministry of Agriculture, Fisheries and Food;} 2024{/25 campaign.}"
       }
     ]
+  },
+  {
+    "name": "Nursery school",
+    "maintenance": 1,
+    "hurryCostModifier": 25,
+    "requiredTech": "Scientific Theory",
+    "uniques": [
+      "[+10]% growth [in this city]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "In Spain just over half of children aged 0 to 2 attend a nursery school."
+      },
+      {
+        "text": "At age 2, about 76% attend."
+      },
+      {
+        "text": "Before their first birthday, roughly one in six attend."
+      },
+      {
+        "text": "The community with the highest rate is Galicia, at about 64%."
+      },
+      {
+        "text": "Technology, cost and effect are a game convention: the city grows 10% faster."
+      },
+      {
+        "text": "It needs Scientific Theory, like the Public School."
+      },
+      {
+        "text": "The statistic counts only the nursery schools the education administration authorises: a child in an unauthorised nursery or cared for at home counts as not enrolled."
+      },
+      {
+        "text": "{Figures of the Ministry of Education, Vocational Training and Sports for the school year} 2025{-26, provisional, from the Estadística de las Enseñanzas no universitarias.}",
+        "link": "https://www.educacionfpydeportes.gob.es/inee/indicadores/sistema-estatal/indicadores-dinamicos/indicador-e2-1-tasa-escolaridad.html"
+      }
+    ]
   }
 ]

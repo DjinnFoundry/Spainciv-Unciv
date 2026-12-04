@@ -1,5 +1,5 @@
 game.png
-size: 1024, 512
+size: 1024, 1024
 format: RGBA8888
 filter: MipMapLinearLinear, Linear
 repeat: none
@@ -332,9 +332,30 @@ BuildingIcons/Grain silo
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Olive Mill
+BuildingIcons/Nursery school
   rotate: false
   xy: 715, 409
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Olive Mill
+  rotate: false
+  xy: 817, 409
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Coastal watchtower
+  rotate: false
+  xy: 919, 409
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Replant forest
+  rotate: false
+  xy: 1, 511
   size: 100, 100
   orig: 100, 100
   offset: 0, 0

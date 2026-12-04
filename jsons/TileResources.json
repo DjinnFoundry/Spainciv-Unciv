@@ -171,5 +171,44 @@
       "Doesn't generate naturally",
       "Excluded from map editor"
     ]
+  },
+  {
+    "name": "Drought rogation",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Blackout due",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Blackout over",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
   }
 ]

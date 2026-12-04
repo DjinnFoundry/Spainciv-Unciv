@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Coastal watchtower",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "turnsToBuild": 5,
+    "techRequired": "Engineering",
+    "culture": 1,
+    "uniques": [
+      "Can only be built on [Coastal] tiles",
+      "Only available <for [Mediterranean shore] Civilizations> <hidden from users>",
+      "Will not be replaced by automated units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "With at least one coastal watchtower for each coastal city, the warning comes in time."
+      },
+      {
+        "text": "Only Andalusia, Balearic Islands, Catalonia, Valencian Community and Region of Murcia can build it, the communities the raid can reach."
+      },
+      {
+        "text": "Frequency, reach and effects are a game convention."
+      },
+      {
+        "text": "Wikidata places almost 270 watchtowers 5 km or less from the sea."
+      },
+      {
+        "text": "Almost all of them face the Mediterranean, the Balearics or the Gulf of Cádiz."
+      },
+      {
+        "text": "From one tower to the nearest there are usually about three kilometres."
+      },
+      {
+        "text": "{The oldest raid it records is “Sack of Torreblanca”, in} 1397{; the latest, “Monastery of San Ginés de la Jara raid”, in} 1640."
+      },
+      {
+        "text": "Almenara, in the Spanish Academy's dictionary: a fire lit on watchtowers or towers to warn of something, such as enemy troops or ships arriving.",
+        "link": "https://dle.rae.es/almenara"
+      },
+      {
+        "text": "About 90% of the coastal towers are Bienes de Interés Cultural: that is why it gives culture; technology and effect are a convention."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), queried on 3 December} 2026.",
+        "link": "https://www.wikidata.org/wiki/Q947103"
+      }
+    ]
+  },
+  {
+    "name": "Replant forest",
+    "terrainsCanBeBuiltOn": [
+      "Plains",
+      "Grassland",
+      "Tundra",
+      "Hill"
+    ],
+    "turnsToBuild": 10,
+    "techRequired": "Mining",
+    "uniques": [
+      "Turn this tile into a [Forest] tile",
+      "Cannot be built on [Forest] tiles",
+      "Cannot be built on [Jungle] tiles",
+      "Cannot be built on [Marsh] tiles",
+      "Cannot be built on [Desert] tiles",
+      "Cannot be built on [Snow] tiles"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Plants trees on plains, grassland, tundra or hills with no forest (not desert or snow hills); when the work ends, the tile is forest again."
+      },
+      {
+        "text": "In Spain, over 60% of the planting split by type goes where there was forest, even if a fire, a felling or a storm had left it bare; several communities report all of theirs as one type."
+      },
+      {
+        "text": "Each year, plants that did not take, that year or earlier, are also replaced on over 1,300 ha of protective or productive forest."
+      },
+      {
+        "text": "The turns, the technology and the forest being there when the work ends are a game convention: on a real hillside a planted tree takes years to become forest, and not every one takes."
+      },
+      {
+        "text": "Figures: Spain's Ministry for the Ecological Transition, Anuario de Estadística Forestal."
+      }
+    ]
+  }
+]

@@ -17,12 +17,18 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
   Probado en Unciv 5.0.1.
 - Cada comunidad empieza en su capital, con su bandera, sus municipios más poblados (Padrón 2025) como
   nombres de ciudad y una ventaja sobre el recurso que más tiene. Elige la tuya en la bandera de tu jugador.
+- Espías: los cinco nombres más puestos a los niños y a las niñas nacidos en la comunidad en 2025 (Estadística de
+  nacimientos del INE), si activas el espionaje.
 - Castilla y León, la comunidad con mayor proporción de vecinos de 85 años o más entre los de 65 o más (Censo anual
   de población del INE), crece además un 10 % más rápido: es una convención del juego.
 - Las comunidades cuyos residentes de 16 años o más puntúan su vida de 7 a 10 más a menudo que los del resto de
   España, con una diferencia mayor que el margen de la encuesta (Encuesta de Condiciones de Vida del INE,
   2025; España, 71,6 %), tienen +1 de felicidad en cada ciudad, otra convención del
   juego: Navarra (80,0 %), Illes Balears (79,6 %), País Vasco (76,0 %) y Aragón (75,1 %).
+- Las comunidades cuyos residentes solicitan más patentes y modelos de utilidad por habitante que la media de España
+  (OEPM, 2024 y 2025; España, 7,8 por cada 100.000 habitantes), con una diferencia mayor que
+  la que daría el azar (intervalo de Poisson exacto al 95 %), tienen un 10 % más de ciencia en cada ciudad,
+  otra convención del juego: Comunitat Valenciana (11,1), Comunidad de Madrid (10,3), Navarra (10,2) y Región de Murcia (9,7).
 - Las aceitunas salen en 21 casillas de las 22 comarcas agrarias con al menos 4 veces
   la densidad de olivar de España (Censo Agrario 2020, INE). Una ciudad con aceitunas mejoradas en su territorio puede construir una almazara
   (Calendario): da una unidad de aceite de oliva, un lujo que no está en el mapa, y una de producción más en cada
@@ -41,12 +47,12 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
 | Castilla y León | Valladolid | Ovejas: 1 de las 6 casillas de ovejas del mapa (+1 comida, producción y oro); longevidad: el 19,2 % de los de 65 o más tiene 85 o más, la mayor proporción (España, 15,6 %): +10 % de crecimiento | Sabana |
 | Castilla-La Mancha | Toledo (a 1 casilla) | Vino: 26 de las 129 casillas de vino del mapa (+1 comida, producción y oro) | Sabana |
 | Cataluña (Catalunya) | Barcelona | Mármol: 2 de las 14 casillas de mármol del mapa (+1 comida, producción y oro) | Bosque |
-| Comunitat Valenciana | València | Mármol: 3 de las 14 casillas de mármol del mapa (+1 comida, producción y oro) | Costa |
+| Comunitat Valenciana | València | Mármol: 3 de las 14 casillas de mármol del mapa (+1 comida, producción y oro); inventiva: 11,1 solicitudes de patentes y modelos de utilidad por cada 100.000 habitantes en 2024 y 2025 (España, 7,8): +10 % de ciencia en cada ciudad | Costa |
 | Extremadura | Mérida | Cerdo ibérico: 1 de las 4 casillas de cerdo ibérico del mapa (+1 comida, producción y oro) | Pradera |
 | Galicia | Santiago de Compostela | Peces: 1 de las 5 casillas de peces del mapa (+1 comida, producción y oro) | Bosque |
-| Madrid | Madrid | Plata: 1 de las 15 casillas de plata del mapa (+1 comida, producción y oro) | ninguna |
-| Murcia | Murcia | Sal: 3 de las 27 casillas de sal del mapa (+1 comida, producción y oro) | Costa |
-| Navarra | Pamplona/Iruña | Caballos: 4 de las 18 casillas de caballos del mapa (+1 comida, producción y oro; se ve con Ganadería); bienestar: el 80,0 % puntúa su vida de 7 a 10 (España, 71,6 %): +1 de felicidad en cada ciudad | Pradera |
+| Madrid | Madrid | Plata: 1 de las 15 casillas de plata del mapa (+1 comida, producción y oro); inventiva: 10,3 solicitudes de patentes y modelos de utilidad por cada 100.000 habitantes en 2024 y 2025 (España, 7,8): +10 % de ciencia en cada ciudad | ninguna |
+| Murcia | Murcia | Sal: 3 de las 27 casillas de sal del mapa (+1 comida, producción y oro); inventiva: 9,7 solicitudes de patentes y modelos de utilidad por cada 100.000 habitantes en 2024 y 2025 (España, 7,8): +10 % de ciencia en cada ciudad | Costa |
+| Navarra | Pamplona/Iruña | Caballos: 4 de las 18 casillas de caballos del mapa (+1 comida, producción y oro; se ve con Ganadería); bienestar: el 80,0 % puntúa su vida de 7 a 10 (España, 71,6 %): +1 de felicidad en cada ciudad; inventiva: 10,2 solicitudes de patentes y modelos de utilidad por cada 100.000 habitantes en 2024 y 2025 (España, 7,8): +10 % de ciencia en cada ciudad | Pradera |
 | Euskadi (País Vasco) | Vitoria-Gasteiz | Caballos: 2 de las 18 casillas de caballos del mapa (+1 comida, producción y oro; se ve con Ganadería); bienestar: el 76,0 % puntúa su vida de 7 a 10 (España, 71,6 %): +1 de felicidad en cada ciudad | Bosque |
 | La Rioja | Logroño (a 2 casillas) | Vino: 2 de las 129 casillas de vino del mapa (+1 comida, producción y oro) | Colinas |
 | Ceuta | Ceuta | Ciudad-estado marítima |  |
@@ -107,6 +113,26 @@ efecto (la ciudad guarda el 15 % de la comida al crecer), la tecnología (desde 
 tolva unían unos silos con otros) y el coste (500 a velocidad estándar). El mapa no pone silos en las
 casillas: caerían en cientos de ellas y cada uno impediría una granja.
 
+### Escuela infantil
+
+Una ciudad con Teoría científica puede construir una Escuela infantil. Dato (Ministerio de Educación, Formación
+Profesional y Deportes): en España va a una escuela infantil algo más de la mitad de los niños de 0 a 2 años (curso
+2025-26, avance); solo cuentan los centros que autoriza la administración educativa, y un niño en una guardería
+sin esa autorización o cuidado en casa cuenta como no escolarizado. Convención: el efecto (la ciudad
+crece un 10 % más deprisa, como con el panteón Ritos de Fertilidad), la tecnología (la de la
+Escuela Pública) y el coste (300 a velocidad estándar). Los datos no dicen nada de escuelas infantiles y
+nacimientos.
+### Repoblar el monte
+
+Un trabajador puede «Repoblar el monte» en sabana, pradera, tundra o colinas sin bosque, con Minería y en
+10 turnos; al acabar, la casilla vuelve a ser bosque (en Unciv, un bosque talado no vuelve). Dato
+(Anuario de Estadística Forestal, 2016-2024): de 99.555 ha repobladas con desglose,
+61.123 (61,4 %) fueron segunda repoblación, donde ya había bosque (varias comunidades lo
+declaran todo de un solo tipo); y se repusieron las plantas que no arraigaron, de ese año o de otros, en
+12.054 ha de repoblación protectora y productora. No en colinas de desierto ni de nieve. Convención: los
+turnos, la tecnología y que el bosque esté al terminar; talar ese bosque da producción como cualquier otro, y el ciclo
+se puede repetir.
+
 ### Temporada de incendios
 
 Cada 5 turnos, cada civilización mayor puede sufrir un gran incendio en su territorio. Puede enviar
@@ -129,27 +155,31 @@ Al turno siguiente de cada incendio puedes repoblar para madera o para sujetar e
 75 o 200 según la era, por la velocidad de la partida; una repoblación pendiente a
 la vez) o dejar que el monte se recupere solo. 20 turnos después, la madera vale 2 veces lo
 que cuesta repoblar, y el bosque protector da +1 de felicidad en cada ciudad durante
-20 turnos. Dato: de 2016 a 2022 el EFFIS cartografió 734.275 ha
+20 turnos. Dato: de 2016 a 2024 el EFFIS cartografió 883.066 ha
 quemadas (incendios de unas 30 ha o más en cualquier suelo, y más pequeños desde 2020) y las comunidades declararon
-76.918 ha de repoblación protectora y productora (Ministerio para la Transición Ecológica, Estadística
-anual de proyectos y actuaciones forestales, tablas resumen con fecha de actualización 2025-07-10),
-10 por cada 100 quemadas, una comparación de totales y no lo repoblado en lo quemado; el
-61,6 % fue para madera. La forestación de tierras agrícolas (12.866 ha) no cuenta.
+101.670 ha de repoblación protectora y productora (Ministerio para la Transición Ecológica, Estadística
+anual de proyectos y actuaciones forestales, Anuario de Estadística Forestal por provincia, el último fichero con fecha
+de actualización 2026-11-26),
+12 por cada 100 quemadas, una comparación de totales y no lo repoblado en lo quemado; el
+58,8 % fue para madera. La forestación de tierras agrícolas (15.426 ha) no cuenta.
 Convención: cuando puede pagar y no tiene una repoblación pendiente, la IA elige cada opción en esa proporción
-(recuperarse solo 89,5 %, madera 6,4 %, suelo 4,0 %); el precio,
+(recuperarse solo 88,5 %, madera 6,8 %, suelo 4,7 %); el precio,
 los plazos y los premios son del juego.
 
-| Año | Quemado (ha) | Repoblado (ha) | Madera (ha) | Protectora (ha) |
-|---|---|---|---|---|
-| 2016 | 52.730 | 6669 | 4210 | 2459 |
-| 2017 | 131.050 | 10.237 | 8060 | 2176 |
-| 2018 | 12.789 | 9321 | 5558 | 3762 |
-| 2019 | 66.408 | 10.618 | 7305 | 3313 |
-| 2020 | 64.286 | 17.097 | 7801 | 9296 |
-| 2021 | 91.307 | 12.975 | 8289 | 4685 |
-| 2022 | 315.705 | 10.002 | 6163 | 3839 |
+| Año | Quemado (ha) | Repoblado (ha) | Madera (ha) | Protectora (ha) | Provincias con cifra |
+|---|---|---|---|---|---|
+| 2016 | 52.730 | 6669 | 4210 | 2459 | 27 de 50 |
+| 2017 | 131.050 | 10.237 | 8060 | 2176 | 39 de 50 |
+| 2018 | 12.789 | 9321 | 5558 | 3762 | 35 de 50 |
+| 2019 | 66.408 | 10.618 | 7305 | 3313 | 32 de 50 |
+| 2020 | 64.286 | 16.590 | 7379 | 9211 | 33 de 50 |
+| 2021 | 91.307 | 12.863 | 8259 | 4604 | 50 de 50 |
+| 2022 | 315.705 | 10.002 | 6163 | 3839 | 34 de 50 |
+| 2023 | 101.184 | 11.879 | 6315 | 5564 | 38 de 50 |
+| 2024 | 47.607 | 13.492 | 6576 | 6916 | 38 de 50 |
 
-Sin ninguna cifra: 2016, Aragón, Illes Balears, Castilla-La Mancha, Comunitat Valenciana y Región de Murcia; 2018, Canarias; 2019, Canarias; 2020, Asturias; 2022, Andalucía e Illes Balears. Con repoblación pero sin total: 2020, Canarias.
+Una provincia sin cifra un año no suma nada y no se rellena. Sin ninguna provincia con cifra: 2016, Aragón, Illes Balears, Castilla-La Mancha, Comunitat Valenciana y Región de Murcia; 2017, Castilla-La Mancha; 2018, Canarias y Castilla-La Mancha; 2019, Andalucía, Canarias y Castilla-La Mancha; 2020, Asturias, Illes Balears y Región de Murcia; 2022, Andalucía, Aragón e Illes Balears; 2023, Illes Balears y País Vasco; 2024, Illes Balears. Sin desglose entre primera y segunda repoblación:
+2024, País Vasco.
 
 ### La escalera de las fiestas
 
@@ -199,6 +229,73 @@ España; una sequía a la vez.
 | Llanura | 786 | 385 |
 | Tundra | 6 | 214 |
 
+Sin desaladora en reserva hay una cuarta salida, sacar el santo en rogativa: cuesta cultura
+(10, 60 o 200 según la era, por la velocidad
+de la partida), que sale de la guardada para la próxima política. Cuando llega la sequía, llueve a tiempo un
+33 % de las veces y no hay castigo; si no llueve, es como haber esperado. Dato: la base de datos INPRO
+(Domínguez-Castro y otros, de la Universidad de Zaragoza, el CSIC y otros centros; Scientific Data, 2021, doi 10.1038/s41597-021-00952-5; datos CC0)
+reúne 2824 registros de rogativas por lluvia en 79 lugares de España, de
+1333 a 1949; cuántos tiene cada lugar depende de qué archivos se han estudiado. Convención: el
+precio y la probabilidad de lluvia son del juego, porque INPRO dice cuándo se hicieron las rogativas, no si llovió
+después.
+
+| Lugar | Provincia | Registros |
+|---|---|---|
+| Murcia | Murcia | 451 |
+| Toledo | Toledo | 314 |
+| Barcelona | Barcelona | 281 |
+| Zaragoza | Zaragoza | 181 |
+| Tarragona | Tarragona | 178 |
+| Girona | Girona | 130 |
+| Sevilla | Sevilla | 129 |
+| Tortosa | Tarragona | 103 |
+| Zamora | Zamora | 102 |
+| Santo Domingo de la Calzada | La Rioja | 89 |
+
+### Desembarco en la costa
+
+Solo Andalucía, Illes Balears, Cataluña, Comunitat Valenciana y Región de Murcia, desde la Edad Media hasta la Edad Industrial: cada 10 turnos pueden desembarcar
+corsarios en una civilización con alguna ciudad en la costa, más probable cuanto más costa tiene. Con al menos una
+torre almenara por cada ciudad de la costa (Ingeniería, +1 de cultura, solo en tierra junto a la
+costa y solo para esas comunidades), el aviso llega a tiempo y la costa pierde la cosecha (−25 % de comida durante 5
+turnos); sin ellas, pagas 150 de oro o cada ciudad de la costa pierde 1 de población. Dato
+(Wikidata, CC0, 3 de diciembre de 2026): 267 torres de vigilancia a 5 km o menos del mar, el
+90,3 % Bien de Interés Cultural, a una mediana de 3,1 km de la más cercana, el 98,9 % en
+esas comunidades; y 19 saqueos de corsarios de 1397 a 1640, una muestra
+que solo da las palabras del aviso. Convención: 0,25 desembarcos por turno en toda la costa
+mediterránea, repartidos entre sus 74 casillas de costa, en 57 tramos de un 1 %; el rescate, la
+comida, la población, la tecnología y la cultura de la torre. El mapa no pone torres en las casillas.
+### Apagón
+
+Desde la Electricidad, una civilización mayor puede recibir el aviso de que la red pide revisión: programar el corte
+(400 de oro, el precio de las brigadas en la Era Industrial) o dejarlo para más adelante (el apagón llega
+5 turnos después, −25 % de producción durante 5 turnos). Dato: el
+TIEPI de las averías propias de la red del Ministerio para la Transición Ecológica (GECOS), sin fuerza mayor, terceros
+ni fallos de transporte y generación, media de 2017 a
+2021 de las provincias de cada comunidad, cada una según su potencia instalada; España, 0,70 horas al
+año. Convención: la probabilidad de aviso es 4 % por el tiempo de la comunidad frente al de España, entre
+1 % y 10 %; las demás civilizaciones, 4 %; un apagón a la vez.
+
+| Comunidad | Horas al año | Frente a España | Aviso por turno (%) |
+|---|---|---|---|
+| Andalucía | 1,00 | 1,43 | 6 |
+| Aragón | 0,95 | 1,37 | 5 |
+| Galicia | 0,81 | 1,16 | 5 |
+| Castilla y León | 0,80 | 1,14 | 5 |
+| Extremadura | 0,77 | 1,10 | 4 |
+| Cataluña (Catalunya) | 0,74 | 1,07 | 4 |
+| Canarias | 0,69 | 0,99 | 4 |
+| Illes Balears | 0,68 | 0,97 | 4 |
+| Murcia | 0,65 | 0,94 | 4 |
+| Castilla-La Mancha | 0,61 | 0,87 | 3 |
+| Comunitat Valenciana | 0,56 | 0,81 | 3 |
+| Navarra | 0,50 | 0,72 | 3 |
+| Euskadi (País Vasco) | 0,47 | 0,68 | 3 |
+| La Rioja | 0,45 | 0,65 | 3 |
+| Cantabria | 0,38 | 0,55 | 2 |
+| Madrid | 0,38 | 0,55 | 2 |
+| Asturias | 0,34 | 0,49 | 2 |
+
 ### Cañadas reales
 
 Empiezan con camino las casillas con 5 km o más de los quince itinerarios de la Red Nacional de Vías
@@ -222,11 +319,16 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
   (after the fire, and the fiestas ladder) and roads on the royal drove roads. Tested in Unciv 5.0.1.
 - Each community starts in its capital, with its flag, its most populous municipalities (2025 Padrón) as city
   names and an advantage on the resource it holds most of. Pick yours on your player's flag.
+- Spies: the five names most given to the boys and to the girls born in the community in 2025 (INE Vital
+  Statistics of births), if you turn espionage on.
 - Castilla y León, the community with the largest share of residents aged 85 and over among those 65 and over (INE
   Annual Population Census), also grows 10% faster: a game convention.
 - The communities whose residents aged 16 and over rate their life 7 to 10 more often than those of the rest of
   Spain, by a gap larger than the survey's margin (INE Living Conditions Survey, 2025; Spain:
   71.6%), get +1 happiness in every city, another game convention: Navarre (80.0%), Balearic Islands (79.6%), Basque Country (76.0%) and Aragon (75.1%).
+- The communities whose residents apply for more patents and utility models per head than Spain as a whole (OEPM,
+  2024 and 2025; Spain: 7.8 per 100,000 residents), by a gap larger than chance would give
+  (exact 95% Poisson interval), get 10% more science in every city, another game convention: Valencian Community (11.1), Community of Madrid (10.3), Navarre (10.2) and Region of Murcia (9.7).
 - Olives stand on 21 tiles of the 22 agricultural comarcas with at least 4 times
   Spain's density of olive groves (Censo Agrario 2020, INE). A city with improved olives in its territory can build an olive mill (Calendar):
   it gives one olive oil, a luxury that is not on the map, and one more production on each olive tile. The mill's rules
@@ -245,12 +347,12 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
 | Castilla y León | Valladolid | Sheep: 1 of the map's 6 sheep tiles (+1 food, production and gold); longevity: 19.2% of those 65 and over are 85 or older, the highest share (Spain: 15.6%): +10% growth | Plains |
 | Castilla-La Mancha | Toledo (1 tile away) | Wine: 26 of the map's 129 wine tiles (+1 food, production and gold) | Plains |
 | Cataluña (Catalunya) | Barcelona | Marble: 2 of the map's 14 marble tiles (+1 food, production and gold) | Forest |
-| Comunitat Valenciana | València | Marble: 3 of the map's 14 marble tiles (+1 food, production and gold) | Coast |
+| Comunitat Valenciana | València | Marble: 3 of the map's 14 marble tiles (+1 food, production and gold); invention: 11.1 patent and utility model applications per 100,000 residents in 2024 and 2025 (Spain: 7.8): +10% science in every city | Coast |
 | Extremadura | Mérida | Cerdo ibérico (Iberian pig): 1 of the map's 4 Iberian pig tiles (+1 food, production and gold) | Grassland |
 | Galicia | Santiago de Compostela | Fish: 1 of the map's 5 fish tiles (+1 food, production and gold) | Forest |
-| Madrid | Madrid | Silver: 1 of the map's 15 silver tiles (+1 food, production and gold) | none |
-| Murcia | Murcia | Salt: 3 of the map's 27 salt tiles (+1 food, production and gold) | Coast |
-| Navarra | Pamplona/Iruña | Horses: 4 of the map's 18 horse tiles (+1 food, production and gold; revealed by Animal Husbandry); wellbeing: 80.0% rate their life 7 to 10 (Spain: 71.6%): +1 happiness in every city | Grassland |
+| Madrid | Madrid | Silver: 1 of the map's 15 silver tiles (+1 food, production and gold); invention: 10.3 patent and utility model applications per 100,000 residents in 2024 and 2025 (Spain: 7.8): +10% science in every city | none |
+| Murcia | Murcia | Salt: 3 of the map's 27 salt tiles (+1 food, production and gold); invention: 9.7 patent and utility model applications per 100,000 residents in 2024 and 2025 (Spain: 7.8): +10% science in every city | Coast |
+| Navarra | Pamplona/Iruña | Horses: 4 of the map's 18 horse tiles (+1 food, production and gold; revealed by Animal Husbandry); wellbeing: 80.0% rate their life 7 to 10 (Spain: 71.6%): +1 happiness in every city; invention: 10.2 patent and utility model applications per 100,000 residents in 2024 and 2025 (Spain: 7.8): +10% science in every city | Grassland |
 | Euskadi (País Vasco) | Vitoria-Gasteiz | Horses: 2 of the map's 18 horse tiles (+1 food, production and gold; revealed by Animal Husbandry); wellbeing: 76.0% rate their life 7 to 10 (Spain: 71.6%): +1 happiness in every city | Forest |
 | La Rioja | Logroño (2 tiles away) | Wine: 2 of the map's 129 wine tiles (+1 food, production and gold) | Hill |
 | Ceuta | Ceuta | Maritime city-state |  |
@@ -311,6 +413,25 @@ over 900 silos and granaries to store its wheat, with room for about 2,700,000 t
 silo to another) and the cost (500 at Standard speed). The map puts no silos on its tiles: they would fall
 on hundreds of them and each would bar a farm.
 
+### Nursery school
+
+A city with Scientific Theory can build a Nursery school. Data (Ministry of Education, Vocational Training and
+Sports): in Spain just over half of children aged 0 to 2 attend a nursery school (school year 2025-26, provisional);
+only the centres the education administration authorises count, and a child in an unauthorised nursery or cared for
+at home counts as not enrolled. Convention: the effect (the city grows
+10% faster, as with the Fertility Rites pantheon), the technology (the Public School's) and the cost
+(300 at Standard speed). The data say nothing about nursery schools and births.
+### Replant forest
+
+A worker can “Replant forest” on plains, grassland, tundra or hills with no forest, with Mining and in 10
+turns; when the work ends the tile is forest again (in Unciv a felled forest never comes back). Data (Anuario de
+Estadística Forestal, 2016-2024): of 99,555 ha planted with the split,
+61,123 (61.4%) were second planting, where there was forest before (several communities
+report all of theirs as one type); and plants that did not take, that year or earlier, were replaced on
+12,054 ha of protective and productive planting. Not on desert or snow hills. Convention: the turns, the
+technology and the forest being there when the work ends; felling that forest gives production like any other, and
+the loop can be repeated.
+
 ### Fire season
 
 Every 5 turns, each major civilization may get a great fire on its land. It can send fire brigades (gold:
@@ -334,26 +455,29 @@ The turn after each fire you can replant for timber or to hold the soil (gold: 3
 75 or 200 by era, times the game speed; one planting pending at a time) or let the
 land recover on its own. 20 turns later the timber is worth 2 times what planting
 costs, and the protective forest gives +1 happiness in every city for 20 turns.
-Data: from 2016 to 2022 EFFIS mapped 734,275 ha burnt (fires of about 30 ha or
-more on any land, and smaller ones from 2020) and the communities reported 76,918 ha of protective and
-productive planting (Spanish Ministry for the Ecological Transition, annual statistics of forestry projects, summary
-tables updated 2025-07-10), 10 for every 100 burnt, a comparison of totals and not
-planting on burnt land; 61.6% was for timber. The afforestation of farmland (12,866 ha)
+Data: from 2016 to 2024 EFFIS mapped 883,066 ha burnt (fires of about 30 ha or
+more on any land, and smaller ones from 2020) and the communities reported 101,670 ha of protective and
+productive planting (Spanish Ministry for the Ecological Transition, annual statistics of forestry projects, the
+Anuario de Estadística Forestal by province, the latest file updated 2026-11-26), 12 for every 100 burnt, a comparison of totals and not
+planting on burnt land; 58.8% was for timber. The afforestation of farmland (15,426 ha)
 does not count. Convention: when it can pay and has no planting pending, the AI picks each option in that proportion
-(recover 89.5%, timber 6.4%, soil 4.0%); the price,
+(recover 88.5%, timber 6.8%, soil 4.7%); the price,
 the delays and the rewards are the game's.
 
-| Year | Burnt (ha) | Planted (ha) | Timber (ha) | Protective (ha) |
-|---|---|---|---|---|
-| 2016 | 52,730 | 6,669 | 4,210 | 2,459 |
-| 2017 | 131,050 | 10,237 | 8,060 | 2,176 |
-| 2018 | 12,789 | 9,321 | 5,558 | 3,762 |
-| 2019 | 66,408 | 10,618 | 7,305 | 3,313 |
-| 2020 | 64,286 | 17,097 | 7,801 | 9,296 |
-| 2021 | 91,307 | 12,975 | 8,289 | 4,685 |
-| 2022 | 315,705 | 10,002 | 6,163 | 3,839 |
+| Year | Burnt (ha) | Planted (ha) | Timber (ha) | Protective (ha) | Provinces with a figure |
+|---|---|---|---|---|---|
+| 2016 | 52,730 | 6,669 | 4,210 | 2,459 | 27 of 50 |
+| 2017 | 131,050 | 10,237 | 8,060 | 2,176 | 39 of 50 |
+| 2018 | 12,789 | 9,321 | 5,558 | 3,762 | 35 of 50 |
+| 2019 | 66,408 | 10,618 | 7,305 | 3,313 | 32 of 50 |
+| 2020 | 64,286 | 16,590 | 7,379 | 9,211 | 33 of 50 |
+| 2021 | 91,307 | 12,863 | 8,259 | 4,604 | 50 of 50 |
+| 2022 | 315,705 | 10,002 | 6,163 | 3,839 | 34 of 50 |
+| 2023 | 101,184 | 11,879 | 6,315 | 5,564 | 38 of 50 |
+| 2024 | 47,607 | 13,492 | 6,576 | 6,916 | 38 of 50 |
 
-Without any figure: 2016, Aragon, Balearic Islands, Castilla–La Mancha, Valencian Community and Region of Murcia; 2018, Canary Islands; 2019, Canary Islands; 2020, Asturias; 2022, Andalusia and Balearic Islands. With planting but no total: 2020, Canary Islands.
+A province with no figure in a year adds nothing and is not filled in. With no province with a figure: 2016, Aragon, Balearic Islands, Castilla–La Mancha, Valencian Community and Region of Murcia; 2017, Castilla–La Mancha; 2018, Canary Islands and Castilla–La Mancha; 2019, Andalusia, Canary Islands and Castilla–La Mancha; 2020, Asturias, Balearic Islands and Region of Murcia; 2022, Andalusia, Aragon and Balearic Islands; 2023, Balearic Islands and Basque Country; 2024, Balearic Islands. Without first and second planting apart:
+2024, Basque Country.
 
 ### The fiestas ladder
 
@@ -401,6 +525,74 @@ tiles of that terrain and tiles with no national unit Spain's mean; one drought 
 | Mountain | 68 | 346 |
 | Plains | 786 | 385 |
 | Tundra | 6 | 214 |
+
+With no desalination plant in reserve there is a fourth way out, carrying the saint out to pray for rain: it costs
+culture (10, 60 or 200 by era, times the game
+speed), taken from what you are saving for your next policy. When the drought comes, rain arrives in time
+33% of the time and there is no penalty; if no rain comes, it is as if you had waited. Data: the INPRO
+database (Domínguez-Castro and others, of the University of Zaragoza, the CSIC and other centres; Scientific Data, 2021, doi 10.1038/s41597-021-00952-5;
+data CC0) gathers 2,824 records of rogations for rain at 79 places in Spain, from
+1333 to 1949; how many a place has depends on which archives have been studied. Convention:
+the price and the chance of rain are the game's, since INPRO records when the rogations were held, not whether it
+rained after them.
+
+| Place | Province | Records |
+|---|---|---|
+| Murcia | Murcia | 451 |
+| Toledo | Toledo | 314 |
+| Barcelona | Barcelona | 281 |
+| Zaragoza | Zaragoza | 181 |
+| Tarragona | Tarragona | 178 |
+| Girona | Girona | 130 |
+| Sevilla | Sevilla | 129 |
+| Tortosa | Tarragona | 103 |
+| Zamora | Zamora | 102 |
+| Santo Domingo de la Calzada | La Rioja | 89 |
+
+### Raiders on the coast
+
+Only Andalusia, Balearic Islands, Catalonia, Valencian Community and Region of Murcia, from the Medieval era until the Industrial era: every 10 turns corsairs may land
+in a civilization with a coastal city, the likelier the more coast it holds. With at least one coastal watchtower for
+each coastal city (Engineering, +1 culture, only on land next to the coast and only for those
+communities), the warning comes in
+time and the coast loses its harvest (−25% food for 5 turns); without them, you pay
+150 gold or each coastal city loses 1 population. Data (Wikidata, CC0, 3 December 2026):
+267 watchtowers 5 km or less from the sea, 90.3% of them Bienes de Interés Cultural,
+a median 3.1 km from the nearest, 98.9% in those communities; and 19 corsair raids
+from 1397 to 1640, a sample that only gives the warning its words. Convention:
+0.25 landings a turn over the whole Mediterranean shore, shared among its 74 coastal tiles, in
+57 bands of 1%; the ransom, the food, the population, the tower's technology and culture. The map puts no
+towers on its tiles.
+### Blackout
+
+From Electricity on, a major civilization can get the warning that the grid needs servicing: schedule the outage
+(400 gold, the fire crews' price in the Industrial era) or leave it for later (the blackout comes
+5 turns later, −25% production for 5 turns). Data: the TIEPI of
+faults in the grid itself of the Ministry for the Ecological Transition (GECOS), without force majeure, third parties or
+transmission and generation failures, 2017 to 2021 mean of each
+community's provinces, each counted by its installed power; Spain, 0.70 hours a year. Convention: the chance
+of a warning is 4% times the community's time against Spain's, between 1% and
+10%; every other civilization, 4%; one blackout at a time.
+
+| Community | Hours a year | Against Spain | Warning a turn (%) |
+|---|---|---|---|
+| Andalucía | 1.00 | 1.43 | 6 |
+| Aragón | 0.95 | 1.37 | 5 |
+| Galicia | 0.81 | 1.16 | 5 |
+| Castilla y León | 0.80 | 1.14 | 5 |
+| Extremadura | 0.77 | 1.10 | 4 |
+| Cataluña (Catalunya) | 0.74 | 1.07 | 4 |
+| Canarias | 0.69 | 0.99 | 4 |
+| Illes Balears | 0.68 | 0.97 | 4 |
+| Murcia | 0.65 | 0.94 | 4 |
+| Castilla-La Mancha | 0.61 | 0.87 | 3 |
+| Comunitat Valenciana | 0.56 | 0.81 | 3 |
+| Navarra | 0.50 | 0.72 | 3 |
+| Euskadi (País Vasco) | 0.47 | 0.68 | 3 |
+| La Rioja | 0.45 | 0.65 | 3 |
+| Cantabria | 0.38 | 0.55 | 2 |
+| Madrid | 0.38 | 0.55 | 2 |
+| Asturias | 0.34 | 0.49 | 2 |
 
 ### Royal drove roads
 

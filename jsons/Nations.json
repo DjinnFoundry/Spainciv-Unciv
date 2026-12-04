@@ -7,7 +7,8 @@
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Olives] tiles [in all cities]",
       "[+20]% Production when constructing [Mosque-Cathedral of Cordoba] wonders [in all cities]",
-      "[+20]% Production when constructing [Alhambra] wonders [in all cities]"
+      "[+20]% Production when constructing [Alhambra] wonders [in all cities]",
+      "Mediterranean shore <hidden from users>"
     ],
     "startIntroPart1": "Almost nine million people are waiting to see what you make of Andalucía. You start in Sevilla. Your land and coast hold almost all of the map's olive tiles, and your cities get one more food, production and gold from each one they work.",
     "outerColor": [
@@ -61,6 +62,18 @@
       "Los Palacios y Villafranca",
       "Andújar",
       "San Roque"
+    ],
+    "spyNames": [
+      "MANUEL",
+      "ALEJANDRO",
+      "HUGO",
+      "PABLO",
+      "MATEO",
+      "MARIA",
+      "SOFIA",
+      "LUCIA",
+      "CARMEN",
+      "JULIA"
     ]
   },
   {
@@ -126,6 +139,18 @@
       "Graus",
       "Alcorisa",
       "Utrillas"
+    ],
+    "spyNames": [
+      "MARTIN",
+      "MATEO",
+      "HUGO",
+      "DANIEL",
+      "PABLO",
+      "LUCIA",
+      "SOFIA",
+      "JULIA",
+      "VEGA",
+      "MARTINA"
     ]
   },
   {
@@ -190,6 +215,18 @@
       "Colunga",
       "Morcín",
       "Muros de Nalón"
+    ],
+    "spyNames": [
+      "MATEO",
+      "MARTIN",
+      "LUCAS",
+      "DANIEL",
+      "ENOL",
+      "SOFIA",
+      "MARTINA",
+      "VEGA",
+      "VALERIA",
+      "LUCIA"
     ]
   },
   {
@@ -201,7 +238,8 @@
     "uniqueName": "Land of Wine and Wellbeing",
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Wine] tiles [in all cities]",
-      "[+1 Happiness] [in all cities]"
+      "[+1 Happiness] [in all cities]",
+      "Mediterranean shore <hidden from users>"
     ],
     "startIntroPart1": "Over 1,200,000 people are waiting to see what you make of Illes Balears. You start in Palma. Your land and coast hold some of the map's wine tiles, and your cities get one more food, production and gold from each one they work. Your people are also more satisfied with their lives than Spain as a whole, so your cities are happier.",
     "outerColor": [
@@ -255,6 +293,18 @@
       "Alaró",
       "Porreres",
       "Esporles"
+    ],
+    "spyNames": [
+      "MARC",
+      "PAU",
+      "HUGO",
+      "MARTI",
+      "MARTIN",
+      "SOFIA",
+      "MARTINA",
+      "JULIA",
+      "LAIA",
+      "EMMA"
     ]
   },
   {
@@ -319,6 +369,18 @@
       "Santa María de Guía de Gran Canaria",
       "Antigua",
       "Teror"
+    ],
+    "spyNames": [
+      "MATEO",
+      "THIAGO",
+      "GAEL",
+      "LIAM",
+      "HUGO",
+      "SOFIA",
+      "MARTINA",
+      "LUCIA",
+      "ALMA",
+      "VALERIA"
     ]
   },
   {
@@ -383,6 +445,18 @@
       "Guriezo",
       "San Felices de Buelna",
       "Liérganes"
+    ],
+    "spyNames": [
+      "MATEO",
+      "MARTIN",
+      "HUGO",
+      "LEO",
+      "LUCAS",
+      "SOFIA",
+      "OLIVIA",
+      "LUCIA",
+      "VEGA",
+      "MARTINA"
     ]
   },
   {
@@ -449,6 +523,18 @@
       "Briviesca",
       "Villamuriel de Cerrato",
       "Íscar"
+    ],
+    "spyNames": [
+      "MATEO",
+      "MARTIN",
+      "HUGO",
+      "LUCAS",
+      "LEO",
+      "SOFIA",
+      "LUCIA",
+      "VEGA",
+      "MARTINA",
+      "JULIA"
     ]
   },
   {
@@ -513,6 +599,18 @@
       "Mora",
       "Consuegra",
       "Villarrubia de los Ojos"
+    ],
+    "spyNames": [
+      "MATEO",
+      "HUGO",
+      "LUCAS",
+      "MANUEL",
+      "LEO",
+      "LUCIA",
+      "SOFIA",
+      "VEGA",
+      "PAULA",
+      "JIMENA"
     ]
   },
   {
@@ -524,7 +622,8 @@
     "uniqueName": "Land of Marble",
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Marble] tiles [in all cities]",
-      "[+20]% Production when constructing [Sagrada Família] wonders [in all cities]"
+      "[+20]% Production when constructing [Sagrada Família] wonders [in all cities]",
+      "Mediterranean shore <hidden from users>"
     ],
     "startIntroPart1": "Over eight million people are waiting to see what you make of Cataluña (Catalunya). You start in Barcelona. Your land and coast hold a share of the map's marble tiles, and your cities get one more food, production and gold from each one they work.",
     "outerColor": [
@@ -578,6 +677,18 @@
       "Cambrils",
       "Tortosa",
       "Sant Joan Despí"
+    ],
+    "spyNames": [
+      "BIEL",
+      "NIL",
+      "MARC",
+      "JAN",
+      "MARTI",
+      "JULIA",
+      "SOFIA",
+      "MARTINA",
+      "EMMA",
+      "ONA"
     ]
   },
   {
@@ -586,11 +697,13 @@
     "startBias": [
       "Coast"
     ],
-    "uniqueName": "Land of Marble",
+    "uniqueName": "Land of Marble and Invention",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Marble] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Marble] tiles [in all cities]",
+      "[+10]% [Science] [in all cities]",
+      "Mediterranean shore <hidden from users>"
     ],
-    "startIntroPart1": "Over five million people are waiting to see what you make of Comunitat Valenciana. You start in València. Your land and coast hold a share of the map's marble tiles, and your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Over five million people are waiting to see what you make of Comunitat Valenciana. You start in València. Your land and coast hold a share of the map's marble tiles, and your cities get one more food, production and gold from each one they work. Your people also apply for more patents and utility models per head than Spain as a whole, and your cities get more science.",
     "outerColor": [
       252,
       221,
@@ -642,6 +755,18 @@
       "Sueca",
       "Almassora",
       "Mutxamel"
+    ],
+    "spyNames": [
+      "MATEO",
+      "MARC",
+      "LEO",
+      "HUGO",
+      "LUCAS",
+      "SOFIA",
+      "LUCIA",
+      "MARTINA",
+      "VEGA",
+      "JULIA"
     ]
   },
   {
@@ -706,6 +831,18 @@
       "Malpartida de Plasencia",
       "Fuente de Cantos",
       "Casar de Cáceres"
+    ],
+    "spyNames": [
+      "MANUEL",
+      "ALEJANDRO",
+      "HUGO",
+      "MARTIN",
+      "MATEO",
+      "LUCIA",
+      "CARMEN",
+      "SOFIA",
+      "MARIA",
+      "MARTINA"
     ]
   },
   {
@@ -772,18 +909,31 @@
       "Verín",
       "Vilalba",
       "Cambados"
+    ],
+    "spyNames": [
+      "MATEO",
+      "MARTIN",
+      "HUGO",
+      "LUCAS",
+      "MANUEL",
+      "SOFIA",
+      "VEGA",
+      "OLIVIA",
+      "NOA",
+      "MARTINA"
     ]
   },
   {
     "name": "Madrid",
     "leaderName": "President of the Community",
     "startBias": [],
-    "uniqueName": "Land of Silver",
+    "uniqueName": "Land of Silver and Invention",
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Silver] tiles [in all cities]",
+      "[+10]% [Science] [in all cities]",
       "[+20]% Production when constructing [Monastery of El Escorial] wonders [in all cities]"
     ],
-    "startIntroPart1": "Over seven million people are waiting to see what you make of Madrid. You start in Madrid. Your land and coast hold one of the map's silver tiles, and your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Over seven million people are waiting to see what you make of Madrid. You start in Madrid. Your land and coast hold one of the map's silver tiles, and your cities get one more food, production and gold from each one they work. Your people also apply for more patents and utility models per head than Spain as a whole, and your cities get more science.",
     "outerColor": [
       196,
       16,
@@ -835,6 +985,18 @@
       "San Lorenzo de El Escorial",
       "Villalbilla",
       "Villanueva del Pardillo"
+    ],
+    "spyNames": [
+      "MATEO",
+      "LUCAS",
+      "GONZALO",
+      "MARTIN",
+      "HUGO",
+      "SOFIA",
+      "LUCIA",
+      "OLIVIA",
+      "JULIA",
+      "MARTINA"
     ]
   },
   {
@@ -843,11 +1005,13 @@
     "startBias": [
       "Coast"
     ],
-    "uniqueName": "Land of Salt",
+    "uniqueName": "Land of Salt and Invention",
     "uniques": [
-      "[+1 Food, +1 Production, +1 Gold] from [Salt] tiles [in all cities]"
+      "[+1 Food, +1 Production, +1 Gold] from [Salt] tiles [in all cities]",
+      "[+10]% [Science] [in all cities]",
+      "Mediterranean shore <hidden from users>"
     ],
-    "startIntroPart1": "Almost 1,600,000 people are waiting to see what you make of Murcia. You start in Murcia. Your land and coast hold a share of the map's salt tiles, and your cities get one more food, production and gold from each one they work.",
+    "startIntroPart1": "Almost 1,600,000 people are waiting to see what you make of Murcia. You start in Murcia. Your land and coast hold a share of the map's salt tiles, and your cities get one more food, production and gold from each one they work. Your people also apply for more patents and utility models per head than Spain as a whole, and your cities get more science.",
     "outerColor": [
       155,
       0,
@@ -899,6 +1063,18 @@
       "Villanueva del Río Segura",
       "Pliego",
       "Campos del Río"
+    ],
+    "spyNames": [
+      "PABLO",
+      "ALEJANDRO",
+      "ALVARO",
+      "LEO",
+      "MANUEL",
+      "SOFIA",
+      "MARIA",
+      "LUCIA",
+      "VEGA",
+      "MARTINA"
     ]
   },
   {
@@ -907,12 +1083,13 @@
     "startBias": [
       "Grassland"
     ],
-    "uniqueName": "Land of Horses and Wellbeing",
+    "uniqueName": "Land of Horses, Wellbeing and Invention",
     "uniques": [
       "[+1 Food, +1 Production, +1 Gold] from [Horses] tiles [in all cities]",
-      "[+1 Happiness] [in all cities]"
+      "[+1 Happiness] [in all cities]",
+      "[+10]% [Science] [in all cities]"
     ],
-    "startIntroPart1": "Almost 700,000 people are waiting to see what you make of Navarra. You start in Pamplona/Iruña. Your land and coast hold a share of the map's horse tiles, and your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry. Your people are also more satisfied with their lives than Spain as a whole, so your cities are happier.",
+    "startIntroPart1": "Almost 700,000 people are waiting to see what you make of Navarra. You start in Pamplona/Iruña. Your land and coast hold a share of the map's horse tiles, and your cities get one more food, production and gold from each one they work. That resource stays hidden, and gives nothing, until you discover Animal Husbandry. Your people are also more satisfied with their lives than Spain as a whole, so your cities are happier. Your people also apply for more patents and utility models per head than Spain as a whole, and your cities get more science.",
     "outerColor": [
       200,
       0,
@@ -964,6 +1141,18 @@
       "Villafranca",
       "Aoiz/Agoitz",
       "Leitza"
+    ],
+    "spyNames": [
+      "AIMAR",
+      "MATEO",
+      "MARTIN",
+      "OIHAN",
+      "JULEN",
+      "LUCIA",
+      "SOFIA",
+      "NAHIA",
+      "LAIA",
+      "JULIA"
     ]
   },
   {
@@ -1030,6 +1219,18 @@
       "Azkoitia",
       "Elgoibar",
       "Oñati"
+    ],
+    "spyNames": [
+      "OIHAN",
+      "MARKEL",
+      "MARTIN",
+      "JULEN",
+      "LUKEN",
+      "LAIA",
+      "ANE",
+      "JUNE",
+      "NORA",
+      "MALEN"
     ]
   },
   {
@@ -1094,6 +1295,18 @@
       "Igea",
       "Arrúbal",
       "Cuzcurrita de Río Tirón"
+    ],
+    "spyNames": [
+      "MATEO",
+      "MARTIN",
+      "PABLO",
+      "LEO",
+      "MARCOS",
+      "SOFIA",
+      "VALERIA",
+      "OLIVIA",
+      "LAIA",
+      "LUCIA"
     ]
   },
   {
