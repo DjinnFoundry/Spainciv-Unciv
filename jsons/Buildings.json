@@ -288,5 +288,31 @@
         "link": "https://www.educacionfpydeportes.gob.es/inee/indicadores/sistema-estatal/indicadores-dinamicos/indicador-e2-1-tasa-escolaridad.html"
       }
     ]
+  },
+  {
+    "name": "Seismic-resistant Construction",
+    "maintenance": 1,
+    "hurryCostModifier": 25,
+    "requiredTech": "Steel",
+    "civilopediaText": [
+      {
+        "text": "Buildings designed to withstand an earthquake: when the earth shakes, the city loses no production."
+      },
+      {
+        "text": "The IGN computes the ground acceleration reached on average once every 475 years."
+      },
+      {
+        "text": "In Spain it is 6% of gravity."
+      },
+      {
+        "text": "In Murcia, the community with the highest figure, 16%."
+      },
+      {
+        "text": "The city losing nothing, the technology and the cost are a convention of the game: the map does not know how each house is built."
+      },
+      {
+        "text": "{Source: Spain's National Geographic Institute (IGN), seismic hazard map of} 2016."
+      }
+    ]
   }
 ]

@@ -43,6 +43,65 @@
     ]
   },
   {
+    "name": "Wind Resource",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland",
+      "Hill",
+      "Desert",
+      "Tundra"
+    ],
+    "revealedBy": "Electricity",
+    "improvement": "Wind Farm",
+    "improvementStats": {
+      "production": 2
+    },
+    "uniques": [
+      "Doesn't generate naturally"
+    ]
+  },
+  {
+    "name": "Solar Resource",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland",
+      "Hill",
+      "Desert",
+      "Tundra"
+    ],
+    "revealedBy": "Ecology",
+    "improvement": "Solar Farm",
+    "improvementStats": {
+      "production": 2
+    },
+    "uniques": [
+      "Doesn't generate naturally"
+    ]
+  },
+  {
+    "name": "Spa Waters",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland",
+      "Hill",
+      "Desert",
+      "Tundra",
+      "Forest",
+      "Marsh",
+      "Flood plains"
+    ],
+    "improvement": "Thermal Spa",
+    "improvementStats": {
+      "culture": 1
+    },
+    "uniques": [
+      "Doesn't generate naturally"
+    ]
+  },
+  {
     "name": "Fire aftermath due",
     "resourceType": "Bonus",
     "terrainsCanBeFoundOn": [],
@@ -200,6 +259,45 @@
   },
   {
     "name": "Blackout over",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Strike over",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Earthquake over",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [],
+    "uniques": [
+      "Stockpiled",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia",
+      "Cannot be traded",
+      "Doesn't generate naturally",
+      "Excluded from map editor"
+    ]
+  },
+  {
+    "name": "Storm over",
     "resourceType": "Bonus",
     "terrainsCanBeFoundOn": [],
     "uniques": [

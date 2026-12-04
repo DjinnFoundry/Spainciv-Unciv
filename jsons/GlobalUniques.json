@@ -317,7 +317,55 @@
     "Triggers a [Raiders on the coast] event <upon turn start> <every [10] turns> <for [Mediterranean shore] Civilizations> <with [91]% chance> <when number of [Owned [Coastal] Tiles] is between [63] and [64]> <starting from the [Medieval era]> <before the [Industrial era]> <when number of [[Coastal] Cities] is more than [0]> <hidden from users>",
     "Triggers a [Raiders on the coast] event <upon turn start> <every [10] turns> <for [Mediterranean shore] Civilizations> <with [92]% chance> <when number of [Owned [Coastal] Tiles] is between [65] and [67]> <starting from the [Medieval era]> <before the [Industrial era]> <when number of [[Coastal] Cities] is more than [0]> <hidden from users>",
     "Triggers a [Raiders on the coast] event <upon turn start> <every [10] turns> <for [Mediterranean shore] Civilizations> <with [93]% chance> <when number of [Owned [Coastal] Tiles] is between [68] and [70]> <starting from the [Medieval era]> <before the [Industrial era]> <when number of [[Coastal] Cities] is more than [0]> <hidden from users>",
-    "Triggers a [Raiders on the coast] event <upon turn start> <every [10] turns> <for [Mediterranean shore] Civilizations> <with [94]% chance> <when number of [Owned [Coastal] Tiles] is more than [70]> <starting from the [Medieval era]> <before the [Industrial era]> <when number of [[Coastal] Cities] is more than [0]> <hidden from users>"
+    "Triggers a [Raiders on the coast] event <upon turn start> <every [10] turns> <for [Mediterranean shore] Civilizations> <with [94]% chance> <when number of [Owned [Coastal] Tiles] is more than [70]> <starting from the [Medieval era]> <before the [Industrial era]> <when number of [[Coastal] Cities] is more than [0]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Andalucía] Civilizations> <with [3]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Aragón] Civilizations> <with [2]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Asturias] Civilizations> <with [3]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Illes Balears] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Canarias] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Cantabria] Civilizations> <with [8]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Castilla y León] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Castilla-La Mancha] Civilizations> <with [2]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Cataluña (Catalunya)] Civilizations> <with [3]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Comunitat Valenciana] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Extremadura] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Galicia] Civilizations> <with [4]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Madrid] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Murcia] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Navarra] Civilizations> <with [7]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [Euskadi (País Vasco)] Civilizations> <with [8]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [La Rioja] Civilizations> <with [1]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [Strike called] event <upon turn start> <for [{Major} {non-[Andalucía]} {non-[Aragón]} {non-[Asturias]} {non-[Illes Balears]} {non-[Canarias]} {non-[Cantabria]} {non-[Castilla y León]} {non-[Castilla-La Mancha]} {non-[Cataluña (Catalunya)]} {non-[Comunitat Valenciana]} {non-[Extremadura]} {non-[Galicia]} {non-[Madrid]} {non-[Murcia]} {non-[Navarra]} {non-[Euskadi (País Vasco)]} {non-[La Rioja]}] Civilizations> <with [3]% chance> <starting from the [Industrial era]> <when number of [turns] is more than [[Strike over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Andalucía] Civilizations> <with [10]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Aragón] Civilizations> <with [4]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Asturias] Civilizations> <with [3]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Illes Balears] Civilizations> <with [3]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Canarias] Civilizations> <with [5]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Cantabria] Civilizations> <with [2]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Castilla y León] Civilizations> <with [2]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Castilla-La Mancha] Civilizations> <with [3]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Cataluña (Catalunya)] Civilizations> <with [7]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Comunitat Valenciana] Civilizations> <with [9]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Extremadura] Civilizations> <with [3]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Galicia] Civilizations> <with [5]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Madrid] Civilizations> <with [1]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Murcia] Civilizations> <with [14]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Navarra] Civilizations> <with [7]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [Euskadi (País Vasco)] Civilizations> <with [4]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [La Rioja] Civilizations> <with [5]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [The earth shakes] event <upon turn start> <every [5] turns> <for [{Major} {non-[Andalucía]} {non-[Aragón]} {non-[Asturias]} {non-[Illes Balears]} {non-[Canarias]} {non-[Cantabria]} {non-[Castilla y León]} {non-[Castilla-La Mancha]} {non-[Cataluña (Catalunya)]} {non-[Comunitat Valenciana]} {non-[Extremadura]} {non-[Galicia]} {non-[Madrid]} {non-[Murcia]} {non-[Navarra]} {non-[Euskadi (País Vasco)]} {non-[La Rioja]}] Civilizations> <with [5]% chance> <when number of [turns] is more than [[Earthquake over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Andalucía] Civilizations> <with [1]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Asturias] Civilizations> <with [5]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Illes Balears] Civilizations> <with [2]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Canarias] Civilizations> <with [1]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Cantabria] Civilizations> <with [5]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Cataluña (Catalunya)] Civilizations> <with [2]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Comunitat Valenciana] Civilizations> <with [1]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Galicia] Civilizations> <with [6]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Murcia] Civilizations> <with [1]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [Euskadi (País Vasco)] Civilizations> <with [5]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "Triggers a [Storm on the coast] event <upon turn start> <for [{Major} {non-[Andalucía]} {non-[Aragón]} {non-[Asturias]} {non-[Illes Balears]} {non-[Canarias]} {non-[Cantabria]} {non-[Castilla y León]} {non-[Castilla-La Mancha]} {non-[Cataluña (Catalunya)]} {non-[Comunitat Valenciana]} {non-[Extremadura]} {non-[Galicia]} {non-[Madrid]} {non-[Murcia]} {non-[Navarra]} {non-[Euskadi (País Vasco)]} {non-[La Rioja]}] Civilizations> <with [2]% chance> <when number of [[Coastal] Cities] is more than [0]> <when number of [turns] is more than [[Storm over] - 1]> <hidden from users>",
+    "[+1 Gold] from each Trade Route <starting from the [Classical era]>"
   ],
   "civilopediaText": [
     {
@@ -343,6 +391,27 @@
     },
     {
       "text": "Raiders on the coast: from the Medieval era until the Industrial era, every 10 turns corsairs may land in Andalusia, Balearic Islands, Catalonia, Valencian Community and Region of Murcia, if they have a coastal city, and the more coast they hold the likelier it is."
+    },
+    {
+      "text": "Strike: from the Industrial era on, any turn the unions can call a strike. An autonomous community's chance is 3% times its strike days a year per employee against Spain's (mean of the last seven complete years), between 1% and 8%; every other civilization takes 3%. Each worker counts in the province of the employer's contribution account, and general strikes count. A turn is not a year: how many strikes a game has, the price and the penalty are a convention of the game. While a strike runs, no other one is called."
+    },
+    {
+      "text": "Source: Spain's Ministry of Labour and Social Economy, strike statistics, with the Social Security's registered employees."
+    },
+    {
+      "text": "Earthquake: every 5 turns one can strike. An autonomous community's chance is 5% times the ground acceleration the IGN computes for its land against Spain's, up to 15%; every other civilization takes 5%. It measures the shaking that can come, not how many earthquakes there are: the one in Lorca reached intensity VII. Cities with seismic-resistant construction lose no production. The chance, the price and the penalty are a convention of the game. While a penalty runs, no other earthquake comes."
+    },
+    {
+      "text": "Source: Spain's National Geographic Institute (IGN), seismic hazard map and earthquake catalogue."
+    },
+    {
+      "text": "Storm: if you have coastal cities, any turn one can come. An autonomous community's chance is 2% times the days a year with an orange or red warning for coastal phenomena in its coastal zones against Spain's mean zone (mean of the last seven complete years), between 1% and 6%; a community without a coast has no storms and every other civilization takes 2%. These are warnings issued, not storms observed, and every zone has its own thresholds. A city with a harbor loses no gold. The chance and the penalty are a convention of the game. While a penalty runs, no other storm comes."
+    },
+    {
+      "text": "Source: AEMET, Spain's State Meteorological Agency, Meteoalerta warnings archive on AEMET OpenData."
+    },
+    {
+      "text": "Roman roads: the tiles with 5 km or more of a main road of Hispania start with a road. Where they run is data: the “Itiner-e” atlas (Pau de Soto, UAB), CC BY 4.0, its lines moved onto the tiles. The rest is a game convention: from the Classical era, each city connected to the capital earns 1 more Gold for the connection. It applies to any connection, the drove roads and the harbours too."
     }
   ]
 }

@@ -1,0 +1,2018 @@
+[
+  {
+    "name": "Scientist",
+    "unitNames": [
+      "Séneca",
+      "Averroes",
+      "Maimónides",
+      "Santiago Ramón y Cajal",
+      "Miguel de Unamuno",
+      "Ibn Arabi",
+      "Al-Idrisi",
+      "José Ortega y Gasset",
+      "George Santayana",
+      "Alfonso X de Castilla y de León",
+      "Severo Ochoa",
+      "Avempace",
+      "Ibn Gabirol",
+      "Abbás Ibn Firnás",
+      "Ibn Hazm",
+      "Ibn Tufail",
+      "Abulcasis",
+      "Juan Luis Vives",
+      "León el Africano",
+      "Pomponio Mela",
+      "Ibn al-Baitar",
+      "María Zambrano",
+      "Juan Negrín",
+      "Abu Abdullah al-Bakri",
+      "Azarquiel",
+      "Francisco Ferrer Guardia",
+      "Ibn Yubair",
+      "Arnau de Vilanova",
+      "Hasdai Crescas",
+      "Antonio de Nebrija",
+      "Nur ad-Din al-Bitruji",
+      "Margarita Salas",
+      "Francisco José Ayala",
+      "Abraham ibn Daud",
+      "Alfredo Pérez Rubalcaba",
+      "Antonio de Ulloa",
+      "Jabir ibn Aflah",
+      "Cresques Abraham",
+      "Félix de Azara",
+      "Jaime Balmes",
+      "Papus",
+      "Raimon Panikkar",
+      "Antonio José Cavanilles",
+      "José Celestino Mutis",
+      "Nicolás Salmerón",
+      "Abraham Bar Hiyya",
+      "Abraham Zacuto",
+      "Andrés Manuel del Río Fernández",
+      "Miguel Crusafont Pairó",
+      "José Comas y Solá",
+      "Abu Hamid al-Gharnati",
+      "Gregorio Marañón",
+      "Maslama al-Majriti",
+      "Francesc Eiximenis",
+      "Julián Marías",
+      "Fausto Delhuyar",
+      "Mateo Orfila",
+      "Joaquín Navarro Valls",
+      "Hipólito Ruiz López",
+      "Said al-Andalusi",
+      "Luis Fernando de Baviera",
+      "José Antonio Pavón y Jiménez",
+      "Francisco Hernández de Toledo",
+      "Marcelino Sanz de Sautuola",
+      "Pascual Madoz",
+      "Ibn Said al-Maghribi",
+      "Gómez Pereira",
+      "Ángel Cabrera Latorre",
+      "Eugenio d'Ors",
+      "Juan Ginés de Sepúlveda",
+      "Ibn al-Awwam",
+      "Domingo Gundisalvo",
+      "Amadeo García de Salazar",
+      "Antonio Escohotado",
+      "Juan José Delhuyar",
+      "Iñaki Azkuna",
+      "Nicolás Monardes",
+      "Fidel Pagés",
+      "Juan Hispalense",
+      "Juliana Morell",
+      "Hildegart Rodríguez Carballeira",
+      "Juan Caramuel",
+      "Ignacio Bolívar y Urrutia",
+      "Julián Besteiro",
+      "Amparo Poch y Gascón",
+      "Concepción Aleixandre",
+      "Xavier Zubiri",
+      "Alexandre Deulofeu",
+      "Francisco Giner de los Ríos",
+      "Francisco Sánchez el Escéptico",
+      "Gustavo Bueno",
+      "Ignacio Ellacuría",
+      "Jehuda Cresques",
+      "Félix Rodríguez de la Fuente",
+      "Heribert Barrera",
+      "Al-Mutamán",
+      "Ángeles Alvariño",
+      "Abu al-Abbas al-Nabati",
+      "Concepcion Picciotto",
+      "Jordán de Asso",
+      "Raimundo de Sabunde",
+      "Jorge Juan",
+      "Enrique Flórez de Setién",
+      "Ernest Mouchez",
+      "Ibn Sabin al-Mursí",
+      "Ibn Mu'adh al-Jayyani",
+      "Guillermo Fernández Vara",
+      "Ibn Wafid",
+      "Ibn al-Saffar",
+      "María Woenburger",
+      "Edith Alice Müller",
+      "Alberto Lista",
+      "Ramón Margalef",
+      "Al-Qalasadi",
+      "Muhyi al-Din al-Maghribi",
+      "José Manuel Rodríguez Delgado",
+      "Ibn Sida",
+      "María Goyri",
+      "María Andresa Casamayor de la Coma"
+    ],
+    "uniques": [
+      "Unavailable <for [Andalucía] Civilizations>",
+      "Unavailable <for [Madrid] Civilizations>",
+      "Unavailable <for [Cataluña (Catalunya)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "119 names of scientists, physicians and philosophers born in what is now Spain."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A community with 10 or more names in this group has a list of its own and does not use this one; every other civilization does."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Scientists of Andalucía",
+    "unitNames": [
+      "Averroes",
+      "Maimónides",
+      "Ibn Gabirol",
+      "Abbás Ibn Firnás",
+      "Ibn Hazm",
+      "Ibn Tufail",
+      "Abulcasis",
+      "León el Africano",
+      "Pomponio Mela",
+      "Ibn al-Baitar",
+      "María Zambrano",
+      "Abu Abdullah al-Bakri",
+      "Antonio de Nebrija",
+      "Abraham ibn Daud",
+      "Antonio de Ulloa",
+      "Jabir ibn Aflah",
+      "José Celestino Mutis",
+      "Nicolás Salmerón",
+      "Abu Hamid al-Gharnati",
+      "Said al-Andalusi",
+      "Ibn Said al-Maghribi",
+      "Juan Ginés de Sepúlveda",
+      "Ibn al-Awwam",
+      "Nicolás Monardes",
+      "Juan Hispalense",
+      "Francisco Giner de los Ríos",
+      "Abu al-Abbas al-Nabati",
+      "Ibn Mu'adh al-Jayyani",
+      "Ibn al-Saffar",
+      "Alberto Lista",
+      "Al-Qalasadi",
+      "José Manuel Rodríguez Delgado"
+    ],
+    "uniques": [
+      "Scientist <hidden from users>",
+      "Only available <for [Andalucía] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "32 names of scientists, physicians and philosophers born in what is now Andalucía."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Scientists of Madrid",
+    "unitNames": [
+      "José Ortega y Gasset",
+      "George Santayana",
+      "Francisco José Ayala",
+      "Andrés Manuel del Río Fernández",
+      "Gregorio Marañón",
+      "Luis Fernando de Baviera",
+      "Ángel Cabrera Latorre",
+      "Antonio Escohotado",
+      "Hildegart Rodríguez Carballeira",
+      "Juan Caramuel",
+      "Ignacio Bolívar y Urrutia",
+      "Julián Besteiro",
+      "Ernest Mouchez",
+      "Edith Alice Müller",
+      "María Goyri"
+    ],
+    "uniques": [
+      "Scientist <hidden from users>",
+      "Only available <for [Madrid] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "15 names of scientists, physicians and philosophers born in what is now Madrid."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Scientists of Cataluña (Catalunya)",
+    "unitNames": [
+      "Francisco Ferrer Guardia",
+      "Hasdai Crescas",
+      "Jaime Balmes",
+      "Raimon Panikkar",
+      "Abraham Bar Hiyya",
+      "Miguel Crusafont Pairó",
+      "José Comas y Solá",
+      "Francesc Eiximenis",
+      "Eugenio d'Ors",
+      "Juliana Morell",
+      "Alexandre Deulofeu",
+      "Heribert Barrera",
+      "Raimundo de Sabunde",
+      "Ramón Margalef"
+    ],
+    "uniques": [
+      "Scientist <hidden from users>",
+      "Only available <for [Cataluña (Catalunya)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "14 names of scientists, physicians and philosophers born in what is now Cataluña (Catalunya)."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Engineer",
+    "unitNames": [
+      "Antoni Gaudí",
+      "Pompeu Fabra",
+      "Leopoldo Calvo-Sotelo Bustelo",
+      "George Gordon Meade",
+      "Juan de Herrera",
+      "Ildefonso Cerdá",
+      "Práxedes Mateo Sagasta",
+      "Ricardo Bofill Leví",
+      "Lluís Domènech Montaner",
+      "Josep Puig Cadafalch",
+      "Juan de la Cierva",
+      "Juan Carreño de Miranda",
+      "Narciso Monturiol",
+      "José de Churriguera",
+      "Josep Lluís Sert",
+      "Leonardo Torres Quevedo",
+      "Francisco Herrera el Mozo",
+      "Juan Bautista de Toledo",
+      "Justo Gallego Martínez",
+      "Joan Margarit i Consarnau",
+      "Ventura Rodríguez",
+      "Juan de Villanueva",
+      "Paco Bultó",
+      "Agustín de Betancourt",
+      "Enric Miralles",
+      "Pedro Navarro, Conde de Oliveto",
+      "Josep Maria Jujol",
+      "Manuel Alonso de Areyzaga",
+      "Arturo Soria",
+      "Pedro de Mena",
+      "Francisco Javier Sáenz de Oiza",
+      "Juan Gómez de Mora",
+      "Isaac Peral",
+      "Julián Palacios",
+      "Oriol Bohigas"
+    ],
+    "uniques": [
+      "Unavailable <for [Cataluña (Catalunya)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "35 names of inventors, engineers and architects born in what is now Spain."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A community with 10 or more names in this group has a list of its own and does not use this one; every other civilization does."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Engineers of Cataluña (Catalunya)",
+    "unitNames": [
+      "Antoni Gaudí",
+      "Pompeu Fabra",
+      "Ildefonso Cerdá",
+      "Ricardo Bofill Leví",
+      "Lluís Domènech Montaner",
+      "Josep Puig Cadafalch",
+      "Narciso Monturiol",
+      "Josep Lluís Sert",
+      "Joan Margarit i Consarnau",
+      "Paco Bultó",
+      "Enric Miralles",
+      "Josep Maria Jujol",
+      "Oriol Bohigas"
+    ],
+    "uniques": [
+      "Engineer <hidden from users>",
+      "Only available <for [Cataluña (Catalunya)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "13 names of inventors, engineers and architects born in what is now Cataluña (Catalunya)."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artist",
+    "unitNames": [
+      "Pablo Picasso",
+      "Miguel de Cervantes",
+      "Salvador Dalí",
+      "Francisco de Goya",
+      "Diego Velázquez",
+      "Federico García Lorca",
+      "Lope de Vega",
+      "Adriano",
+      "Pedro Calderón de la Barca",
+      "Joan Miró",
+      "Juan Ramón Jiménez",
+      "Jacinto Benavente",
+      "Camilo José Cela",
+      "Joan Fuster Ortells",
+      "Marcial",
+      "José Echegaray",
+      "Vicente Aleixandre",
+      "Lucano",
+      "Francisco de Quevedo",
+      "Bartolomé Esteban Murillo",
+      "Francisco de Zurbarán",
+      "Quintiliano",
+      "Gustavo Adolfo Bécquer",
+      "Baltasar Gracián",
+      "Benito Pérez Galdós",
+      "Antonio Machado",
+      "José de Ribera",
+      "Paco de Lucía",
+      "Manuel Azaña",
+      "Pau Casals",
+      "Luis de Góngora",
+      "Carlos Ruiz Zafón",
+      "Juan Gris",
+      "Tomás Luis de Victoria",
+      "Vicente Blasco Ibáñez",
+      "Mercè Rodoreda",
+      "Isaac Albéniz",
+      "Marco Anneo Séneca",
+      "Rosalía de Castro",
+      "Garcilaso de la Vega",
+      "José Antonio Primo de Rivera",
+      "Tirso de Molina",
+      "Manuel de Falla",
+      "Pío Baroja",
+      "Matilde Camus",
+      "José de Espronceda",
+      "Pedro III de Aragón",
+      "Blanca de Castilla",
+      "Columela",
+      "Yehudah Halevi",
+      "Rafael Alberti",
+      "Jorge Semprún",
+      "Joaquín Rodrigo",
+      "Andrés Segovia Torres",
+      "Pablo Sarasate",
+      "Ramón María del Valle-Inclán",
+      "Francisco Tárrega",
+      "Josep Pla",
+      "Silio Itálico",
+      "Alfonso II de Aragón",
+      "Jaime II de Aragón",
+      "Benjamín de Tudela",
+      "Joaquín Sorolla",
+      "Louis Blanc",
+      "Mariano José de Larra",
+      "Javier Marías",
+      "Leopoldo Alas, Clarín",
+      "Pedro Antonio de Alarcón",
+      "Prudencio",
+      "Caterina Albert",
+      "Enrique Granados",
+      "Sabino Arana",
+      "Fabiola de Mora y Aragón",
+      "Pedro I de Castilla y León",
+      "Miguel Delibes",
+      "Antoni Tàpies",
+      "Emilia Pardo Bazán",
+      "Eduardo Chillida",
+      "Ruy López de Segura",
+      "José Zorrilla",
+      "Miguel Hernández",
+      "Antonio Cánovas del Castillo",
+      "Santiago Rusiñol",
+      "Jorge Guillén",
+      "Enrique Simonet",
+      "Ana María Matute",
+      "Juan Goytisolo",
+      "Joanot Martorell",
+      "Luis Cernuda",
+      "Francisco Martínez de la Rosa",
+      "Francisco Ayala",
+      "Enric Prat de la Riba",
+      "Remedios Varo",
+      "Josefa de Óbidos",
+      "Dámaso Alonso",
+      "Manuel Vázquez Montalbán",
+      "Jacinto Verdaguer",
+      "Jorge Manrique",
+      "Fernando Sor",
+      "Manuel Fraga Iribarne",
+      "Santiago Carrillo",
+      "Mateo Alemán",
+      "Federico II de Sicilia",
+      "Azorín",
+      "Emilio Castelar",
+      "Leandro Fernández de Moratín",
+      "Alonso Cano",
+      "Ramón Gómez de la Serna",
+      "Francisco Pi y Margall",
+      "Salvador de Madariaga",
+      "Marcelino Menéndez y Pelayo",
+      "Clara Campoamor",
+      "Andrés Nin",
+      "Don Juan Manuel",
+      "Juan Marsé",
+      "Ausiàs March",
+      "Duque de Rivas",
+      "Almudena Grandes",
+      "Federico Mayor Zaragoza",
+      "Alicia de Larrocha",
+      "Alonso de Ercilla",
+      "Gaspar Melchor de Jovellanos",
+      "Hidacio",
+      "Carmen Laforet",
+      "Juan Ruiz, Arcipreste de Hita",
+      "Lola Anglada",
+      "Juan Valera y Alcalá Galiano",
+      "Josefina Plá",
+      "Ramón de Campoamor",
+      "Xavier Cugat",
+      "Luis Ramírez de Lucena",
+      "Mariano Fortuny",
+      "Narciso Yepes",
+      "Gonzalo Torrente Ballester",
+      "Concepción Arenal",
+      "Juan Donoso Cortés",
+      "Alonso Berruguete",
+      "Francisco Umbral",
+      "Juan Crisóstomo de Arriaga",
+      "Antonio Soler Ramos",
+      "Joaquín Turina",
+      "Abraham Abulafia",
+      "Pedro Salinas",
+      "Manuel José Quintana",
+      "Joan Maragall",
+      "Ramón Casas",
+      "Joan Alcover y Maspons",
+      "Ibn al-Jatib",
+      "Lucía Sánchez Saornil",
+      "Tomás de Iriarte",
+      "Álvaro Figueroa y Torres",
+      "Alejandro Casona",
+      "Francisco Pacheco",
+      "Salvador Espriu",
+      "Juan Boscán",
+      "Antoni Maria Alcover",
+      "Ramón Pérez de Ayala",
+      "Carolina Coronado",
+      "Jesús Moncada",
+      "Julio González",
+      "Felipe Pedrell",
+      "Antonio Buero Vallejo",
+      "Gaspar Sanz Celma",
+      "Ibn Zaydun",
+      "Fernando de Herrera",
+      "Castelao",
+      "Juan Antonio Villacañas",
+      "Rosa Sensat",
+      "Lope de Rueda",
+      "Joan Corominas",
+      "Ángel Guimerá",
+      "Carmen Martín Gaite",
+      "Gerardo Diego",
+      "Francisco Herrera el Viejo",
+      "Semuel ibn Nagrella",
+      "Julio Caro Baroja",
+      "Víctor Balaguer",
+      "Gonzalo de Berceo",
+      "Ramiro de Maeztu",
+      "José Luis Sampedro",
+      "Wallada bint al-Mustakfi",
+      "Eulalia de Borbón",
+      "Paz de Borbón",
+      "Isabella Colbran",
+      "María Blanchard",
+      "Guillén de Castro y Bellvís",
+      "José María Gil-Robles",
+      "Manuel Machado",
+      "Enrique Jardiel Poncela",
+      "Jaume Ferrer Bassa",
+      "José de Madrazo",
+      "Gloria Fuertes",
+      "Carmen de Burgos",
+      "Íñigo López de Mendoza y de la Vega",
+      "Joan Brossa",
+      "Félix María de Samaniego",
+      "Federico Mompou",
+      "Francisco Guerrero",
+      "Vicente Espinel",
+      "Antonio Saura",
+      "Bartolomé Bermejo",
+      "Antonio Palomino",
+      "Ángel Ganivet",
+      "José Cadalso",
+      "Jesús López Cobos",
+      "Francisco Silvela",
+      "Luis Vélez de Guevara",
+      "Diego Hurtado de Mendoza",
+      "José María de Pereda",
+      "Gaspar Núñez de Arce",
+      "Amalia Felipina de Borbón",
+      "Antonio de Cabezón",
+      "Cristóbal de Morales",
+      "Valentín Paz Andrade",
+      "Pablo Gargallo",
+      "Ignacio Zuloaga",
+      "Rosa Chacel",
+      "César Manrique",
+      "Eugenio Montero Ríos",
+      "Luis de Morales",
+      "Francisco López de Gómara",
+      "Ramón J. Sender",
+      "José Hierro",
+      "Antonio Pérez del Hierro",
+      "José Luis Álvarez Emparanza",
+      "José Luis de Vilallonga y Cabeza de Vaca",
+      "Enrique Gaspar y Rimbau",
+      "Juan Meléndez Valdés",
+      "José Manuel Caballero Bonald",
+      "Carmen Franco y Polo",
+      "Anselmo Lorenzo",
+      "Juan Bravo Murillo",
+      "Adelardo López de Ayala",
+      "Vicente Martín y Soler",
+      "Agustín Moreto",
+      "Alonso Sánchez Coello",
+      "Juan de Valdés Leal",
+      "Fray Luis de Granada",
+      "Jorge de Oteiza",
+      "Pedro Rodríguez Campomanes y Pérez de Sorriba",
+      "Armando Palacio Valdés",
+      "Juan de Valdés",
+      "Enric Valor",
+      "Tomás Bretón",
+      "Eduardo Pondal",
+      "Sebastián Iradier",
+      "Ruperto Chapí",
+      "Ramiro Ledesma Ramos",
+      "Corín Tellado",
+      "Pedro Alfonso",
+      "Anselm Turmeda",
+      "Maria Aurèlia Capmany",
+      "Luis Ricardo Falero",
+      "Cadí Ayyad",
+      "Pamela Mountbatten",
+      "Abbad II al-Mu'tadid",
+      "Vicente López Portaña",
+      "Josep Maria Subirachs",
+      "Manny Charlton",
+      "Juan de Pablo Bonet",
+      "Émile Henry",
+      "Claudio Coello",
+      "Dionisio Aguado y García",
+      "Luis Rosales",
+      "Antonio de Torres Jurado",
+      "Francisco Pradilla y Ortiz",
+      "Pedro Berruguete",
+      "Antonio García Gutiérrez",
+      "Gabriel Miró",
+      "Manolo «el del Bombo»",
+      "Ibn Paquda",
+      "Beatriz Galindo",
+      "León Felipe",
+      "Luis de Pablo",
+      "María de Zayas",
+      "Natalena Koroleva",
+      "José Ventura",
+      "Pero López de Ayala",
+      "Juan de la Cueva de Garoza",
+      "Gregorio Fernández",
+      "Óscar Domínguez",
+      "José Bergamín",
+      "Cristóbal Halffter",
+      "Juan de Mena",
+      "Rafael Altamira",
+      "Federico Moreno Torroba",
+      "Domingo Badía",
+      "Rodrigo Jiménez de Rada",
+      "Manuel Tamayo y Baus",
+      "Antón García Abril",
+      "Garci Rodríguez de Montalvo",
+      "Jerónimo Zurita",
+      "Sabicas",
+      "José Jiménez Lozano",
+      "Blas de Otero",
+      "Juan Sánchez Cotán",
+      "Emilio Arrieta",
+      "Salustiano Olózaga",
+      "Martín Codax",
+      "Jean Cassou",
+      "Francisco Ibáñez",
+      "María de Luna",
+      "Mariano Fortuny Madrazo",
+      "Joaquín Sánchez de Toca Calvo",
+      "Francisco Asenjo Barbieri",
+      "Francisco de Rojas Zorrilla",
+      "Ernest Lluch",
+      "Manuel Curros Enríquez",
+      "Francisco Bayeu",
+      "María Teresa León",
+      "José María Blanco Crespo \"Blanco White\"",
+      "Ibn Abd Rabbih",
+      "Ramón Piñeiro López",
+      "María de la O Lejárraga",
+      "Xosé María Díaz Castro",
+      "Lluïsa Vidal",
+      "Francisco Ribalta",
+      "Amélie Beaury-Saurel",
+      "Xavier Montsalvatge",
+      "Juan Cabanilles",
+      "Rafael Frühbeck de Burgos",
+      "Ricardo Viñes",
+      "Blas Infante",
+      "Antonio de Pereda",
+      "Antonio de Trueba",
+      "Roberto Gerhard",
+      "Terenci Moix",
+      "Merobaudes",
+      "Rafael Azcona",
+      "Miguel de Molinos",
+      "Cerverí de Girona",
+      "Narcís Oller",
+      "Alfonso Sastre",
+      "Hermenegildo Anglada Camarasa",
+      "Enrique Tierno Galván",
+      "Ventura Ruiz Aguilera",
+      "Julio Romero de Torres",
+      "Montserrat Roig",
+      "Enrique Fernández Arbós",
+      "Álvaro Cunqueiro",
+      "Miguel Asín Palacios",
+      "Margarita Nelken",
+      "Ibn Quzman",
+      "Joxe Azurmendi",
+      "Jaime de Armiñán Oliver",
+      "Elena Huelva",
+      "Agustín Durán",
+      "Dulce Chacón",
+      "Diego Ortiz",
+      "Michel del Castillo",
+      "Rafael Chirbes",
+      "Pere Borrell del Caso",
+      "Juan Martínez Montañés",
+      "Federico Chueca",
+      "Germà Colón i Domènech",
+      "Luis de Milán",
+      "Gaspar Becerra",
+      "Tete Montoliu",
+      "Mateo Flecha el Viejo",
+      "Juan Bautista Martínez del Mazo",
+      "Bernardo de Balbuena",
+      "Buenaventura Carlos Aribau",
+      "Francisco Rizi",
+      "Diego Abad de Santillán",
+      "José María Pemán",
+      "Rafael Cansinos Assens",
+      "Ignacio Aldecoa",
+      "Juan Fernández de Navarrete",
+      "Luis Goytisolo",
+      "Antonio de Herrera y Tordesillas",
+      "Luis de Narváez",
+      "Claudio Sánchez-Albornoz",
+      "Diego de Torres Villarroel",
+      "Josep Carner",
+      "José Amador de los Ríos y Serrano",
+      "Diego de Saavedra Fajardo",
+      "Isabel-Clara Simó",
+      "Juan Pérez de Montalbán",
+      "Rosario de Acuña",
+      "Francisca Aguirre Benito",
+      "Juan de Juanes",
+      "Vicenç Pagès",
+      "Miguel Mihura",
+      "José Nicolás de Azara",
+      "Gaspar Cassadó",
+      "Arturo Barea",
+      "Gaspar Gil Polo",
+      "Antonio González Velázquez",
+      "Antonio María Esquivel",
+      "José Padilla",
+      "Carmen Conde",
+      "Jaume Huguet",
+      "Martín de Riquer",
+      "Juan Tamariz",
+      "Cristóbal de Castillejo",
+      "Bernardino Fernández de Velasco y Benavides",
+      "Ramón de la Cruz",
+      "José García Nieto",
+      "Manuel Altolaguirre",
+      "Joan Salvat-Papasseit",
+      "Carles Santos Ventura",
+      "Carlos Arniches",
+      "Gregorio Martínez Sierra",
+      "Ramón Chao Rego",
+      "Wenceslao Fernández Flórez",
+      "Juan Eugenio Hartzenbusch",
+      "Joaquín Francisco Pacheco",
+      "Mateo Maximoff",
+      "Juan Antonio Llorente",
+      "Mariano Benlliure",
+      "Ángeles Santos Torroella",
+      "Carles Riba",
+      "Manuel Milá y Fontanals",
+      "Nicolás Fernández de Moratín",
+      "Miquel Martí i Pol",
+      "Gabriel Aresti",
+      "Eduardo Punset",
+      "Javier de Burgos",
+      "Josep Fontana",
+      "Jorge Manuel Theotocópuli",
+      "Resurrección María de Azkue",
+      "Fernando Sánchez Dragó",
+      "Sofía Casanova",
+      "José Jiménez Aranda",
+      "Concha Espina",
+      "Ernestina de Champourcín",
+      "Ibn al-Qutiyya",
+      "Ángel Atienza",
+      "Luisa Roldán",
+      "Lola Iturbe",
+      "Agustín García Calvo",
+      "Gabriel Ferrater",
+      "Enrique de Villena",
+      "Manuel de Pedrolo",
+      "Ouka Leele",
+      "Gabriel Celaya",
+      "Manuel Fal Conde",
+      "Magda Donato",
+      "Pablo Serrano",
+      "Eduardo Rosales",
+      "Bernardo Martorell",
+      "Juan Benet",
+      "Ángel González",
+      "Baltasar Lobo",
+      "José Álvarez Cubero",
+      "Lorenzo Hervás y Panduro",
+      "Pedro Bosch",
+      "Josep Maria Benet",
+      "Francisco Rodríguez Adrados",
+      "Manuel Pando Fernández de Pinedo",
+      "Josep Palau i Fabre",
+      "Ramón Carnicer Batlle",
+      "Juan de Pareja",
+      "José Francisco de Isla",
+      "Josep Iturbi Bàguena",
+      "Joaquín María López",
+      "Juan Pantoja de la Cruz",
+      "Mateo Cerezo",
+      "Juan Latino",
+      "Ramón de Mesonero Romanos",
+      "José Agustín Goytisolo",
+      "Pedro Iturralde",
+      "Nicanor Zabaleta",
+      "Lupercio Leonardo de Argensola",
+      "Miguel Costa y Llobera",
+      "Maruja Mallo",
+      "José María Gabriel y Galán",
+      "Leopoldo María Panero",
+      "Julio Álvarez del Vayo",
+      "Juan Bautista Maíno",
+      "Valentín Almirall",
+      "Amadeo Vives",
+      "Federico Krutwig",
+      "Fernando Lázaro Carreter",
+      "Maria Mercè Marçal",
+      "Ibn Jafaya",
+      "Hajji Husaín I Bajá",
+      "Josep Llimona",
+      "Martín Sarmiento",
+      "Xesús Alonso Montero",
+      "Eusebio Blasco",
+      "Antonio Gala",
+      "Carmen Baroja",
+      "Gabriel Alomar",
+      "Ernesto Giménez Caballero",
+      "Francisco Brines",
+      "Carme Junyent",
+      "Roser Bru"
+    ],
+    "uniques": [
+      "Unavailable <for [Andalucía] Civilizations>",
+      "Unavailable <for [Madrid] Civilizations>",
+      "Unavailable <for [Cataluña (Catalunya)] Civilizations>",
+      "Unavailable <for [Aragón] Civilizations>",
+      "Unavailable <for [Galicia] Civilizations>",
+      "Unavailable <for [Comunitat Valenciana] Civilizations>",
+      "Unavailable <for [Extremadura] Civilizations>",
+      "Unavailable <for [Castilla y León] Civilizations>",
+      "Unavailable <for [Castilla-La Mancha] Civilizations>",
+      "Unavailable <for [Euskadi (País Vasco)] Civilizations>",
+      "Unavailable <for [Asturias] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "488 names of painters, sculptors, writers and musicians born in what is now Spain."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A community with 10 or more names in this group has a list of its own and does not use this one; every other civilization does."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Andalucía",
+    "unitNames": [
+      "Pablo Picasso",
+      "Diego Velázquez",
+      "Federico García Lorca",
+      "Adriano",
+      "Juan Ramón Jiménez",
+      "Vicente Aleixandre",
+      "Bartolomé Esteban Murillo",
+      "Gustavo Adolfo Bécquer",
+      "Antonio Machado",
+      "Paco de Lucía",
+      "Luis de Góngora",
+      "Marco Anneo Séneca",
+      "Manuel de Falla",
+      "Columela",
+      "Rafael Alberti",
+      "Andrés Segovia Torres",
+      "Silio Itálico",
+      "Pedro Antonio de Alarcón",
+      "Antonio Cánovas del Castillo",
+      "Luis Cernuda",
+      "Francisco Martínez de la Rosa",
+      "Francisco Ayala",
+      "Josefa de Óbidos",
+      "Mateo Alemán",
+      "Emilio Castelar",
+      "Alonso Cano",
+      "Duque de Rivas",
+      "Juan Valera y Alcalá Galiano",
+      "Luis Ramírez de Lucena",
+      "Joaquín Turina",
+      "Ibn al-Jatib",
+      "Francisco Pacheco",
+      "Ibn Zaydun",
+      "Fernando de Herrera",
+      "Lope de Rueda",
+      "Francisco Herrera el Viejo",
+      "Semuel ibn Nagrella",
+      "Wallada bint al-Mustakfi",
+      "Manuel Machado",
+      "Carmen de Burgos",
+      "Francisco Guerrero",
+      "Vicente Espinel",
+      "Bartolomé Bermejo",
+      "Antonio Palomino",
+      "Ángel Ganivet",
+      "José Cadalso",
+      "Luis Vélez de Guevara",
+      "Diego Hurtado de Mendoza",
+      "Cristóbal de Morales",
+      "José Manuel Caballero Bonald",
+      "Adelardo López de Ayala",
+      "Juan de Valdés Leal",
+      "Fray Luis de Granada",
+      "Luis Ricardo Falero",
+      "Abbad II al-Mu'tadid",
+      "Manny Charlton",
+      "Luis Rosales",
+      "Antonio de Torres Jurado",
+      "Antonio García Gutiérrez",
+      "José Ventura",
+      "Juan de la Cueva de Garoza",
+      "Juan de Mena",
+      "Mariano Fortuny Madrazo",
+      "José María Blanco Crespo \"Blanco White\"",
+      "Ibn Abd Rabbih",
+      "Blas Infante",
+      "Julio Romero de Torres",
+      "Ibn Quzman",
+      "Elena Huelva",
+      "Juan Martínez Montañés",
+      "Gaspar Becerra",
+      "José María Pemán",
+      "Rafael Cansinos Assens",
+      "Luis de Narváez",
+      "José Amador de los Ríos y Serrano",
+      "Antonio María Esquivel",
+      "José Padilla",
+      "Manuel Altolaguirre",
+      "Joaquín Francisco Pacheco",
+      "Javier de Burgos",
+      "José Jiménez Aranda",
+      "Ibn al-Qutiyya",
+      "Luisa Roldán",
+      "Manuel Fal Conde",
+      "José Álvarez Cubero",
+      "Juan de Pareja"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Andalucía] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "86 names of painters, sculptors, writers and musicians born in what is now Andalucía."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Madrid",
+    "unitNames": [
+      "Miguel de Cervantes",
+      "Lope de Vega",
+      "Pedro Calderón de la Barca",
+      "Jacinto Benavente",
+      "José Echegaray",
+      "Francisco de Quevedo",
+      "Manuel Azaña",
+      "Juan Gris",
+      "José Antonio Primo de Rivera",
+      "Tirso de Molina",
+      "Jorge Semprún",
+      "Louis Blanc",
+      "Mariano José de Larra",
+      "Javier Marías",
+      "Fabiola de Mora y Aragón",
+      "Dámaso Alonso",
+      "Leandro Fernández de Moratín",
+      "Ramón Gómez de la Serna",
+      "Clara Campoamor",
+      "Almudena Grandes",
+      "Alonso de Ercilla",
+      "Juan Ruiz, Arcipreste de Hita",
+      "Francisco Umbral",
+      "Pedro Salinas",
+      "Manuel José Quintana",
+      "Lucía Sánchez Saornil",
+      "Álvaro Figueroa y Torres",
+      "Julio Caro Baroja",
+      "Eulalia de Borbón",
+      "Paz de Borbón",
+      "Isabella Colbran",
+      "Enrique Jardiel Poncela",
+      "Gloria Fuertes",
+      "Francisco Silvela",
+      "Amalia Felipina de Borbón",
+      "José Hierro",
+      "Antonio Pérez del Hierro",
+      "José Luis de Vilallonga y Cabeza de Vaca",
+      "Enrique Gaspar y Rimbau",
+      "Agustín Moreto",
+      "Claudio Coello",
+      "Dionisio Aguado y García",
+      "María de Zayas",
+      "José Bergamín",
+      "Cristóbal Halffter",
+      "Federico Moreno Torroba",
+      "Manuel Tamayo y Baus",
+      "Joaquín Sánchez de Toca Calvo",
+      "Francisco Asenjo Barbieri",
+      "Alfonso Sastre",
+      "Enrique Tierno Galván",
+      "Enrique Fernández Arbós",
+      "Margarita Nelken",
+      "Jaime de Armiñán Oliver",
+      "Agustín Durán",
+      "Michel del Castillo",
+      "Federico Chueca",
+      "Francisco Rizi",
+      "Claudio Sánchez-Albornoz",
+      "Juan Pérez de Montalbán",
+      "Rosario de Acuña",
+      "Miguel Mihura",
+      "Antonio González Velázquez",
+      "Juan Tamariz",
+      "Bernardino Fernández de Velasco y Benavides",
+      "Ramón de la Cruz",
+      "Gregorio Martínez Sierra",
+      "Juan Eugenio Hartzenbusch",
+      "Nicolás Fernández de Moratín",
+      "Fernando Sánchez Dragó",
+      "Ángel Atienza",
+      "Ouka Leele",
+      "Magda Donato",
+      "Eduardo Rosales",
+      "Juan Benet",
+      "Manuel Pando Fernández de Pinedo",
+      "Ramón de Mesonero Romanos",
+      "Leopoldo María Panero",
+      "Julio Álvarez del Vayo",
+      "Ernesto Giménez Caballero"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Madrid] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "80 names of painters, sculptors, writers and musicians born in what is now Madrid."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Cataluña (Catalunya)",
+    "unitNames": [
+      "Salvador Dalí",
+      "Joan Miró",
+      "Pau Casals",
+      "Carlos Ruiz Zafón",
+      "Mercè Rodoreda",
+      "Isaac Albéniz",
+      "Josep Pla",
+      "Caterina Albert",
+      "Enrique Granados",
+      "Antoni Tàpies",
+      "Santiago Rusiñol",
+      "Ana María Matute",
+      "Juan Goytisolo",
+      "Enric Prat de la Riba",
+      "Remedios Varo",
+      "Manuel Vázquez Montalbán",
+      "Jacinto Verdaguer",
+      "Fernando Sor",
+      "Federico II de Sicilia",
+      "Francisco Pi y Margall",
+      "Andrés Nin",
+      "Juan Marsé",
+      "Federico Mayor Zaragoza",
+      "Alicia de Larrocha",
+      "Carmen Laforet",
+      "Lola Anglada",
+      "Mariano Fortuny",
+      "Antonio Soler Ramos",
+      "Joan Maragall",
+      "Ramón Casas",
+      "Salvador Espriu",
+      "Juan Boscán",
+      "Julio González",
+      "Felipe Pedrell",
+      "Rosa Sensat",
+      "Joan Corominas",
+      "Víctor Balaguer",
+      "José Luis Sampedro",
+      "Jaume Ferrer Bassa",
+      "Joan Brossa",
+      "Federico Mompou",
+      "Maria Aurèlia Capmany",
+      "Pamela Mountbatten",
+      "Josep Maria Subirachs",
+      "Émile Henry",
+      "Domingo Badía",
+      "Francisco Ibáñez",
+      "Ernest Lluch",
+      "Lluïsa Vidal",
+      "Francisco Ribalta",
+      "Amélie Beaury-Saurel",
+      "Xavier Montsalvatge",
+      "Ricardo Viñes",
+      "Roberto Gerhard",
+      "Terenci Moix",
+      "Cerverí de Girona",
+      "Narcís Oller",
+      "Hermenegildo Anglada Camarasa",
+      "Montserrat Roig",
+      "Pere Borrell del Caso",
+      "Tete Montoliu",
+      "Mateo Flecha el Viejo",
+      "Buenaventura Carlos Aribau",
+      "Luis Goytisolo",
+      "Josep Carner",
+      "Vicenç Pagès",
+      "Gaspar Cassadó",
+      "Jaume Huguet",
+      "Martín de Riquer",
+      "Joan Salvat-Papasseit",
+      "Mateo Maximoff",
+      "Ángeles Santos Torroella",
+      "Carles Riba",
+      "Manuel Milá y Fontanals",
+      "Miquel Martí i Pol",
+      "Eduardo Punset",
+      "Josep Fontana",
+      "Lola Iturbe",
+      "Gabriel Ferrater",
+      "Manuel de Pedrolo",
+      "Bernardo Martorell",
+      "Pedro Bosch",
+      "Josep Maria Benet",
+      "Josep Palau i Fabre",
+      "Ramón Carnicer Batlle",
+      "José Agustín Goytisolo",
+      "Valentín Almirall",
+      "Amadeo Vives",
+      "Maria Mercè Marçal",
+      "Josep Llimona",
+      "Carme Junyent",
+      "Roser Bru"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Cataluña (Catalunya)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "92 names of painters, sculptors, writers and musicians born in what is now Cataluña (Catalunya)."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Aragón",
+    "unitNames": [
+      "Francisco de Goya",
+      "Marcial",
+      "Baltasar Gracián",
+      "Alfonso II de Aragón",
+      "Abraham Abulafia",
+      "Jesús Moncada",
+      "Gaspar Sanz Celma",
+      "Antonio Saura",
+      "Pablo Gargallo",
+      "Ramón J. Sender",
+      "Pedro Alfonso",
+      "Juan de Pablo Bonet",
+      "Francisco Pradilla y Ortiz",
+      "Ibn Paquda",
+      "Antón García Abril",
+      "Jerónimo Zurita",
+      "María de Luna",
+      "Francisco Bayeu",
+      "Miguel de Molinos",
+      "Miguel Asín Palacios",
+      "José Nicolás de Azara",
+      "Pablo Serrano",
+      "Lupercio Leonardo de Argensola",
+      "Fernando Lázaro Carreter",
+      "Eusebio Blasco"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Aragón] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "25 names of painters, sculptors, writers and musicians born in what is now Aragón."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Galicia",
+    "unitNames": [
+      "Camilo José Cela",
+      "Rosalía de Castro",
+      "Ramón María del Valle-Inclán",
+      "Emilia Pardo Bazán",
+      "Manuel Fraga Iribarne",
+      "Salvador de Madariaga",
+      "Hidacio",
+      "Gonzalo Torrente Ballester",
+      "Concepción Arenal",
+      "Castelao",
+      "Valentín Paz Andrade",
+      "Eugenio Montero Ríos",
+      "Eduardo Pondal",
+      "Gregorio Fernández",
+      "Martín Codax",
+      "Manuel Curros Enríquez",
+      "Ramón Piñeiro López",
+      "Xosé María Díaz Castro",
+      "Álvaro Cunqueiro",
+      "Ramón Chao Rego",
+      "Wenceslao Fernández Flórez",
+      "Sofía Casanova",
+      "Maruja Mallo",
+      "Xesús Alonso Montero"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Galicia] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "24 names of painters, sculptors, writers and musicians born in what is now Galicia."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Comunitat Valenciana",
+    "unitNames": [
+      "Joan Fuster Ortells",
+      "José de Ribera",
+      "Vicente Blasco Ibáñez",
+      "Pedro III de Aragón",
+      "Joaquín Rodrigo",
+      "Francisco Tárrega",
+      "Jaime II de Aragón",
+      "Joaquín Sorolla",
+      "Miguel Hernández",
+      "Enrique Simonet",
+      "Joanot Martorell",
+      "Azorín",
+      "Ausiàs March",
+      "Guillén de Castro y Bellvís",
+      "Vicente Martín y Soler",
+      "Alonso Sánchez Coello",
+      "Enric Valor",
+      "Ruperto Chapí",
+      "Vicente López Portaña",
+      "Gabriel Miró",
+      "Rafael Altamira",
+      "Juan Cabanilles",
+      "Rafael Chirbes",
+      "Germà Colón i Domènech",
+      "Luis de Milán",
+      "Isabel-Clara Simó",
+      "Francisca Aguirre Benito",
+      "Juan de Juanes",
+      "Gaspar Gil Polo",
+      "Carles Santos Ventura",
+      "Carlos Arniches",
+      "Mariano Benlliure",
+      "Josep Iturbi Bàguena",
+      "Joaquín María López",
+      "Ibn Jafaya",
+      "Francisco Brines"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Comunitat Valenciana] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "36 names of painters, sculptors, writers and musicians born in what is now Comunitat Valenciana."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Extremadura",
+    "unitNames": [
+      "Francisco de Zurbarán",
+      "José de Espronceda",
+      "Ruy López de Segura",
+      "Juan Donoso Cortés",
+      "Carolina Coronado",
+      "Luis de Morales",
+      "Juan Meléndez Valdés",
+      "Juan Bravo Murillo",
+      "Dulce Chacón",
+      "Arturo Barea"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Extremadura] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "10 names of painters, sculptors, writers and musicians born in what is now Extremadura."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Castilla y León",
+    "unitNames": [
+      "Tomás Luis de Victoria",
+      "Leopoldo Alas, Clarín",
+      "Pedro I de Castilla y León",
+      "Miguel Delibes",
+      "José Zorrilla",
+      "Jorge Guillén",
+      "Alonso Berruguete",
+      "Carmen Martín Gaite",
+      "José María Gil-Robles",
+      "Íñigo López de Mendoza y de la Vega",
+      "Jesús López Cobos",
+      "Gaspar Núñez de Arce",
+      "Antonio de Cabezón",
+      "Rosa Chacel",
+      "Francisco López de Gómara",
+      "Tomás Bretón",
+      "Ramiro Ledesma Ramos",
+      "Pedro Berruguete",
+      "Beatriz Galindo",
+      "León Felipe",
+      "Natalena Koroleva",
+      "Garci Rodríguez de Montalvo",
+      "José Jiménez Lozano",
+      "Rafael Frühbeck de Burgos",
+      "Antonio de Pereda",
+      "Ventura Ruiz Aguilera",
+      "Diego Abad de Santillán",
+      "Antonio de Herrera y Tordesillas",
+      "Diego de Torres Villarroel",
+      "Cristóbal de Castillejo",
+      "Agustín García Calvo",
+      "Baltasar Lobo",
+      "Francisco Rodríguez Adrados",
+      "José Francisco de Isla",
+      "Juan Pantoja de la Cruz",
+      "Mateo Cerezo",
+      "José María Gabriel y Galán",
+      "Martín Sarmiento"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Castilla y León] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "38 names of painters, sculptors, writers and musicians born in what is now Castilla y León."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Castilla-La Mancha",
+    "unitNames": [
+      "Garcilaso de la Vega",
+      "Don Juan Manuel",
+      "Antonio Buero Vallejo",
+      "Juan Antonio Villacañas",
+      "Anselmo Lorenzo",
+      "Juan de Valdés",
+      "Manolo «el del Bombo»",
+      "Juan Sánchez Cotán",
+      "Francisco de Rojas Zorrilla",
+      "Diego Ortiz",
+      "Juan Bautista Martínez del Mazo",
+      "Bernardo de Balbuena",
+      "Jorge Manuel Theotocópuli",
+      "Enrique de Villena",
+      "Lorenzo Hervás y Panduro",
+      "Juan Bautista Maíno",
+      "Antonio Gala"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Castilla-La Mancha] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "17 names of painters, sculptors, writers and musicians born in what is now Castilla-La Mancha."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Euskadi (País Vasco)",
+    "unitNames": [
+      "Pío Baroja",
+      "Sabino Arana",
+      "Eduardo Chillida",
+      "Juan Crisóstomo de Arriaga",
+      "Ramiro de Maeztu",
+      "Félix María de Samaniego",
+      "Ignacio Zuloaga",
+      "José Luis Álvarez Emparanza",
+      "Jorge de Oteiza",
+      "Sebastián Iradier",
+      "Luis de Pablo",
+      "Pero López de Ayala",
+      "Blas de Otero",
+      "Salustiano Olózaga",
+      "Jean Cassou",
+      "Antonio de Trueba",
+      "Joxe Azurmendi",
+      "Ignacio Aldecoa",
+      "Gabriel Aresti",
+      "Resurrección María de Azkue",
+      "Ernestina de Champourcín",
+      "Gabriel Celaya",
+      "Nicanor Zabaleta",
+      "Federico Krutwig"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Euskadi (País Vasco)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "24 names of painters, sculptors, writers and musicians born in what is now Euskadi (País Vasco)."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Artists of Asturias",
+    "unitNames": [
+      "Santiago Carrillo",
+      "Gaspar Melchor de Jovellanos",
+      "Ramón de Campoamor",
+      "Alejandro Casona",
+      "Ramón Pérez de Ayala",
+      "Carmen Franco y Polo",
+      "Pedro Rodríguez Campomanes y Pérez de Sorriba",
+      "Armando Palacio Valdés",
+      "Corín Tellado",
+      "José García Nieto",
+      "Ángel González"
+    ],
+    "uniques": [
+      "Artist <hidden from users>",
+      "Only available <for [Asturias] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "11 names of painters, sculptors, writers and musicians born in what is now Asturias."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Merchant",
+    "unitNames": [
+      "Juan Antonio Samaranch",
+      "Paco Rabanne",
+      "Amaro Rodríguez Felipe",
+      "Cristóbal Balenciaga",
+      "Juan Pujol",
+      "Diego Martínez Barrio",
+      "Ibrahim ibn Ya'qub",
+      "Rosalía Mera",
+      "Eusebio Güell",
+      "José Luis Núñez Clemente",
+      "Josep Oller",
+      "Jesús Gil",
+      "María Pita",
+      "Manuel Allendesalazar y Muñoz de Salazar",
+      "Pedro Parages",
+      "Emilio Botín",
+      "Josep Irla",
+      "José Antonio Ardanza",
+      "Juan Carlos Arteche",
+      "Vicente Calderón",
+      "José de Salamanca y Mayol",
+      "José Bonaplata Corriol"
+    ],
+    "uniques": [],
+    "civilopediaText": [
+      {
+        "text": "22 names of business people and merchants born in what is now Spain."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A community with 10 or more names in this group has a list of its own and does not use this one; every other civilization does."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Prophet",
+    "unitNames": [
+      "Teresa de Jesús",
+      "Ignacio de Loyola",
+      "Francisco Javier",
+      "Isidoro de Sevilla",
+      "San Juan de la Cruz",
+      "Domingo de Guzmán",
+      "Raimundo Lulio",
+      "Josemaría Escrivá de Balaguer",
+      "José de Anchieta",
+      "Pedro de San José Betancur",
+      "Vicente Ferrer",
+      "Vicente de Huesca",
+      "Juan de Ávila",
+      "Francisco de Borja",
+      "Isidro Labrador",
+      "José de Calasanz",
+      "Juan de Dios",
+      "Osio de Córdoba",
+      "Melitta",
+      "Raimundo de Peñafort",
+      "Junípero Serra",
+      "Álvaro del Portillo",
+      "Pedro Claver",
+      "Ildefonso de Toledo",
+      "Pedro de Alcántara",
+      "Antonio María Claret",
+      "María Luisa de Borbón",
+      "Eulalia de Mérida",
+      "Leandro de Sevilla",
+      "Tomás de Villanueva",
+      "Eulogio de Córdoba",
+      "Diego de Alcalá",
+      "Toribio de Mogrovejo",
+      "Eulalia de Barcelona",
+      "Beato de Liébana",
+      "Julián de Toledo",
+      "Paciano de Barcelona",
+      "Rafael Arnaiz Barón",
+      "Manuel González García",
+      "Beatriz de Silva",
+      "Pascual Bailón",
+      "Ramón Nonato",
+      "Orencio de Auch",
+      "Pelayo de Córdoba",
+      "Miquel Baptista Gran",
+      "Juan de Palafox y Mendoza",
+      "Catalina Tomás",
+      "Fructuoso de Braga",
+      "Braulio de Zaragoza",
+      "Francisco Coll Guitart",
+      "Guadalupe Ortiz de Landázuri",
+      "Domingo de Silos",
+      "Toribio de Astorga",
+      "Francisco Solano",
+      "Ángela de la Cruz",
+      "Joaquina de Marco",
+      "José Manyanet y Vives",
+      "María Micaela del Santísimo Sacramento",
+      "Carmen Sallés y Barangueras",
+      "Columba de Sens",
+      "Alonso Rodríguez Gómez",
+      "Marcelo Spínola",
+      "Francisco Palau y Quer",
+      "Luis Bertrán",
+      "José María Rubio",
+      "Ceferino Giménez Malla",
+      "Casilda de Toledo",
+      "Ciriaco María Sancha y Hervás",
+      "Maravillas de Jesús",
+      "Cándida María de Jesús",
+      "Enrique de Ossó y Cervelló",
+      "Pedro Sans Jordá",
+      "Domingo de la Calzada",
+      "Juan Macías",
+      "Gregorio de Elvira",
+      "Juan de Ribera",
+      "María Josefa Sancho",
+      "Nazaria Ignacia March Mesa",
+      "Florentina de Cartagena",
+      "Marcelo"
+    ],
+    "uniques": [
+      "Unavailable <for [Castilla y León] Civilizations>",
+      "Unavailable <for [Cataluña (Catalunya)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "80 names of saints and blessed born in what is now Spain."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "Only saints and blessed: the Catholic Church canonized or beatified them."
+      },
+      {
+        "text": "A community with 10 or more names in this group has a list of its own and does not use this one; every other civilization does."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Saints and Blessed of Castilla y León",
+    "unitNames": [
+      "Teresa de Jesús",
+      "San Juan de la Cruz",
+      "Domingo de Guzmán",
+      "Pedro de Alcántara",
+      "María Luisa de Borbón",
+      "Toribio de Mogrovejo",
+      "Rafael Arnaiz Barón",
+      "Toribio de Astorga",
+      "Alonso Rodríguez Gómez",
+      "Ciriaco María Sancha y Hervás",
+      "Domingo de la Calzada",
+      "Marcelo"
+    ],
+    "uniques": [
+      "Prophet <hidden from users>",
+      "Only available <for [Castilla y León] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "12 names of saints and blessed born in what is now Castilla y León."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "Only saints and blessed: the Catholic Church canonized or beatified them."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Saints and Blessed of Cataluña (Catalunya)",
+    "unitNames": [
+      "Raimundo de Peñafort",
+      "Pedro Claver",
+      "Antonio María Claret",
+      "Eulalia de Barcelona",
+      "Paciano de Barcelona",
+      "Ramón Nonato",
+      "Orencio de Auch",
+      "Miquel Baptista Gran",
+      "Francisco Coll Guitart",
+      "Joaquina de Marco",
+      "José Manyanet y Vives",
+      "Carmen Sallés y Barangueras",
+      "Francisco Palau y Quer",
+      "Enrique de Ossó y Cervelló",
+      "Pedro Sans Jordá"
+    ],
+    "uniques": [
+      "Prophet <hidden from users>",
+      "Only available <for [Cataluña (Catalunya)] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "15 names of saints and blessed born in what is now Cataluña (Catalunya)."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "Only saints and blessed: the Catholic Church canonized or beatified them."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "General",
+    "unitNames": [
+      "Hernán Cortés",
+      "Francisco Franco Bahamonde",
+      "Trajano",
+      "Francisco Pizarro",
+      "Rodrigo Díaz de Vivar",
+      "Hernando de Soto",
+      "Juan Ponce de León",
+      "Vasco Núñez de Balboa",
+      "Francisco de Orellana",
+      "Fernando Álvarez de Toledo y Pimentel",
+      "Rafael del Riego",
+      "Pedro de Valdivia",
+      "Pedro de Alvarado",
+      "Juan Prim",
+      "Diego de Almagro",
+      "Luis Carrero Blanco",
+      "Miguel López de Legazpi",
+      "Francisco Vázquez de Coronado",
+      "Diego Velázquez de Cuéllar",
+      "Manuel Godoy",
+      "Álvar Núñez Cabeza de Vaca",
+      "Alonso de Ojeda",
+      "Bernal Díaz del Castillo",
+      "Muhammad ibn Abd Allah al-Mansur",
+      "Pánfilo de Narváez",
+      "Antonio Tejero",
+      "José Sanjurjo Sacanell",
+      "Gonzalo Fernández de Córdoba",
+      "Gonzalo Jiménez de Quesada",
+      "Lope de Aguirre",
+      "Juan de la Cosa",
+      "Gonzalo Pizarro",
+      "Sebastián de Belalcázar",
+      "Francisco Hernández de Córdoba",
+      "Diego de Landa",
+      "Rodrigo de Bastidas",
+      "Juan José de Austria",
+      "Gonzalo Queipo de Llano y Sierra",
+      "Inés Suárez",
+      "Pedro Arias Dávila",
+      "Agustín Muñoz Grandes",
+      "Juan de Garay",
+      "Cristóbal de Óscar Ramirez",
+      "Gonzalo Fernández de Oviedo",
+      "José Miaja",
+      "Pedro Menéndez de Avilés",
+      "Juan O'Donojú",
+      "Vicente Rojo Lluch",
+      "Juan Yagüe Blanco",
+      "Álvaro de Luna",
+      "José Rebolledo de Palafox y Melzi",
+      "Francisco Javier Castaños",
+      "Pedro Pablo Abarca de Bolea y Ximénez de Urrea",
+      "José Fernando de Abascal",
+      "Sebastián Vizcaíno",
+      "Francisco de Montejo",
+      "Valentín González",
+      "Segismundo Casado",
+      "Francisco Javier Mina",
+      "Pascual de Andagoya",
+      "Alonso Pérez de Guzmán y Sotomayor",
+      "Juan de Homedes y Coscón",
+      "Fidel Dávila Arrondo",
+      "Pedro de Cevallos",
+      "Pero Pardo de Cela",
+      "Juan Pizarro",
+      "Hernando Pizarro",
+      "Ramón Folch de Cardona-Anglesola",
+      "Pascual Cervera y Topete",
+      "García López de Cárdenas",
+      "Lucas Vázquez de Ayllón",
+      "Alfonso de Orleans y Borbón",
+      "Emilio Esteban-Infantes",
+      "Pedro Caro y Sureda",
+      "Francisco Lersundi Hormaechea"
+    ],
+    "uniques": [
+      "Unavailable <for [Extremadura] Civilizations>",
+      "Unavailable <for [Andalucía] Civilizations>",
+      "Unavailable <for [Castilla y León] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "75 names of military officers and leaders born in what is now Spain."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A community with 10 or more names in this group has a list of its own and does not use this one; every other civilization does."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Soldiers of Extremadura",
+    "unitNames": [
+      "Hernán Cortés",
+      "Francisco Pizarro",
+      "Hernando de Soto",
+      "Vasco Núñez de Balboa",
+      "Francisco de Orellana",
+      "Pedro de Valdivia",
+      "Pedro de Alvarado",
+      "Manuel Godoy",
+      "Gonzalo Pizarro",
+      "Inés Suárez",
+      "Valentín González",
+      "Juan Pizarro",
+      "Hernando Pizarro",
+      "García López de Cárdenas"
+    ],
+    "uniques": [
+      "General <hidden from users>",
+      "Only available <for [Extremadura] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "14 names of military officers and leaders born in what is now Extremadura."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Soldiers of Andalucía",
+    "unitNames": [
+      "Trajano",
+      "Álvar Núñez Cabeza de Vaca",
+      "Antonio Tejero",
+      "Gonzalo Fernández de Córdoba",
+      "Gonzalo Jiménez de Quesada",
+      "Sebastián de Belalcázar",
+      "Francisco Hernández de Córdoba",
+      "Rodrigo de Bastidas",
+      "Cristóbal de Óscar Ramirez",
+      "Juan O'Donojú",
+      "Sebastián Vizcaíno",
+      "Alonso Pérez de Guzmán y Sotomayor",
+      "Pedro de Cevallos",
+      "Pascual Cervera y Topete"
+    ],
+    "uniques": [
+      "General <hidden from users>",
+      "Only available <for [Andalucía] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "14 names of military officers and leaders born in what is now Andalucía."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  },
+  {
+    "name": "Soldiers of Castilla y León",
+    "unitNames": [
+      "Rodrigo Díaz de Vivar",
+      "Juan Ponce de León",
+      "Francisco Vázquez de Coronado",
+      "Diego Velázquez de Cuéllar",
+      "Bernal Díaz del Castillo",
+      "Pánfilo de Narváez",
+      "Gonzalo Queipo de Llano y Sierra",
+      "Pedro Arias Dávila",
+      "Juan Yagüe Blanco",
+      "Francisco de Montejo",
+      "Segismundo Casado"
+    ],
+    "uniques": [
+      "General <hidden from users>",
+      "Only available <for [Castilla y León] Civilizations>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "11 names of military officers and leaders born in what is now Castilla y León."
+      },
+      {
+        "text": "A game convention: only people who have died and have 15 or more links in Wikidata to Wikipedias and other projects (sitelinks), the same cut for everybody."
+      },
+      {
+        "text": "A list of its own because the community has 10 or more names in this group; a name already taken in the game does not come up again."
+      },
+      {
+        "text": "{Source: Wikidata (CC0), retrieved} 2026-11-27."
+      }
+    ]
+  }
+]

@@ -82,5 +82,86 @@
         "text": "Figures: Spain's Ministry for the Ecological Transition, Anuario de Estadística Forestal."
       }
     ]
+  },
+  {
+    "name": "Wind Farm",
+    "turnsToBuild": 8,
+    "techRequired": "Electricity",
+    "uniques": [
+      "Can only be built to improve a resource"
+    ],
+    "civilopediaText": [
+      {
+        "text": "It is built on a tile with the wind resource and gives 2 production."
+      },
+      {
+        "text": "The wind resource is on the tiles whose mean wind at a turbine's height reaches 6.9 m/s."
+      },
+      {
+        "text": "That is 1.25 times Spain's mean."
+      },
+      {
+        "text": "A tile with half or more of its land in the highest class of environmental sensitivity of the Ministry for the Ecological Transition's zoning goes without it; the Ministry gives the zoning as guidance only."
+      },
+      {
+        "text": "The cut-off, the zoning rule, the technology and the production are a convention of the game."
+      },
+      {
+        "text": "Source: Global Wind Atlas 4.0 (Technical University of Denmark and World Bank); Ministry for the Ecological Transition, environmental zoning for renewable energy."
+      }
+    ]
+  },
+  {
+    "name": "Solar Farm",
+    "turnsToBuild": 8,
+    "techRequired": "Ecology",
+    "uniques": [
+      "Can only be built to improve a resource"
+    ],
+    "civilopediaText": [
+      {
+        "text": "It is built on a tile with the solar resource and gives 2 production."
+      },
+      {
+        "text": "The solar resource is on the tiles whose solar irradiation reaches 1,870 kWh/m² a year."
+      },
+      {
+        "text": "That is 1.10 times Spain's mean."
+      },
+      {
+        "text": "A tile with half or more of its land in the highest class of environmental sensitivity of the Ministry for the Ecological Transition's zoning goes without it; the Ministry gives the zoning as guidance only."
+      },
+      {
+        "text": "The cut-off, the zoning rule, the technology and the production are a convention of the game."
+      },
+      {
+        "text": "Source: PVGIS 5.3 (European Commission Joint Research Centre); Ministry for the Ecological Transition, environmental zoning for renewable energy."
+      }
+    ]
+  },
+  {
+    "name": "Thermal Spa",
+    "turnsToBuild": 8,
+    "techRequired": "Construction",
+    "uniques": [
+      "Can only be built to improve a resource"
+    ],
+    "civilopediaText": [
+      {
+        "text": "It is built on a tile with spa waters and gives 1 culture."
+      },
+      {
+        "text": "Spa waters are where the 76 spas of the Imserso Thermal Programme are, at their municipality's centre."
+      },
+      {
+        "text": "The list only has the programme's spas, not every spa in Spain."
+      },
+      {
+        "text": "The technology, that of the Roman baths, and the culture are a convention of the game."
+      },
+      {
+        "text": "Source: Imserso, Thermal Programme, annex III of the call published in Spain's official gazette (BOE)."
+      }
+    ]
   }
 ]

@@ -1,0 +1,317 @@
+[
+  {
+    "name": "Gaceta de Madrid",
+    "era": "Industrial era",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 5,
+      "Diplomatic": 5,
+      "Domination": 5,
+      "Scientific": 5
+    },
+    "uniques": [
+      "[+2 Culture] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Every law in this branch was published in the Gaceta de Madrid."
+      },
+      {
+        "text": "{The BOE keeps the Gaceta in its historical collection, which holds the official gazettes since} 1661.",
+        "link": "https://www.boe.es/buscar/gazeta.php"
+      },
+      {
+        "text": "The eras, the effects and the AI's priorities are game conventions."
+      },
+      {
+        "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+        "link": "https://www.boe.es"
+      }
+    ],
+    "policies": [
+      {
+        "name": "Provincial Division",
+        "row": 1,
+        "column": 1,
+        "uniques": [
+          "[-25]% Culture cost of natural border growth [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 3 December} 1833."
+          },
+          {
+            "text": "Official title: “Real decreto sobre la división civil de territorio español en la Península e islas adyacentes en 49 provincias y estableciendo los subdelegados de Fomento en las provincias del reino.”"
+          },
+          {
+            "text": "The decree divided the territory into provinces: that is why your borders grow for less culture."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1833-1241"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Mendizábal Disentailment",
+        "row": 1,
+        "column": 3,
+        "uniques": [
+          "Gain [300] [Gold] <(modified by game speed)>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 21 February} 1836."
+          },
+          {
+            "text": "Official title: “Real decreto declarando en venta todos los bienes raíces que hayan sido adjudicados á la nación.”"
+          },
+          {
+            "text": "The decree put up for sale the real estate awarded to the nation: that is why it gives gold only once."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1836-677"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Weights and Measures Act",
+        "row": 1,
+        "column": 5,
+        "uniques": [
+          "[+1 Gold] from every [Market]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 22 July} 1849."
+          },
+          {
+            "text": "Official title: “Real decreto sancionando la ley de medidas y pesos.”"
+          },
+          {
+            "text": "The decree enacted the act on measures and weights: that is why every Market gives gold."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1849-3087"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Railways Act",
+        "row": 2,
+        "column": 1,
+        "uniques": [
+          "[-33]% maintenance on road & railroads"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 6 June} 1855."
+          },
+          {
+            "text": "Official title: “Ley clasificando los ferro-carriles y demás particulares sobre este asunto.”"
+          },
+          {
+            "text": "The act classified the railways: that is why roads and railroads cost less to keep."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1855-2833"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Public Instruction Act",
+        "row": 2,
+        "column": 3,
+        "uniques": [
+          "[+1 Science] from every [Library]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 10 September} 1857."
+          },
+          {
+            "text": "Official title: “Ley de Instrucción pública autorizada por el Gobierno para que rija desde su publicación en la Península é Islas adyacentes, lo que se cita.”"
+          },
+          {
+            "text": "The act dealt with public instruction: that is why every Library gives science."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1857-9551"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Forests Act",
+        "row": 2,
+        "column": 5,
+        "uniques": [
+          "[+1 Production] from [Forest] tiles [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 28 May} 1863."
+          },
+          {
+            "text": "Official title: “Ley disponiendo lo conveniente acerca de la clasificación, venta, compra y conservación de los montes del Estado.”"
+          },
+          {
+            "text": "The act provided for the sale and upkeep of the State's forests: that is why forest gives production."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1863-4185"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Water Act",
+        "row": 3,
+        "column": 1,
+        "uniques": [
+          "[+1 Food] from [River] tiles [in all cities]",
+          "Only available <starting from the [Modern era]>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 19 June} 1879."
+          },
+          {
+            "text": "Official title: “Ley dictando disposiciones que se han de tener presentes respecto á la propiedad, uso y aprovechamiento de aguas.”"
+          },
+          {
+            "text": "The act laid down rules on who owns and uses water: that is why tiles on a river give food."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1879-4436"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Civil Code",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+1 Happiness] [in all cities]",
+          "Only available <starting from the [Modern era]>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 25 July} 1889."
+          },
+          {
+            "text": "{Official title: “Real Decreto de 24 de julio de} 1889 {por el que se publica el Código Civil.”}"
+          },
+          {
+            "text": "{Still in force according to the BOE; its consolidated text is for information only and was last updated on 7 September} 2026.",
+            "link": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+          },
+          {
+            "text": "The decree published the Civil Code: that is why every city is happier."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1889-4763"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "National Parks Act",
+        "row": 3,
+        "column": 5,
+        "uniques": [
+          "[+1 Culture] from [Hill] tiles [in all cities]",
+          "Only available <starting from the [Modern era]>"
+        ],
+        "civilopediaText": [
+          {
+            "text": "{Published in the Gaceta de Madrid on 8 December} 1916."
+          },
+          {
+            "text": "{Official title: “Ley de 7 de diciembre de} 1916{, de Parques Nacionales de España.”}"
+          },
+          {
+            "text": "The act dealt with Spain's national parks: that is why hills give culture."
+          },
+          {
+            "text": "The effect and the era are a game convention."
+          },
+          {
+            "text": "Text as published in the Gaceta",
+            "link": "https://www.boe.es/buscar/doc.php?id=BOE-A-1916-5866"
+          },
+          {
+            "text": "Basado en datos de la Agencia Estatal Boletín Oficial del Estado.",
+            "link": "https://www.boe.es"
+          }
+        ]
+      },
+      {
+        "name": "Gaceta de Madrid Complete",
+        "uniques": [
+          "[+10]% [Culture] [in all cities]"
+        ]
+      }
+    ]
+  }
+]

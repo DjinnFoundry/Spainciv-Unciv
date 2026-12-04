@@ -83,6 +83,9 @@ de [spainciv](https://spainciv.djinnfoundry.com): costa, relieve, ríos, cubiert
 | Aceitunas | 21 | las comarcas agrarias con al menos 4 veces la densidad de olivar de España (Censo Agrario 2020, INE): 22 comarcas (recurso propio del mod) |
 | Piedra | 20 | las canteras de roca ornamental: granito, caliza, pizarra, arenisca y cuarcita (IGME, 2019) |
 | Ciervos | 5 | las provincias donde se cazan al menos 2 veces los ciervos, corzos y gamos por km² de España (Anuario de Estadística Forestal 2024, MITECO): 6 provincias. Cada una lleva la casilla libre de bosque o tundra con más tierra en cuadrículas donde el atlas de mamíferos de 2007 registra corzo o ciervo, y 5 la tienen. La caza cuenta lo abatido, no cuántos animales viven allí, y el 2 es una convención del mapa |
+| Aguas de balneario | 40 | los 76 balnearios del programa de termalismo del Imserso (BOE), en el centro de su municipio; no son todos los balnearios de España. Los que caen junto a otro cuentan como uno (25) y 11 no encuentran casilla libre (recurso propio del mod) |
+| Recurso eólico | 13 | las casillas con un viento medio a 100 m de 6,9 m/s o más, 1,25 veces la media de España, 5,5 m/s (Global Wind Atlas 4.0, CC BY 4.0): 60 casillas, de las que 39 quedan fuera por tener la mitad o más de su tierra en la sensibilidad ambiental máxima de la zonificación del Ministerio para la Transición Ecológica, que es orientativa. El corte y la regla son una convención del juego (recurso propio del mod) |
+| Recurso solar | 16 | las casillas con una irradiación solar de 1870 kWh/m² al año o más, 1,10 veces la media de España, 1700 kWh/m² (PVGIS 5.3, CC BY 4.0): 78 casillas, de las que 15 quedan fuera por tener la mitad o más de su tierra en la sensibilidad ambiental máxima de la zonificación del Ministerio para la Transición Ecológica, que es orientativa. El corte y la regla son una convención del juego (recurso propio del mod) |
 
 ### Maravillas
 
@@ -132,6 +135,35 @@ declaran todo de un solo tipo); y se repusieron las plantas que no arraigaron, d
 12.054 ha de repoblación protectora y productora. No en colinas de desierto ni de nieve. Convención: los
 turnos, la tecnología y que el bosque esté al terminar; talar ese bosque da producción como cualquier otro, y el ciclo
 se puede repetir.
+
+### Leyes de la Gaceta
+
+Una rama de políticas nueva, «Gaceta de Madrid», junto a las de Civilization V, que no cambian: se abre en la
+Edad Industrial con 2 de cultura en la capital de cada civilización y completarla da un 10 %
+más de cultura en todas las ciudades. Sus 9 leyes se publicaron en la Gaceta de Madrid entre 1833 y
+1916; ninguna pide otra. Dato (BOE, colección histórica de la Gazeta, 1661-1959,
+consultada el 4 de diciembre de 2026): título oficial, número de la Gaceta y fecha de publicación; en vigor según la API de
+legislación consolidada: Código Civil. Una ley que no está en la legislación consolidada no se da ni por vigente
+ni por derogada. Convención: el efecto de cada ley (la frase de la Civilopedia solo dice lo que dice su título
+oficial), la era (por el año de publicación, como las maravillas: desde 1870, la Edad Moderna), la
+cultura de la apertura y de la rama completa y las prioridades de la IA (las de Tradición). La División provincial se
+acumula con la apertura de Tradición (fronteras al 56 % del coste) y la Ley de Ferrocarriles con Sindicatos
+(vías al 45 % del mantenimiento). La victoria cultural pide, entre otras cosas, completar
+5 ramas, y con esta hay una más donde elegir. Las 9 leyes son una selección, con temas que el
+juego ya tiene; el resto de la Gaceta y todas las leyes posteriores a 1916 quedan fuera. Basado en datos de la
+Agencia Estatal Boletín Oficial del Estado (https://www.boe.es).
+
+| Ley | Efecto en el juego | Publicada | Era | BOE |
+|---|---|---|---|---|
+| División provincial | Las fronteras crecen con un 25 % menos de cultura | 3 de diciembre de 1833, núm. 154 | Edad Industrial | [BOE-A-1833-1241](https://www.boe.es/buscar/doc.php?id=BOE-A-1833-1241) |
+| Desamortización de Mendizábal | 300 de oro a velocidad normal, una vez, al adoptarla | 21 de febrero de 1836, núm. 426 | Edad Industrial | [BOE-A-1836-677](https://www.boe.es/buscar/doc.php?id=BOE-A-1836-677) |
+| Ley de Pesas y Medidas | +1 de oro en cada Mercado | 22 de julio de 1849, núm. 5426 | Edad Industrial | [BOE-A-1849-3087](https://www.boe.es/buscar/doc.php?id=BOE-A-1849-3087) |
+| Ley de Ferrocarriles | Un 33 % menos de mantenimiento de carreteras y vías férreas | 6 de junio de 1855, núm. 886 | Edad Industrial | [BOE-A-1855-2833](https://www.boe.es/buscar/doc.php?id=BOE-A-1855-2833) |
+| Ley de Instrucción Pública | +1 de ciencia en cada Biblioteca | 10 de septiembre de 1857, núm. 1710 | Edad Industrial | [BOE-A-1857-9551](https://www.boe.es/buscar/doc.php?id=BOE-A-1857-9551) |
+| Ley de Montes | +1 de producción en cada casilla de bosque | 28 de mayo de 1863, núm. 148 | Edad Industrial | [BOE-A-1863-4185](https://www.boe.es/buscar/doc.php?id=BOE-A-1863-4185) |
+| Ley de Aguas | +1 de comida en cada casilla junto a un río | 19 de junio de 1879, núm. 170 | Edad Moderna | [BOE-A-1879-4436](https://www.boe.es/buscar/doc.php?id=BOE-A-1879-4436) |
+| Código Civil | +1 de felicidad en cada ciudad | 25 de julio de 1889, núm. 206 | Edad Moderna | [BOE-A-1889-4763](https://www.boe.es/buscar/doc.php?id=BOE-A-1889-4763) |
+| Ley de Parques Nacionales | +1 de cultura en cada casilla de colinas | 8 de diciembre de 1916, núm. 343 | Edad Moderna | [BOE-A-1916-5866](https://www.boe.es/buscar/doc.php?id=BOE-A-1916-5866) |
 
 ### Temporada de incendios
 
@@ -296,6 +328,148 @@ año. Convención: la probabilidad de aviso es 4 % por el tiempo de la comunidad
 | Madrid | 0,38 | 0,55 | 2 |
 | Asturias | 0,34 | 0,49 | 2 |
 
+### Huelga
+
+Desde la Era Industrial, los sindicatos pueden convocar una huelga: negociar (400 de oro a velocidad normal, el precio
+de las brigadas en la Era Industrial) o no ceder (−15 % de producción durante 3 turnos). Dato:
+las jornadas de huelga al año por cada mil asalariados del Ministerio de Trabajo y Economía Social, sumadas por
+comunidad de 2019 a 2025; España, 34,8. Cada trabajador cuenta en la provincia de la cuenta de
+cotización de su empresa, y las huelgas generales cuentan. Convención: la probabilidad es 3 % por la cifra
+de la comunidad frente a la de España, entre 1 % y 8 %; las demás civilizaciones,
+3 %; una huelga a la vez.
+
+| Comunidad | Jornadas al año por mil asalariados | Frente a España | Huelga por turno (%) |
+|---|---|---|---|
+| Euskadi (País Vasco) | 210,7 | 6,06 | 8 |
+| Cantabria | 98,7 | 2,84 | 8 |
+| Navarra | 81,3 | 2,34 | 7 |
+| Galicia | 50,8 | 1,46 | 4 |
+| Cataluña (Catalunya) | 35,6 | 1,02 | 3 |
+| Asturias | 32,4 | 0,93 | 3 |
+| Andalucía | 31,4 | 0,90 | 3 |
+| Aragón | 22,2 | 0,64 | 2 |
+| Castilla-La Mancha | 18,7 | 0,54 | 2 |
+| Madrid | 16,2 | 0,46 | 1 |
+| Castilla y León | 15,8 | 0,46 | 1 |
+| Canarias | 15,2 | 0,44 | 1 |
+| Murcia | 13,7 | 0,39 | 1 |
+| Illes Balears | 11,9 | 0,34 | 1 |
+| Extremadura | 11,6 | 0,33 | 1 |
+| La Rioja | 11,4 | 0,33 | 1 |
+| Comunitat Valenciana | 10,9 | 0,31 | 1 |
+
+### Terremoto
+
+Cada 5 turnos puede temblar la tierra: reconstruir deprisa (el precio de las brigadas en tu era, a velocidad normal, y
+−10 % de producción durante 2 turnos) o con lo que hay (−25 % durante
+5 turnos). El castigo no llega a las ciudades con Construcción sismorresistente, un edificio del mod que pide
+Acero. Dato: la aceleración máxima del suelo del mapa de peligrosidad sísmica del IGN (2016, periodo de retorno
+de 475 años), media de los hexágonos de cada comunidad; España, el 6,0 % de la gravedad. Es la sacudida que
+puede llegar, no cuántos terremotos hay. Convención: la probabilidad de cada comprobación es 5 % por la
+cifra de la comunidad frente a la de España, hasta 15 %; las demás civilizaciones, 5 %; un
+castigo a la vez.
+
+| Comunidad | Aceleración (% de g) | Frente a España | Terremoto por comprobación (%) |
+|---|---|---|---|
+| Murcia | 16,1 | 2,70 | 14 |
+| Andalucía | 11,6 | 1,94 | 10 |
+| Comunitat Valenciana | 10,2 | 1,71 | 9 |
+| Cataluña (Catalunya) | 8,0 | 1,34 | 7 |
+| Navarra | 8,0 | 1,33 | 7 |
+| Canarias | 5,8 | 0,97 | 5 |
+| La Rioja | 5,5 | 0,92 | 5 |
+| Galicia | 5,4 | 0,91 | 5 |
+| Euskadi (País Vasco) | 5,0 | 0,84 | 4 |
+| Aragón | 4,7 | 0,79 | 4 |
+| Illes Balears | 4,1 | 0,68 | 3 |
+| Extremadura | 3,8 | 0,63 | 3 |
+| Castilla-La Mancha | 3,4 | 0,56 | 3 |
+| Asturias | 3,0 | 0,51 | 3 |
+| Cantabria | 2,8 | 0,47 | 2 |
+| Castilla y León | 2,7 | 0,45 | 2 |
+| Madrid | 1,4 | 0,24 | 1 |
+
+### Temporal en la costa
+
+Una civilización con ciudades en la costa puede sufrir un temporal: sus ciudades de la costa sin Puerto
+tienen −25 % de oro durante 3 turnos. Dato: los días al año con aviso naranja o rojo por
+fenómenos costeros de AEMET (Meteoalerta) en las 51 zonas de costa, media de 2019 a 2025,
+y la media de las zonas de cada comunidad; la zona media de España, 10,7 días. Son avisos emitidos, no
+temporales observados, y cada zona tiene sus umbrales. Convención: la probabilidad es 2 % por la cifra de la
+comunidad frente a la de España, entre 1 % y 6 %; sin costa, ninguna; las demás civilizaciones, 2 %.
+
+| Comunidad | Días al año | Frente a España | Temporal por turno (%) |
+|---|---|---|---|
+| Galicia | 32,8 | 3,07 | 6 |
+| Cantabria | 27,7 | 2,59 | 5 |
+| Asturias | 25,4 | 2,38 | 5 |
+| Euskadi (País Vasco) | 25,0 | 2,34 | 5 |
+| Cataluña (Catalunya) | 11,2 | 1,05 | 2 |
+| Illes Balears | 10,5 | 0,99 | 2 |
+| Andalucía | 7,1 | 0,66 | 1 |
+| Murcia | 3,1 | 0,29 | 1 |
+| Comunitat Valenciana | 2,3 | 0,22 | 1 |
+| Canarias | 1,6 | 0,15 | 1 |
+| Aragón | — | — | 0 |
+| Castilla y León | — | — | 0 |
+| Castilla-La Mancha | — | — | 0 |
+| Extremadura | — | — | 0 |
+| La Rioja | — | — | 0 |
+| Madrid | — | — | 0 |
+| Navarra | — | — | 0 |
+
+### Viento y sol
+
+El Recurso eólico (Electricidad) está en las casillas cuyo viento medio a 100 m llega a 1,25 veces el de
+España (6,9 m/s, Global Wind Atlas 4.0), y el Recurso solar (Ecología, de la Era Atómica), en las que llegan a
+1,10 veces su irradiación solar (1870 kWh/m² al año, PVGIS 5.3). Se quedan sin él las casillas con
+el 50 % o más de su tierra en la sensibilidad ambiental máxima de la zonificación del Ministerio para la
+Transición Ecológica, que es orientativa: 39 de 60 para el viento y 15 de
+78 para el sol. Lo tienen 13 y 16 casillas. Un Parque eólico o un Huerto solar da
++2 de producción. El corte, la regla, las tecnologías y la producción son convención.
+
+### Balnearios
+
+Las Aguas de balneario, un lujo del mod, están donde los 76 balnearios del programa de termalismo del Imserso
+(BOE-A-2026-23163), que no son todos los de España; quedan 40 casillas. Un Balneario (Construcción)
+da +1 de cultura. La tecnología y la cultura son convención.
+
+### Grandes personajes
+
+Un gran científico, ingeniero, artista, comerciante, profeta o general lleva el nombre de alguien nacido en lo que hoy es su
+comunidad si la comunidad tiene lista propia en ese grupo, y si no, de alguien nacido en España, de los 819 nombres que entran de la lente «Grandes personajes» (Wikidata, 2026-11-27). Científicos:
+ciencia, medicina y filosofía; ingenieros: inventores, ingenieros y arquitectos; artistas: pintores, escultores,
+escritores y músicos; comerciantes: empresarios y comerciantes; profetas: santos y beatos; generales: militares. Un premio Nobel va por su
+premio: Literatura con los artistas; Física, Química y Medicina con los científicos. Un nombre va con una comunidad solo
+si Wikidata pone en ella todos los lugares de nacimiento de la persona; si no, solo en la lista de España. Convención: solo personas fallecidas y con 15 enlaces o más en Wikidata (sitelinks), la misma vara para
+todos; un rey, un rebelde o un conquistador va por su primera otra categoría con grupo; una comunidad tiene lista propia con 10 nombres o más en un grupo; las demás, Ceuta, Melilla y
+el resto de civilizaciones toman la de España. El mod cambia las listas de Unciv de esos seis grupos, también para
+las civilizaciones que no son españolas; los almirantes conservan los nombres de Unciv. Con asterisco,
+lista propia:
+
+| Comunidad | Científicos | Ingenieros | Artistas | Comerciantes | Santos y beatos | Militares |
+|---|---|---|---|---|---|---|
+| Andalucía | 32* | 3 | 86* | 2 | 8 | 14* |
+| Aragón | 6 | 0 | 25* | 0 | 3 | 3 |
+| Asturias | 2 | 1 | 11* | 0 | 1 | 4 |
+| Illes Balears | 3 | 0 | 6 | 0 | 3 | 1 |
+| Canarias | 1 | 1 | 6 | 1 | 2 | 0 |
+| Cantabria | 2 | 2 | 7 | 3 | 1 | 2 |
+| Castilla y León | 7 | 0 | 38* | 1 | 12* | 11* |
+| Castilla-La Mancha | 4 | 1 | 17* | 0 | 5 | 6 |
+| Cataluña (Catalunya) | 14* | 13* | 92* | 7 | 15* | 3 |
+| Comunitat Valenciana | 5 | 0 | 36* | 0 | 3 | 2 |
+| Extremadura | 2 | 0 | 10* | 0 | 2 | 14* |
+| Galicia | 5 | 0 | 24* | 2 | 1 | 2 |
+| Madrid | 15* | 7 | 80* | 1 | 6 | 5 |
+| Murcia | 4 | 2 | 3 | 0 | 3 | 0 |
+| Navarra | 2 | 2 | 8 | 0 | 2 | 2 |
+| Euskadi (País Vasco) | 5 | 1 | 24* | 4 | 3 | 4 |
+| La Rioja | 3 | 1 | 6 | 0 | 1 | 0 |
+| Ceuta | 1 | 0 | 1 | 0 | 0 | 0 |
+| Melilla | 0 | 0 | 0 | 0 | 0 | 0 |
+| España | 119 | 35 | 488 | 22 | 80 | 75 |
+
 ### Cañadas reales
 
 Empiezan con camino las casillas con 5 km o más de los quince itinerarios de la Red Nacional de Vías
@@ -304,6 +478,14 @@ casillas. Cubren el 36 % de la tierra española, y casi todas forman una sola re
 (MITECO, Red General de Vías Pecuarias de 2024, con los itinerarios del Real Decreto 925/2026). Convención: un pasto con
 camino da +1 de comida. Los caminos no cuestan oro hasta que descubres la Rueda; desde entonces cuestan la mitad de lo
 normal, y un obrero puede quitar los que no quieras pagar. El mapa sin el mod no trae estos caminos.
+
+### Calzadas romanas
+
+También empiezan con camino las casillas con 5 km o más de una calzada principal de Hispania. Son
+335 casillas, 179 de ellas sin cañada; con las cañadas, el 54 % de la
+tierra española tiene camino. Dato: por dónde van (Pau de Soto, «Roman roads from Hispania», atlas Itiner-e, Zenodo
+2024, doi:10.5281/zenodo.14254118, CC BY 4.0, con las líneas pasadas a las casillas). Convención: desde la Edad Clásica
+cada ciudad unida a la capital cobra 1 de oro más por la conexión, sea por calzada, cañada o puerto.
 
 Cómo instalarlo y qué es dato real y qué es convención del juego: https://spainciv.djinnfoundry.com/jugar.html
 
@@ -383,6 +565,9 @@ Spain as a map for [Unciv](https://github.com/yairm210/Unciv), the open-source C
 | Olives | 21 | the agricultural comarcas with at least 4 times Spain's density of olive groves (Censo Agrario 2020, INE): 22 comarcas (the mod's own resource) |
 | Stone | 20 | ornamental-rock quarries: granite, limestone, slate, sandstone and quartzite (IGME, 2019) |
 | Deer | 5 | the provinces where at least 2 times Spain's red, roe and fallow deer per km² are hunted (Anuario de Estadística Forestal 2024, MITECO): 6 provinces. Each gets the free forest or tundra tile with the most land in squares where the 2007 mammal atlas records roe or red deer, and 5 have one. Hunting counts what was shot, not how many animals live there, and the 2 is the map's convention |
+| Spa Waters | 40 | the 76 spas of the Imserso Thermal Programme (BOE), at their municipality's centre; they are not every spa in Spain. Those next to another count as one (25) and 11 find no free tile (the mod's own resource) |
+| Wind Resource | 13 | the tiles with a mean wind at 100 m of 6.9 m/s or more, 1.25 times Spain's mean of 5.5 m/s (Global Wind Atlas 4.0, CC BY 4.0): 60 tiles, of which 39 are left out for having half or more of their land in the highest environmental sensitivity of the Ministry for the Ecological Transition's zoning, which is guidance only. The cut-off and the rule are a game convention (the mod's own resource) |
+| Solar Resource | 16 | the tiles with a solar irradiation of 1,870 kWh/m² a year or more, 1.10 times Spain's mean of 1,700 kWh/m² (PVGIS 5.3, CC BY 4.0): 78 tiles, of which 15 are left out for having half or more of their land in the highest environmental sensitivity of the Ministry for the Ecological Transition's zoning, which is guidance only. The cut-off and the rule are a game convention (the mod's own resource) |
 
 ### Wonders
 
@@ -431,6 +616,35 @@ report all of theirs as one type); and plants that did not take, that year or ea
 12,054 ha of protective and productive planting. Not on desert or snow hills. Convention: the turns, the
 technology and the forest being there when the work ends; felling that forest gives production like any other, and
 the loop can be repeated.
+
+### Laws of the Gaceta
+
+A new policy branch, “Gaceta de Madrid”, beside Civilization V's, which do not change: it opens in the Industrial era
+with 2 culture in each civilization's capital, and completing it gives 10% more culture in
+every city. Its 9 laws were published in the Gaceta de Madrid between 1833 and 1916; none
+needs another. Data (BOE, historical collection of the Gazeta, 1661-1959, read on
+4 December 2026): official title, Gaceta number and publication date; in force by the API of consolidated
+legislation: Civil Code. A law outside the consolidated legislation is called neither in force nor repealed.
+Convention: each law's effect (the Civilopedia's sentence says only what its official title says), the era (from the
+year it was published, as the wonders: from 1870, the Modern era), the culture of the opener and
+of the completed branch, and the AI's priorities (Tradition's). The Provincial Division stacks with Tradition's opener
+(borders at 56% of the cost) and the Railways Act with Trade Unions (roads at 45% of the
+upkeep). The cultural victory needs, among other things, 5 completed branches, and this one adds a
+branch to choose from. The 9 laws are a selection, on themes the game already has; the rest of the Gaceta and
+every law after 1916 are left out. Basado en datos de la Agencia Estatal Boletín Oficial del Estado
+(https://www.boe.es).
+
+| Law | Effect in the game | Published | Era | BOE |
+|---|---|---|---|---|
+| Provincial Division | Borders grow for 25% less culture | 3 December 1833, no. 154 | Industrial era | [BOE-A-1833-1241](https://www.boe.es/buscar/doc.php?id=BOE-A-1833-1241) |
+| Mendizábal Disentailment | 300 gold at Standard speed, once, on adoption | 21 February 1836, no. 426 | Industrial era | [BOE-A-1836-677](https://www.boe.es/buscar/doc.php?id=BOE-A-1836-677) |
+| Weights and Measures Act | +1 gold from every Market | 22 July 1849, no. 5426 | Industrial era | [BOE-A-1849-3087](https://www.boe.es/buscar/doc.php?id=BOE-A-1849-3087) |
+| Railways Act | 33% less maintenance on roads and railroads | 6 June 1855, no. 886 | Industrial era | [BOE-A-1855-2833](https://www.boe.es/buscar/doc.php?id=BOE-A-1855-2833) |
+| Public Instruction Act | +1 science from every Library | 10 September 1857, no. 1710 | Industrial era | [BOE-A-1857-9551](https://www.boe.es/buscar/doc.php?id=BOE-A-1857-9551) |
+| Forests Act | +1 production from every Forest tile | 28 May 1863, no. 148 | Industrial era | [BOE-A-1863-4185](https://www.boe.es/buscar/doc.php?id=BOE-A-1863-4185) |
+| Water Act | +1 food from every tile on a river | 19 June 1879, no. 170 | Modern era | [BOE-A-1879-4436](https://www.boe.es/buscar/doc.php?id=BOE-A-1879-4436) |
+| Civil Code | +1 happiness in every city | 25 July 1889, no. 206 | Modern era | [BOE-A-1889-4763](https://www.boe.es/buscar/doc.php?id=BOE-A-1889-4763) |
+| National Parks Act | +1 culture from every Hill tile | 8 December 1916, no. 343 | Modern era | [BOE-A-1916-5866](https://www.boe.es/buscar/doc.php?id=BOE-A-1916-5866) |
 
 ### Fire season
 
@@ -594,6 +808,146 @@ of a warning is 4% times the community's time against Spain's, between 1% and
 | Madrid | 0.38 | 0.55 | 2 |
 | Asturias | 0.34 | 0.49 | 2 |
 
+### Strike
+
+From the Industrial era on, the unions can call a strike: negotiate (400 gold at Standard speed, the fire
+crews' price in the Industrial era) or hold firm (−15% production for 3 turns). Data: the strike days
+a year per thousand employees of the Ministry of Labour and Social Economy, added up by community from 2019 to
+2025; Spain, 34.8. Each worker counts in the province of the employer's contribution account, and
+general strikes count. Convention: the chance is 3% times the community's figure against Spain's, between
+1% and 8%; every other civilization, 3%; one strike at a time.
+
+| Community | Days a year per thousand employees | Against Spain | Strike a turn (%) |
+|---|---|---|---|
+| Euskadi (País Vasco) | 210.7 | 6.06 | 8 |
+| Cantabria | 98.7 | 2.84 | 8 |
+| Navarra | 81.3 | 2.34 | 7 |
+| Galicia | 50.8 | 1.46 | 4 |
+| Cataluña (Catalunya) | 35.6 | 1.02 | 3 |
+| Asturias | 32.4 | 0.93 | 3 |
+| Andalucía | 31.4 | 0.90 | 3 |
+| Aragón | 22.2 | 0.64 | 2 |
+| Castilla-La Mancha | 18.7 | 0.54 | 2 |
+| Madrid | 16.2 | 0.46 | 1 |
+| Castilla y León | 15.8 | 0.46 | 1 |
+| Canarias | 15.2 | 0.44 | 1 |
+| Murcia | 13.7 | 0.39 | 1 |
+| Illes Balears | 11.9 | 0.34 | 1 |
+| Extremadura | 11.6 | 0.33 | 1 |
+| La Rioja | 11.4 | 0.33 | 1 |
+| Comunitat Valenciana | 10.9 | 0.31 | 1 |
+
+### Earthquake
+
+Every 5 turns the earth can shake: rebuild quickly (the fire crews' price of your era at Standard speed and
+−10% production for 2 turns) or with what you have (−25% for
+5 turns). The penalty skips the cities with Seismic-resistant Construction, a building of the mod that needs
+Steel. Data: the peak ground acceleration of the IGN's seismic hazard map (2016, 475-year return period), mean
+of each community's hexes; Spain, 6.0% of gravity. It is the shaking that can come, not how many earthquakes
+there are. Convention: the chance at each check is 5% times the community's figure against Spain's, up to
+15%; every other civilization, 5%; one penalty at a time.
+
+| Community | Acceleration (% of g) | Against Spain | Earthquake a check (%) |
+|---|---|---|---|
+| Murcia | 16.1 | 2.70 | 14 |
+| Andalucía | 11.6 | 1.94 | 10 |
+| Comunitat Valenciana | 10.2 | 1.71 | 9 |
+| Cataluña (Catalunya) | 8.0 | 1.34 | 7 |
+| Navarra | 8.0 | 1.33 | 7 |
+| Canarias | 5.8 | 0.97 | 5 |
+| La Rioja | 5.5 | 0.92 | 5 |
+| Galicia | 5.4 | 0.91 | 5 |
+| Euskadi (País Vasco) | 5.0 | 0.84 | 4 |
+| Aragón | 4.7 | 0.79 | 4 |
+| Illes Balears | 4.1 | 0.68 | 3 |
+| Extremadura | 3.8 | 0.63 | 3 |
+| Castilla-La Mancha | 3.4 | 0.56 | 3 |
+| Asturias | 3.0 | 0.51 | 3 |
+| Cantabria | 2.8 | 0.47 | 2 |
+| Castilla y León | 2.7 | 0.45 | 2 |
+| Madrid | 1.4 | 0.24 | 1 |
+
+### Storm on the coast
+
+A civilization with coastal cities can get a storm: its coastal cities without a Harbor get
+−25% gold for 3 turns. Data: the days a year with an orange or red AEMET warning for coastal
+phenomena (Meteoalerta) in the 51 coastal zones, 2019 to 2025 mean, and the mean of each
+community's zones; Spain's mean zone, 10.7 days. These are warnings issued, not storms observed, and every
+zone has its own thresholds. Convention: the chance is 2% times the community's figure against Spain's,
+between 1% and 6%; none without a coast; every other civilization, 2%.
+
+| Community | Days a year | Against Spain | Storm a turn (%) |
+|---|---|---|---|
+| Galicia | 32.8 | 3.07 | 6 |
+| Cantabria | 27.7 | 2.59 | 5 |
+| Asturias | 25.4 | 2.38 | 5 |
+| Euskadi (País Vasco) | 25.0 | 2.34 | 5 |
+| Cataluña (Catalunya) | 11.2 | 1.05 | 2 |
+| Illes Balears | 10.5 | 0.99 | 2 |
+| Andalucía | 7.1 | 0.66 | 1 |
+| Murcia | 3.1 | 0.29 | 1 |
+| Comunitat Valenciana | 2.3 | 0.22 | 1 |
+| Canarias | 1.6 | 0.15 | 1 |
+| Aragón | — | — | 0 |
+| Castilla y León | — | — | 0 |
+| Castilla-La Mancha | — | — | 0 |
+| Extremadura | — | — | 0 |
+| La Rioja | — | — | 0 |
+| Madrid | — | — | 0 |
+| Navarra | — | — | 0 |
+
+### Wind and sun
+
+The Wind Resource (Electricity) is on the tiles whose mean wind at 100 m reaches 1.25 times Spain's
+(6.9 m/s, Global Wind Atlas 4.0), and the Solar Resource (Ecology, of the Atomic era) on those that reach 1.10
+times its solar irradiation (1,870 kWh/m² a year, PVGIS 5.3). Tiles with 50% or more of their land
+in the highest environmental sensitivity of the Ministry for the Ecological Transition's zoning, which is guidance only,
+go without: 39 of 60 for the wind and 15 of 78 for the sun.
+13 and 16 tiles have them. A Wind Farm or a Solar Farm gives +2
+production. The cut-off, the rule, the technologies and the production are convention.
+
+### Spas
+
+Spa Waters, a luxury of the mod, are where the 76 spas of the Imserso Thermal Programme are (BOE-A-2026-23163),
+which are not every spa in Spain; 40 tiles have it. A Thermal Spa (Construction) gives
++1 culture. The technology and the culture are convention.
+
+### Great people
+
+A Great Scientist, Engineer, Artist, Merchant, Prophet or General takes the name of someone born in what is now its community
+when the community has a list of its own in that group, and of someone born in Spain otherwise, out of the 819 names that get in from the lens "Great people" (Wikidata, 2026-11-27). Scientists: science,
+medicine and philosophy; engineers: inventors, engineers and architects; artists: painters, sculptors, writers and
+musicians; merchants: business people and merchants; prophets: saints and blessed; generals: soldiers. A Nobel laureate goes by the
+prize: Literature with the artists; Physics, Chemistry and Medicine with the scientists. A name goes with a community
+only when Wikidata puts every birthplace of the person in it; otherwise only in Spain's list. Convention: only people who have died and with 15 or more sitelinks in Wikidata, the same cut for
+everybody; a monarch, rebel or conquistador goes by their first other category with a group; a community has a list of its own with 10 or more names in a group; the other communities,
+Ceuta, Melilla and every other civilization take Spain's. The mod replaces Unciv's lists of those six groups, for
+civilizations that are not Spanish too; admirals keep Unciv's names. With an asterisk, a list of
+its own:
+
+| Community | Scientists | Engineers | Artists | Merchants | Saints and blessed | Soldiers |
+|---|---|---|---|---|---|---|
+| Andalucía | 32* | 3 | 86* | 2 | 8 | 14* |
+| Aragón | 6 | 0 | 25* | 0 | 3 | 3 |
+| Asturias | 2 | 1 | 11* | 0 | 1 | 4 |
+| Illes Balears | 3 | 0 | 6 | 0 | 3 | 1 |
+| Canarias | 1 | 1 | 6 | 1 | 2 | 0 |
+| Cantabria | 2 | 2 | 7 | 3 | 1 | 2 |
+| Castilla y León | 7 | 0 | 38* | 1 | 12* | 11* |
+| Castilla-La Mancha | 4 | 1 | 17* | 0 | 5 | 6 |
+| Cataluña (Catalunya) | 14* | 13* | 92* | 7 | 15* | 3 |
+| Comunitat Valenciana | 5 | 0 | 36* | 0 | 3 | 2 |
+| Extremadura | 2 | 0 | 10* | 0 | 2 | 14* |
+| Galicia | 5 | 0 | 24* | 2 | 1 | 2 |
+| Madrid | 15* | 7 | 80* | 1 | 6 | 5 |
+| Murcia | 4 | 2 | 3 | 0 | 3 | 0 |
+| Navarra | 2 | 2 | 8 | 0 | 2 | 2 |
+| Euskadi (País Vasco) | 5 | 1 | 24* | 4 | 3 | 4 |
+| La Rioja | 3 | 1 | 6 | 0 | 1 | 0 |
+| Ceuta | 1 | 0 | 1 | 0 | 0 | 0 |
+| Melilla | 0 | 0 | 0 | 0 | 0 | 0 |
+| Spain | 119 | 35 | 488 | 22 | 80 | 75 |
+
 ### Royal drove roads
 
 The tiles with 5 km or more of the fifteen itineraries of the Red Nacional de Vías Pecuarias start with
@@ -602,6 +956,14 @@ tiles. They cover 36% of Spain's land, and nearly all of them make one network. 
 (MITECO, Red General de Vías Pecuarias, 2024, with the itineraries of Royal Decree 925/2026). Convention: a Pasture with
 a road gives +1 Food. Roads cost no gold until you discover The Wheel; from then on they cost half the usual, and a
 Worker can remove the ones you do not want to pay for. The map without the mod carries none of these roads.
+
+### Roman roads
+
+The tiles with 5 km or more of a main road of Hispania start with a road too. They are
+335 tiles, 179 of them off the drove roads; with the drove roads, 54% of
+Spain's land has a road. Data: where they run (Pau de Soto, "Roman roads from Hispania", Itiner-e atlas, Zenodo 2024,
+doi:10.5281/zenodo.14254118, CC BY 4.0, the lines moved onto the tiles). Convention: from the Classical era each city
+connected to the capital earns 1 more Gold for the connection, by Roman road, drove road or harbour.
 
 How to install it, and what is real data and what is game convention: https://spainciv.djinnfoundry.com/play.html
 
